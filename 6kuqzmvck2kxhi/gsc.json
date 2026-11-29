@@ -1,12 +1,12 @@
 {
- "maj": "2026-11-28T13:34:45+00:00",
+ "maj": "2026-11-29T06:13:01+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 14,
-  "aff": 94,
-  "ctr": 0.149,
-  "pos": 24.0
+  "aff": 119,
+  "ctr": 0.118,
+  "pos": 23.1
  },
  "jours": [
   {
@@ -54,40 +54,46 @@
   {
    "d": "2026-11-27",
    "clics": 4,
-   "aff": 35,
-   "pos": 30.9
+   "aff": 36,
+   "pos": 30.4
+  },
+  {
+   "d": "2026-11-28",
+   "clics": 1,
+   "aff": 25,
+   "pos": 19.6
   }
  ],
  "pages_28j": [
   {
    "page": "/",
    "clics": 10,
-   "aff": 14,
+   "aff": 15,
    "pos": 2
   },
   {
    "page": "/agenda/",
    "clics": 3,
-   "aff": 37,
-   "pos": 12.3
+   "aff": 42,
+   "pos": 11.9
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 23,
-   "pos": 17.7
+   "aff": 36,
+   "pos": 15.2
   },
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 22,
-   "pos": 58.1
+   "aff": 27,
+   "pos": 57.9
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 7,
-   "pos": 17.1
+   "aff": 8,
+   "pos": 18.2
   }
  ],
  "recherches_28j": [
@@ -100,8 +106,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 4,
-   "pos": 27.5
+   "aff": 5,
+   "pos": 27.2
   }
  ]
 }
