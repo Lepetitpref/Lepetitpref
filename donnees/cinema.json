@@ -1,251 +1,5 @@
 [
  {
-  "id": "2026-11-28-toiles-de-retz-club-kid",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Club Kid",
-  "date": "2026-11-28",
-  "times": [
-   "18h25"
-  ],
-  "version": "VOST",
-  "genre": "Comédie dramatique · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-11-28-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-11-28",
-  "times": [
-   "13h30",
-   "20h40"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-11-28-toiles-de-retz-il-faut-bruler-maman",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-11-28",
-  "times": [
-   "18h45"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-11-28-toiles-de-retz-jupiter",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Jupiter",
-  "date": "2026-11-28",
-  "times": [
-   "16h45"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-11-28-toiles-de-retz-le-corset",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Le Corset",
-  "date": "2026-11-28",
-  "times": [
-   "16h20"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille",
-  "kids": true
- },
- {
-  "id": "2026-11-28-toiles-de-retz-moulin",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Moulin",
-  "date": "2026-11-28",
-  "times": [
-   "13h35"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique",
-  "kids": false
- },
- {
-  "id": "2026-11-28-toiles-de-retz-paper-tiger",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-11-28",
-  "times": [
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-11-28-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-11-28",
-  "times": [
-   "15h20",
-   "17h40",
-   "20h45"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-11-28-cinejade-camembert",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Camembert",
-  "date": "2026-11-28",
-  "times": [
-   "16h30",
-   "18h45"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-11-28-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-11-28",
-  "times": [
-   "15h50",
-   "20h"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-11-28-cinejade-il-faut-bruler-maman",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-11-28",
-  "times": [
-   "18h55"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-11-28-cinejade-jupiter",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jupiter",
-  "date": "2026-11-28",
-  "times": [
-   "14h",
-   "20h45"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-11-28-cinejade-le-merveilleux-hiver-de-tom-le-chat",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Le Merveilleux hiver de Tom le chat",
-  "date": "2026-11-28",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Aventure, Comédie",
-  "kids": true
- },
- {
-  "id": "2026-11-28-cinejade-wild-horse-nine",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Wild Horse Nine",
-  "date": "2026-11-28",
-  "times": [
-   "14h"
-  ],
-  "version": "VOST",
-  "genre": "Thriller",
-  "kids": false
- },
- {
-  "id": "2026-11-28-jeanne-darc-la-gradiva",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "La Gradiva",
-  "date": "2026-11-28",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame, Comédie",
-  "kids": false
- },
- {
-  "id": "2026-11-28-saint-joseph-l-affaire-marie-claire",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "L'Affaire Marie-Claire",
-  "date": "2026-11-28",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Judiciaire, Historique",
-  "kids": false
- },
- {
-  "id": "2026-11-28-saint-joseph-larabe",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "L’Arabe",
-  "date": "2026-11-28",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-11-28-saint-michel-le-mystere-lucy-lost",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Le Mystère Lucy Lost",
-  "date": "2026-11-28",
-  "times": [
-   "15h30"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure",
-  "kids": true
- },
- {
-  "id": "2026-11-28-saint-michel-moulin",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Moulin",
-  "date": "2026-11-28",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique",
-  "kids": false
- },
- {
-  "id": "2026-11-28-atlantique-wicker",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Wicker",
-  "date": "2026-11-28",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Comédie, Drame, Fantastique, Romance",
-  "kids": false
- },
- {
   "id": "2026-11-29-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Hunger Games : Lever de soleil sur la moisson",
@@ -516,7 +270,7 @@
    "17h"
   ],
   "version": "VF",
-  "genre": "Drame, Fantastique, Romance",
+  "genre": "Drame, Romance, Fantastique",
   "kids": false
  },
  {
@@ -1416,7 +1170,7 @@
    "20h30"
   ],
   "version": "VOST",
-  "genre": "Comédie, Drame, Fantastique, Romance",
+  "genre": "Romance, Drame, Fantastique",
   "kids": false
  },
  {
@@ -1456,7 +1210,7 @@
   "kids": false
  },
  {
-  "id": "2026-12-04-atlantique-larabe",
+  "id": "2026-12-04-atlantique-l-arabe",
   "cinema": "L'Atlantique (Préfailles)",
   "film": "L’Arabe",
   "date": "2026-12-04",
@@ -1612,7 +1366,7 @@
    "20h30"
   ],
   "version": "VF",
-  "genre": "Drame, Fantastique, Romance",
+  "genre": "Drame, Romance, Fantastique",
   "kids": false
  },
  {
@@ -1624,7 +1378,7 @@
    "20h30"
   ],
   "version": "VF",
-  "genre": "Drame, Thriller · interdit aux moins de 12 ans",
+  "genre": "Thriller, Drame · interdit aux moins de 12 ans",
   "kids": false
  },
  {
@@ -1995,6 +1749,163 @@
   ],
   "version": "VF",
   "genre": "Thriller",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-08",
+  "times": [
+   "17h15"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure",
+  "kids": true
+ },
+ {
+  "id": "2026-12-08-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-08",
+  "times": [
+   "17h50"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique",
+  "kids": true
+ },
+ {
+  "id": "2026-12-08-cinejade-camembert",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Camembert",
+  "date": "2026-12-08",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-carmen-the-royal-opera",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Carmen (The Royal Opera)",
+  "date": "2026-12-08",
+  "times": [
+   "19h15"
+  ],
+  "version": "VF",
+  "genre": "Opéra",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-08",
+  "times": [
+   "20h20"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-claude",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Claude",
+  "date": "2026-12-08",
+  "times": [
+   "15h55",
+   "18h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-08",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-jupiter",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jupiter",
+  "date": "2026-12-08",
+  "times": [
+   "16h35"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-mektoub-my-love-canto-due",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Mektoub my Love : Canto Due",
+  "date": "2026-12-08",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Drame, Romance",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-cinejade-scrooge",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Scrooge",
+  "date": "2026-12-08",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Fantastique, Drame, Aventure",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-saint-joseph-ce-qui-nous-mene-a-toi",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Ce qui nous mène à toi",
+  "date": "2026-12-08",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-saint-joseph-ni-vue-ni-connue",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Ni vue, ni connue",
+  "date": "2026-12-08",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-08-saint-joseph-papa-ou-t-es",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Papa où t'es ?",
+  "date": "2026-12-08",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
   "kids": false
  }
 ]
