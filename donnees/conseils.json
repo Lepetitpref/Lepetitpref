@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-22",
+ "maj": "2026-11-30",
  "communes": {
   "prefailles": {
    "page_cr": "https://www.prefailles.fr/les-conseils-municipaux/",
@@ -83,13 +83,39 @@
   },
   "pornic": {
    "page_cr": "https://www.pornic.fr/pornic-ma-ville/vie-municipale/conseil-municipal/",
-   "prochain": {
-    "date": "2026-11-26",
-    "heure": "19:30",
-    "lieu": "Salle du Conseil, Relais Saint-Gilles (séance retransmise en direct sur le site de la Ville)",
-    "source": "https://www.pornic.fr/wp-content/uploads/2026/11/OJ-CM-26112026.pdf"
-   },
+   "prochain": null,
    "seances": [
+    {
+     "date": "2026-11-26",
+     "doc": "https://www.pornic.fr/wp-content/uploads/2026/11/DELIBERATIONS-CM-26112026.pdf",
+     "type": "liste des délibérations",
+     "decisions": [
+      {
+       "t": "Tarifs communaux et participations communales 2027.",
+       "vote": "26 pour, 5 contre, 1 abstention"
+      },
+      {
+       "t": "Décision modificative n° 1 du budget principal 2026.",
+       "vote": "26 pour, 5 contre, 1 abstention"
+      },
+      {
+       "t": "Approbation de la modification simplifiée n° 3 du plan local d'urbanisme.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Modification n° 2 du plan local d'urbanisme : le public sera consulté par voie électronique.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Avis favorable au projet de parc éolien de la SAS Clion Energie, et convention d'occupation de voies communales pour ce projet.",
+       "vote": "31 pour, 1 contre"
+      },
+      {
+       "t": "Contrat de mixité sociale 2026-2028 avec Pornic Agglo, l'État et l'Établissement public foncier de Loire-Atlantique.",
+       "vote": "unanimité"
+      }
+     ]
+    },
     {
      "date": "2026-09-29",
      "doc": "https://www.pornic.fr/wp-content/uploads/2026/09/DELIBERATIONS-CM-29092026.pdf",

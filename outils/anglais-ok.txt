@@ -276,3 +276,4 @@ rue Ferréol Prézelin (centre commercial Super U), Paimbœuf · # km
 €#.# per journey until # Jan #; €#.# to €#.# to Saint-Nazaire (Ycéo included) from # Jan #
 Surf good around #h · Plage de Margaret
 , Théâtre St-Gilles · arrives in Nantes at #h#, Pirmil
+next: Wednesday #h–#h · Préfailles
