@@ -1,12 +1,12 @@
 {
- "maj": "2026-11-30T06:13:05+00:00",
+ "maj": "2026-11-30T16:10:09+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 15,
-  "aff": 141,
-  "ctr": 0.106,
-  "pos": 23.2
+  "aff": 147,
+  "ctr": 0.102,
+  "pos": 24.3
  },
  "jours": [
   {
@@ -66,8 +66,8 @@
   {
    "d": "2026-11-29",
    "clics": 1,
-   "aff": 21,
-   "pos": 20.8
+   "aff": 25,
+   "pos": 26.5
   }
  ],
  "pages_28j": [
@@ -80,20 +80,20 @@
   {
    "page": "/agenda/",
    "clics": 4,
-   "aff": 50,
-   "pos": 12.8
+   "aff": 51,
+   "pos": 12.7
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 45,
-   "pos": 16.6
+   "aff": 46,
+   "pos": 16.5
   },
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 31,
-   "pos": 55.9
+   "aff": 35,
+   "pos": 57.7
   },
   {
    "page": "/que-faire/",
@@ -114,6 +114,12 @@
    "clics": 0,
    "aff": 4,
    "pos": 82.5
+  },
+  {
+   "q": "horaires marees prefailles",
+   "clics": 0,
+   "aff": 2,
+   "pos": 71.5
   },
   {
    "q": "que faire à préfailles",
