@@ -1,30 +1,20 @@
 {
- "maj": "2026-12-02T03:04:50.281Z",
+ "maj": "2026-12-02T05:42:45.944Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mardi 1 décembre 2026 à 18H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mercredi 2 décembre 2026 à 06H15 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le mardi 1 décembre 2026 à 12H00 UTC, et évolution",
+    "t": "Situation générale le mercredi 2 décembre 2026 à 00H00 UTC, et évolution",
     "l": [
-     "Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. Dépression complexe 976 hPa au large des Hébrides, se décalant vers le nord-est et prévue 960 hPa entre Islande et Scandinavie cette nuit. Flux de secteur Sud-Ouest associé assez fort à fort sur la Manche et la mer du Nord. Dépression relative se creusant en entrée de Manche 1020 hPa mercredi après-midi."
+     "Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est. Dans ce thalweg, dépression relative se creusant 1021 hPa cet après-midi à l'ouest du golfe de Gascogne et se décalant vers l'entrée de Manche. Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, puis 1034 hPa sur les îles britanniques la nuit prochaine."
     ]
    },
    {
-    "t": "Observations le mardi 1 décembre 2026 à 15H00 UTC",
+    "t": "Observations le mercredi 2 décembre 2026 à 03H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Sud 14 nœuds, très nuageux à couvert, visibilité 4 milles. Belle Ile : vent Sud 16 nœuds. Ile d'Yeu : vent Sud 14 nœuds, mer agitée, très nuageux à couvert, visibilité 9 milles. Groix : vent Sud-Sud-Ouest 14 nœuds. Pointe de Chemoulin : vent Sud-Sud-Est 14 nœuds, mer peu agitée, très nuageux à couvert, visibilité 7 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour la nuit du mardi 1 décembre au mercredi 2 décembre",
-    "l": [
-     "VENT : Sud à Sud-Ouest 4 à 5, mollissant localement 3 à 4 au sud de Noirmoutier en seconde partie de nuit.",
-     "MER : agitée à forte.",
-     "HOULE : Ouest 2 à 3 m, jusqu'à 3.5 m vers Penmarc'h.",
-     "TEMPS : nuageux à très nuageux.",
-     "VISIBILITE : bonne."
+     "Pointe de Penmarc'h : vent Sud 16 nœuds, très nuageux à couvert, visibilité 4 milles. Belle Ile : vent Sud-Sud-Ouest 14 nœuds, très nuageux à couvert, visibilité 8 milles. Ile d'Yeu : vent Sud-Sud-Ouest 12 nœuds, mer agitée, nuageux avec éclaircies, visibilité 8 milles. Groix : vent Sud-Sud-Ouest 12 nœuds, mer peu agitée, très nuageux à couvert, visibilité 5 milles. Pointe de Chemoulin : vent Sud-Sud-Est 12 nœuds, mer agitée, très nuageux à couvert, visibilité 7 milles."
     ]
    },
    {
@@ -32,32 +22,42 @@
     "l": [
      "VENT : Sud 4 à 5, localement 3 à 4 au sud de Noirmoutier.",
      "MER : agitée à forte.",
-     "HOULE : Ouest 1.5 à 3 m d'est en ouest, jusqu'à 3.5 m vers Penmarc'h.",
+     "HOULE : longue d'Ouest 2 à 3 m d'est en ouest.",
      "TEMPS : nuageux à très nuageux, devenant pluvieux de Penmarc'h à Belle-Ile en fin de journée.",
      "VISIBILITE : bonne, puis moyenne sous pluie."
     ]
    },
    {
-    "t": "Tendance pour la nuit du 2 au 3, et la journée du jeudi 3 décembre",
+    "t": "Prévisions pour la nuit du mercredi 2 décembre au jeudi 3 décembre",
     "l": [
-     "VENT : Sud à Sud-Ouest 3 à 5, revenant Sud à Sud-est le matin.",
-     "MER : devenant progressivement agitée en fin de nuit, puis peu agitée à agitée le matin.",
-     "HOULE : Ouest s'atténuant 1 à 2 m la nuit, puis progressivement 0.5 à 1.5 m d'est en ouest en journée.",
-     "TEMPS : pluie, devenant très nuageux au nord de Belle Ile le matin.",
-     "VISIBILITE : bonne, localement mauvaise sous précipitations."
+     "VENT : Sud à Sud-Est 3 à 4.",
+     "MER : agitée, localement agitée à forte à l'ouest de Belle-Ile.",
+     "HOULE : longue d'Ouest à Sud-Ouest 1.5 à 2 m, jusqu'à 2.5 m vers Penmarc'h en première partie de nuit.",
+     "TEMPS : couvert, pluie à l'ouest de Belle-Ile.",
+     "VISIBILITE : bonne, localement moyenne à mauvaise sous pluie."
+    ]
+   },
+   {
+    "t": "Tendance pour la journée du jeudi 3 décembre",
+    "l": [
+     "VENT : Sud-Est 3 à 4.",
+     "MER : agitée, devenant peu agitée à agitée l'après-midi.",
+     "HOULE : Ouest à Sud-Ouest 1 à 1.5 m, devenant longue d'Ouest à Nord-Ouest vers Penmarc'h l'après-midi.",
+     "TEMPS : nuageux à très nuageux, pluie vers Penmarc'h.",
+     "VISIBILITE : bonne, localement moyenne sous précipitations."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le mercredi 2 décembre 2026, vers 06H15 légales",
+  "prochain": "Prochain bulletin le mercredi 2 décembre 2026, vers 12H30 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-02T03:05:08.352Z"
+  "lu": "2026-12-02T05:42:55.803Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-02 03:00",
-  "h13": 1.7,
-  "hmax": 2.7,
-  "t13": 8.7,
+  "heure": "2026-12-02 06:00",
+  "h13": 1.6,
+  "hmax": 3,
+  "t13": 8.4,
   "dir": null,
   "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="

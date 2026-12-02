@@ -1,224 +1,5 @@
 [
  {
-  "id": "2026-12-01-toiles-de-retz-club-kid",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Club Kid",
-  "date": "2026-12-01",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Comédie dramatique · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-01-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-01",
-  "times": [
-   "14h30",
-   "20h"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-01-toiles-de-retz-il-faut-bruler-maman",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-01",
-  "times": [
-   "17h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-01-toiles-de-retz-jupiter",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Jupiter",
-  "date": "2026-12-01",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-01-toiles-de-retz-paper-tiger",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-12-01",
-  "times": [
-   "17h50"
-  ],
-  "version": "VOST",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-01",
-  "times": [
-   "15h55",
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-01-cinejade-camembert",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Camembert",
-  "date": "2026-12-01",
-  "times": [
-   "14h",
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-01",
-  "times": [
-   "19h55"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-il-faut-bruler-maman",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-01",
-  "times": [
-   "18h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-jupiter",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jupiter",
-  "date": "2026-12-01",
-  "times": [
-   "18h05"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-le-merveilleux-hiver-de-tom-le-chat",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Le Merveilleux hiver de Tom le chat",
-  "date": "2026-12-01",
-  "times": [
-   "17h10"
-  ],
-  "version": "VF",
-  "genre": "Animation, Aventure, Comédie",
-  "kids": true
- },
- {
-  "id": "2026-12-01-cinejade-moulin",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Moulin",
-  "date": "2026-12-01",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-papa-ou-t-es",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Papa où t'es ?",
-  "date": "2026-12-01",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-quelques-mots-d-amour",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Quelques mots d'amour",
-  "date": "2026-12-01",
-  "times": [
-   "18h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie dramatique",
-  "kids": false
- },
- {
-  "id": "2026-12-01-cinejade-wild-horse-nine",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Wild Horse Nine",
-  "date": "2026-12-01",
-  "times": [
-   "16h05"
-  ],
-  "version": "VF",
-  "genre": "Thriller",
-  "kids": false
- },
- {
-  "id": "2026-12-01-saint-joseph-garance",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Garance",
-  "date": "2026-12-01",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-01-saint-joseph-irish-travellers",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Irish Travellers",
-  "date": "2026-12-01",
-  "times": [
-   "18h"
-  ],
-  "version": "VOST",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
-  "id": "2026-12-01-saint-joseph-l-affaire-marie-claire",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "L'Affaire Marie-Claire",
-  "date": "2026-12-01",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Judiciaire, Historique",
-  "kids": false
- },
- {
   "id": "2026-12-02-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -1551,7 +1332,7 @@
   "times": [
    "20h30"
   ],
-  "version": "VF",
+  "version": "VOST",
   "genre": "Divers",
   "kids": false
  },
@@ -1647,8 +1428,8 @@
   "times": [
    "20h30"
   ],
-  "version": "VF",
-  "genre": "Divers",
+  "version": "VOST",
+  "genre": "Divers · avant-première",
   "kids": false
  },
  {
@@ -1661,6 +1442,18 @@
   ],
   "version": "VF",
   "genre": "Thriller",
+  "kids": false
+ },
+ {
+  "id": "2026-12-07-saint-michel-coup-de-coeur-surprise-1-afcae-decembre-2026",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Coup de coeur surprise 1 AFCAE Décembre 2026",
+  "date": "2026-12-07",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Divers · avant-première",
   "kids": false
  },
  {
@@ -1779,7 +1572,7 @@
   "times": [
    "19h15"
   ],
-  "version": "VF",
+  "version": "VOST",
   "genre": "Opéra",
   "kids": false
  },
@@ -1986,6 +1779,42 @@
   ],
   "version": "VF",
   "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-saint-joseph-fais-moi-un-signe",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Fais-moi un signe",
+  "date": "2026-12-11",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-saint-michel-l-affaire-marie-claire",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "L'Affaire Marie-Claire",
+  "date": "2026-12-11",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Judiciaire, Historique",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-atlantique-hamnet",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Hamnet",
+  "date": "2026-12-11",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
   "kids": false
  }
 ]
