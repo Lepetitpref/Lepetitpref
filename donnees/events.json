@@ -16,54 +16,6 @@
   "url": "https://en.pornic.com/exhibition-antho-and-photography-pornic.html"
  },
  {
-  "id": "2026-10-02-expo-clandestines-histoire-ste-pazanne",
-  "title": "Exposition : Les Clandestines de l'histoire",
-  "date": "2026-10-02",
-  "time": "",
-  "place": "Bibliothèque municipale, 32 avenue de la Source",
-  "town": "Sainte-Pazanne",
-  "type": "expo",
-  "category": "Exposition",
-  "org": "Bibliothèque À Livre Ouvert",
-  "desc": "21 panneaux tirés des biographies dessinées de Catel et Bocquet sur des femmes qui ont marqué l'histoire, aux heures d'ouverture de la bibliothèque ; entrée libre.",
-  "url": "https://www.sainte-pazanne.fr/agenda/exposition-2/",
-  "free": true,
-  "kids": true,
-  "end": "2026-11-30"
- },
- {
-  "id": "2026-10-15-expo-malherbe-bernerie",
-  "title": "Exposition « Sur l'Estran » : peintures de Bernard Malherbe",
-  "date": "2026-10-15",
-  "end": "2026-11-30",
-  "time": "",
-  "place": "Bibliothèque Olympe de Gouges, 3 chaussée du Pays de Retz",
-  "town": "La Bernerie-en-Retz",
-  "type": "expo",
-  "category": "Exposition peinture",
-  "org": "Bibliothèque Olympe de Gouges",
-  "desc": "Toiles acryliques d'inspiration marine d'un peintre autodidacte installé à Pornic, aux heures d'ouverture de la bibliothèque ; renseignements au 02 44 06 25 89.",
-  "url": "https://mairie-labernerie.fr/evenement/exposition-bernard-malherbe/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-10-15-expo-sur-l-estran-bernerie",
-  "category": "Exposition",
-  "date": "2026-10-15",
-  "desc": "Exposition de peinture visible aux heures d'ouverture de la bibliothèque, entrée libre. Infos 02 44 06 25 89.",
-  "end": "2026-11-30",
-  "free": true,
-  "kids": false,
-  "org": "Bibliothèque de La Bernerie",
-  "place": "Bibliothèque Olympe de Gouges",
-  "time": "",
-  "title": "Exposition de peinture « Sur l'Estran »",
-  "town": "La Bernerie-en-Retz",
-  "type": "expo",
-  "url": "https://en.pornic.com/exposition-sur-l-estran-la-bernerie-en-retz.html"
- },
- {
   "id": "2026-10-16-expo-champignons-ste-pazanne",
   "title": "Exposition « Cueillette de champignons »",
   "date": "2026-10-16",
@@ -174,29 +126,6 @@
   "url": "https://www.saint-brevin.com/100-famille-a-aquajade.html",
   "days": [
    6
-  ]
- },
- {
-  "id": "2026-11-12-expo-laetitia-siraudeau-paimboeuf",
-  "title": "Exposition de Laetitia Siraudeau",
-  "date": "2026-11-12",
-  "time": "",
-  "place": "Paimbœuf",
-  "town": "Paimbœuf",
-  "type": "expo",
-  "category": "Exposition peinture",
-  "org": "",
-  "desc": "Peintures acryliques abstraites inspirées de l'enfance, des animaux et de la figure féminine ; en semaine 14h-17h, et aussi 9h-12h sauf le mardi ; entrée libre.",
-  "url": "https://www.saint-brevin.com/exposition-artistique-laetitia-siraudeau.html",
-  "free": true,
-  "kids": false,
-  "end": "2026-11-30",
-  "days": [
-   1,
-   2,
-   3,
-   4,
-   5
   ]
  },
  {
@@ -336,51 +265,6 @@
   "free": false,
   "kids": true,
   "end": "2026-12-05"
- },
- {
-  "id": "2026-11-30-histoire-musiques-actuelles-brevin",
-  "title": "Histoire des musiques actuelles",
-  "date": "2026-11-30",
-  "time": "19h15–20h15",
-  "place": "Salle Kouign Amann, 135 avenue du Maréchal Joffre",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "atelier",
-  "category": "Écoute commentée",
-  "org": "École intercommunale de musique",
-  "desc": "Pendant la Semaine pas Banale, un professeur de basse retrace l'évolution des musiques actuelles et amplifiées des années 50 à nos jours, écoutes à l'appui ; sur réservation obligatoire.",
-  "url": "https://www.saint-brevin.com/histoire-des-musiques-actuelles.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-11-30-conseil-municipal-vue",
-  "title": "Conseil municipal de Vue",
-  "date": "2026-11-30",
-  "time": "19h30",
-  "place": "Mairie, salle du conseil municipal, 3 place Sainte-Anne",
-  "town": "Vue",
-  "type": "vielocale",
-  "category": "Conseil municipal",
-  "org": "Mairie de Vue",
-  "desc": "Séance publique du conseil municipal ; convocation et ordre du jour à consulter sur le site de la mairie.",
-  "url": "https://www.mairie-vue.fr/agenda/conseil-municipal-le-30-novembre-2026/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-11-30-concert-shiatsu-corsept",
-  "title": "Concert shiatsu",
-  "date": "2026-11-30",
-  "time": "20h",
-  "place": "Salle Joseph Clavier, 12 rue de la Mairie",
-  "town": "Corsept",
-  "type": "spectacle",
-  "category": "Concert bien-être",
-  "org": "École intercommunale de musique Sud Estuaire",
-  "desc": "Soin shiatsu par les praticiens de Shiatsu Atlantique, en musique avec les Filles du Vent (Semaine pas Banale) ; 5 €, réservation obligatoire.",
-  "url": "https://www.saint-brevin.com/concert-shiatsu.html",
-  "free": false,
-  "kids": false
  },
  {
   "id": "2026-12-01-concours-illuminations-noel-bernerie",
@@ -1575,6 +1459,21 @@
   "kids": true
  },
  {
+  "id": "2026-12-05-traversee-givree-pornic",
+  "title": "La traversée givrée du cœur (Téléthon)",
+  "date": "2026-12-05",
+  "time": "14h30",
+  "place": "Plage de la Noëveillard",
+  "town": "Pornic",
+  "type": "sport",
+  "category": "Nage solidaire",
+  "org": "Pornic Nordic; Swim for the Planet",
+  "desc": "Arrivée à partir de 14h30, plage de la Noëveillard, de nageurs en maillot partis de la plage des Dames à Noirmoutier (environ 15 km dans une eau vers 10 °C, selon la météo) au profit du Téléthon ; village d'animations, vin chaud, café et goûter.",
+  "url": "https://www.pornic.fr/evenement/la-traversee-givree-du-coeur/",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-05-visite-cite-medievale-pornic",
   "category": "Visite guidée",
   "date": "2026-12-05",
@@ -1726,21 +1625,6 @@
   "url": "https://www.saint-brevin.com/conference-rencontre-eric-georgelin-ecrivain-voyageur.html",
   "free": false,
   "kids": false
- },
- {
-  "id": "2026-12-05-traversee-givree-pornic",
-  "title": "La traversée givrée du cœur (Téléthon)",
-  "date": "2026-12-05",
-  "time": "15h",
-  "place": "Plage de la Noëveillard",
-  "town": "Pornic",
-  "type": "sport",
-  "category": "Nage solidaire",
-  "org": "Pornic Nordic; Swim for the Planet",
-  "desc": "Arrivée vers 15h de nageurs en maillot partis de Noirmoutier (environ 15 km en eau froide, selon la météo) au profit du Téléthon; village d'animations, baignade publique et restauration sur place.",
-  "url": "https://www.pornic.fr/evenement/la-traversee-givree-du-coeur/",
-  "free": true,
-  "kids": true
  },
  {
   "id": "2026-12-05-chalets-gourmands-st-viaud",
@@ -2211,6 +2095,21 @@
   "url": "https://www.pornic.fr/evenement/concert-par-lensemble-vocal-de-pornic/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2026-12-06-retro-gaming-villa-cosare-bernerie",
+  "title": "Dimanche animé : rétro gaming",
+  "date": "2026-12-06",
+  "time": "16h",
+  "place": "Villa Cosare, rue de la Corderie",
+  "town": "La Bernerie-en-Retz",
+  "type": "jeux",
+  "category": "Animation du dimanche",
+  "org": "Restaurant Villa Cosare",
+  "desc": "Jeux d'arcade et consoles rétro au restaurant Villa Cosare. Dès 16h et jusqu'au soir, goûter puis apéritif et tapas ; ouvert à tous ; 02 51 18 42 59.",
+  "url": "https://www.pornic.com/les-dimanches-animes-de-villa-cosare-la-bernerie-en-retz.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-06-bourse-auto-moto-st-hilaire",
@@ -3096,19 +2995,19 @@
   "url": "https://casino-pornic.partouche.com/spectacles/11323/edgar-yves-jr-vigilance"
  },
  {
-  "id": "2026-12-11-mon-premier-cinema-prefailles",
-  "title": "Festival « Mon premier cinéma »",
-  "date": "2026-12-11",
-  "time": "20h30",
+  "title": "Festival « Mon premier festival, Les ados au zénith »",
   "place": "Cinéma L'Atlantique, 5 Grande Rue",
   "town": "Préfailles",
   "type": "spectacle",
   "category": "Cinéma",
   "org": "Cinéma L'Atlantique",
-  "desc": "Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection); inscriptions des jeunes à la préparation : cinema.atlantique@gmail.com.",
-  "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
+  "url": "https://www.prefailles.fr/agenda/mon-premier-festival-les-ados-au-zenith/",
   "free": false,
-  "kids": true
+  "kids": true,
+  "id": "2026-12-11-mon-premier-cinema-prefailles",
+  "date": "2026-12-11",
+  "time": "20h30",
+  "desc": "Soirée d'ouverture avec Hamnet, projeté en VO. Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection)."
  },
  {
   "id": "2026-12-11-jeux-de-role-ste-pazanne",
@@ -3543,6 +3442,21 @@
   "kids": true
  },
  {
+  "title": "Festival « Mon premier festival, Les ados au zénith »",
+  "place": "Cinéma L'Atlantique, 5 Grande Rue",
+  "town": "Préfailles",
+  "type": "spectacle",
+  "category": "Cinéma",
+  "org": "Cinéma L'Atlantique",
+  "url": "https://www.prefailles.fr/agenda/mon-premier-festival-les-ados-au-zenith/",
+  "free": false,
+  "kids": true,
+  "id": "2026-12-12-mon-premier-cinema-doc-prefailles",
+  "date": "2026-12-12",
+  "time": "18h",
+  "desc": "Projection du documentaire Papa où t'es ? en présence de Nico, créateur de contenu. Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection)."
+ },
+ {
   "id": "2026-12-12-feu-artifice-noel-bernerie",
   "category": "Feu d'artifice",
   "date": "2026-12-12",
@@ -3662,19 +3576,19 @@
   "kids": false
  },
  {
-  "id": "2026-12-12-mon-premier-cinema-prefailles",
-  "title": "Festival « Mon premier cinéma »",
-  "date": "2026-12-12",
-  "time": "20h30",
+  "title": "Festival « Mon premier festival, Les ados au zénith »",
   "place": "Cinéma L'Atlantique, 5 Grande Rue",
   "town": "Préfailles",
   "type": "spectacle",
   "category": "Cinéma",
   "org": "Cinéma L'Atlantique",
-  "desc": "Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection); inscriptions des jeunes à la préparation : cinema.atlantique@gmail.com.",
-  "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
+  "url": "https://www.prefailles.fr/agenda/mon-premier-festival-les-ados-au-zenith/",
   "free": false,
-  "kids": true
+  "kids": true,
+  "id": "2026-12-12-mon-premier-cinema-prefailles",
+  "date": "2026-12-12",
+  "time": "20h30",
+  "desc": "Projection de 15/18, le film de Cédric Kahn. Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection)."
  },
  {
   "id": "2026-12-12-semaine-musicale-noel-pornic",
@@ -3918,6 +3832,21 @@
   "kids": false
  },
  {
+  "id": "2026-12-13-blind-test-villa-cosare-bernerie",
+  "title": "Dimanche animé : blind test",
+  "date": "2026-12-13",
+  "time": "16h",
+  "place": "Villa Cosare, rue de la Corderie",
+  "town": "La Bernerie-en-Retz",
+  "type": "jeux",
+  "category": "Animation du dimanche",
+  "org": "Restaurant Villa Cosare",
+  "desc": "Blind test général au restaurant Villa Cosare. Dès 16h et jusqu'au soir, goûter puis apéritif et tapas ; ouvert à tous ; 02 51 18 42 59.",
+  "url": "https://www.pornic.com/les-dimanches-animes-de-villa-cosare-la-bernerie-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-13-meslay-poche-pornic",
   "date": "2026-12-13",
   "time": "16h",
@@ -3962,19 +3891,19 @@
   "kids": true
  },
  {
-  "id": "2026-12-13-mon-premier-cinema-prefailles",
-  "title": "Festival « Mon premier cinéma »",
-  "date": "2026-12-13",
-  "time": "17h",
+  "title": "Festival « Mon premier festival, Les ados au zénith »",
   "place": "Cinéma L'Atlantique, 5 Grande Rue",
   "town": "Préfailles",
   "type": "spectacle",
   "category": "Cinéma",
   "org": "Cinéma L'Atlantique",
-  "desc": "Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection); inscriptions des jeunes à la préparation : cinema.atlantique@gmail.com.",
-  "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
+  "url": "https://www.prefailles.fr/agenda/mon-premier-festival-les-ados-au-zenith/",
   "free": false,
-  "kids": true
+  "kids": true,
+  "id": "2026-12-13-mon-premier-cinema-prefailles",
+  "date": "2026-12-13",
+  "time": "17h",
+  "desc": "Film de clôture : Le Comte de Monte-Cristo, suivi d'un moment de convivialité. Festival programmé et animé par des jeunes de 14 à 18 ans (choix des films, accueil, projection)."
  },
  {
   "id": "2026-12-13-vide-grenier-secours-catholique-pornic",
@@ -5176,6 +5105,22 @@
   "kids": false
  },
  {
+  "id": "2026-12-19-dj-set-barbe-bleue-pornic",
+  "title": "DJ set du collectif Barbe Bleue",
+  "date": "2026-12-19",
+  "end": "2026-12-23",
+  "time": "19h",
+  "place": "Esplanade de la Ria",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "DJ set de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Chaque soir à partir de 19h pendant les fêtes, le collectif Barbe Bleue passe des disques en plein air sur l'esplanade de la Ria ; gratuit, tout public.",
+  "url": "https://www.pornic.com/dj-set-par-le-collectif-barbe-bleue-pornic.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-19-festi-noel-st-cyr-villeneuve",
   "title": "Festival saint-cyrien de Noël",
   "date": "2026-12-19",
@@ -5337,6 +5282,21 @@
   "org": "Ville de Pornic",
   "desc": "Tour de contes pour tous les âges par la conteuse Anne Tessier, au Village de Noël.",
   "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": false,
+  "kids": true
+ },
+ {
+  "id": "2026-12-20-quiz-pulls-moches-villa-cosare-bernerie",
+  "title": "Dimanche animé : apéro quiz et pulls moches de Noël",
+  "date": "2026-12-20",
+  "time": "16h",
+  "place": "Villa Cosare, rue de la Corderie",
+  "town": "La Bernerie-en-Retz",
+  "type": "jeux",
+  "category": "Animation du dimanche",
+  "org": "Restaurant Villa Cosare",
+  "desc": "Apéro quiz au restaurant Villa Cosare, un verre offert au pull de Noël le plus improbable. Dès 16h et jusqu'au soir, goûter puis apéritif et tapas ; ouvert à tous ; 02 51 18 42 59.",
+  "url": "https://www.pornic.com/les-dimanches-animes-de-villa-cosare-la-bernerie-en-retz.html",
   "free": false,
   "kids": true
  },
@@ -6168,6 +6128,22 @@
   "kids": true
  },
  {
+  "id": "2026-12-26-dj-set-barbe-bleue-pornic",
+  "title": "DJ set du collectif Barbe Bleue",
+  "date": "2026-12-26",
+  "end": "2026-12-27",
+  "time": "19h",
+  "place": "Esplanade de la Ria",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "DJ set de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Samedi et dimanche à partir de 19h, le collectif Barbe Bleue passe des disques en plein air sur l'esplanade de la Ria ; gratuit, tout public.",
+  "url": "https://www.pornic.com/dj-set-par-le-collectif-barbe-bleue-pornic.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-26-quelles-vies-poche-pornic",
   "title": "Comédie : « Quelles vies ! » de Tim Solac",
   "date": "2026-12-26",
@@ -6181,6 +6157,21 @@
   "url": "https://www.pornic.com/comedie-quelles-vies-pornic.html",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2026-12-27-karaoke-villa-cosare-bernerie",
+  "title": "Dimanche animé : grand karaoké",
+  "date": "2026-12-27",
+  "time": "16h",
+  "place": "Villa Cosare, rue de la Corderie",
+  "town": "La Bernerie-en-Retz",
+  "type": "jeux",
+  "category": "Animation du dimanche",
+  "org": "Restaurant Villa Cosare",
+  "desc": "Grand karaoké au restaurant Villa Cosare, petits cadeaux pour les plus téméraires. Dès 16h et jusqu'au soir, goûter puis apéritif et tapas ; ouvert à tous ; 02 51 18 42 59.",
+  "url": "https://www.pornic.com/les-dimanches-animes-de-villa-cosare-la-bernerie-en-retz.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-27-quelles-vies-poche-pornic",
@@ -6714,6 +6705,21 @@
   "free": false,
   "kids": true,
   "ageMin": 5
+ },
+ {
+  "id": "2026-12-31-nouvel-an-collectif-tbk-pornic",
+  "title": "Nouvel An électro du Collectif TBK",
+  "date": "2026-12-31",
+  "time": "18h",
+  "place": "Espace culturel du Val Saint-Martin, rue Jules Ferry",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "Réveillon, musiques électroniques",
+  "org": "Collectif TBK",
+  "desc": "Douze heures de techno, tekno et dub (DJ sets et live, artistes de la région) de 18h à 6h pour passer à 2027 ; billets sur HelloAsso, 8 € (early), 10 € ou 12 € (late).",
+  "url": "https://www.pornic.fr/evenement/les-pecheries/",
+  "free": false,
+  "kids": false
  },
  {
   "id": "2026-12-31-grain-2-curiosite-poche-pornic",
@@ -8474,6 +8480,21 @@
   "kids": true
  },
  {
+  "id": "2027-02-06-kevin-double-quartet-pornic",
+  "title": "Concert : Kévin Doublé Quartet, jazz blues",
+  "date": "2027-02-06",
+  "time": "21h",
+  "place": "Amphithéâtre Thomas Narcejac, rue Rostislaw Loukianoff",
+  "town": "Pornic",
+  "type": "spectacle",
+  "category": "Concert jazz blues",
+  "org": "Arts et Culture à Pornic (ACAP)",
+  "desc": "Kévin Doublé, prix du Hot Club de France, en quartet avec piano, contrebasse et batterie, pour un répertoire original de blues et de jazz ; 20 €, réduit 15 €, gratuit pour les moins de 12 ans.",
+  "url": "https://www.pornic.fr/evenement/kevin-double/",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-02-06-broderie-moutiers",
   "title": "Cours de broderie d'art",
   "date": "2027-02-06",
@@ -8696,16 +8717,16 @@
  },
  {
   "id": "2027-02-12-concertino-bernold-rossfelder-pornic",
-  "title": "Concertino : Philippe Bernold et Emmanuel Rossfelder",
+  "title": "Concertino : la guitare et la flûte, une histoire d'amour ?",
   "date": "2027-02-12",
   "time": "20h30",
   "place": "Espace culturel du Val Saint-Martin, rue Jules Ferry",
   "town": "Pornic",
   "type": "spectacle",
   "category": "Concert classique",
-  "org": "Ville de Pornic",
-  "desc": "Duo flûte et guitare de la saison des Concertinos ; renseignements à l'office de tourisme (02 40 82 04 40).",
-  "url": "https://www.jds.fr/pornic/concerts/concertino-philippe-bernold-et-emmanuel-rossfelder-1762501_A",
+  "org": "Musica Pornic",
+  "desc": "Le flûtiste Philippe Bernold et le guitariste Emmanuel Rossfelder en duo pour un nouveau Concertino de Pornic ; 26 €, 5 € pour les moins de 18 ans et étudiants de moins de 25 ans, réservation sur Billetweb.",
+  "url": "https://www.pornic.fr/evenement/la-guitare-et-la-flute-une-histoire-damour/",
   "free": false,
   "kids": false
  },
@@ -9205,5 +9226,51 @@
   "url": "https://casino-pornic.partouche.com/spectacles/13326/soiree-disco---night-fever",
   "free": false,
   "kids": false
+ },
+ {
+  "title": "Spectacle enfants : Quand le chat n'est pas là… ça part en live !",
+  "date": "2027-03-03",
+  "place": "Le Canotier, 7 avenue des Frères Lumière",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Spectacle jeune public",
+  "org": "Le Canotier",
+  "desc": "Concert pour enfants plein d'humour de Lilie Printemps et Damien Joëts (chansons, guitare, bruitages) ; tarif unique 9 €, réservation au 02 52 80 00 75 ou en ligne.",
+  "url": "https://www.le-canotier.net/%C3%A9v%C3%A8nement/quand-le-chat-nest-pas-la-ca-part-en-live/",
+  "free": false,
+  "kids": true,
+  "id": "2027-03-03-chat-pas-la-canotier-brevin",
+  "time": "10h30"
+ },
+ {
+  "id": "2027-03-03-ne-m-attends-pas-brevin",
+  "title": "Spectacle : Ne m'attends pas (marionnettes)",
+  "date": "2027-03-03",
+  "time": "11h",
+  "place": "Salle Étoile de Jade, avenue Georges Brassens",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Marionnettes",
+  "org": "Ville de Saint-Brevin-les-Pins",
+  "desc": "Spectacle de marionnettes à gaine et d'images animées sur une maison partie sans son habitant (40 min, dès 4 ans) ; tarif unique 4 €, service culturel 02 40 64 44 44.",
+  "url": "https://www.saint-brevin.fr/agenda/spectacle-ne-mattends-pas/",
+  "free": false,
+  "kids": true,
+  "ageMin": 4
+ },
+ {
+  "title": "Spectacle enfants : Quand le chat n'est pas là… ça part en live !",
+  "date": "2027-03-03",
+  "place": "Le Canotier, 7 avenue des Frères Lumière",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Spectacle jeune public",
+  "org": "Le Canotier",
+  "desc": "Concert pour enfants plein d'humour de Lilie Printemps et Damien Joëts (chansons, guitare, bruitages) ; tarif unique 9 €, réservation au 02 52 80 00 75 ou en ligne.",
+  "url": "https://www.le-canotier.net/%C3%A9v%C3%A8nement/quand-le-chat-nest-pas-la-ca-part-en-live/",
+  "free": false,
+  "kids": true,
+  "id": "2027-03-03-chat-pas-la-15h-canotier-brevin",
+  "time": "15h"
  }
 ]
