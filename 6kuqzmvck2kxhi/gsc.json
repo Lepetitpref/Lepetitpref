@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-03T04:18:09+00:00",
+ "maj": "2026-12-04T05:33:35+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 15,
-  "aff": 180,
-  "ctr": 0.083,
-  "pos": 26.2
+  "clics": 16,
+  "aff": 202,
+  "ctr": 0.079,
+  "pos": 26.5
  },
  "jours": [
   {
@@ -83,44 +83,56 @@
   },
   {
    "d": "2026-12-02",
+   "clics": 1,
+   "aff": 11,
+   "pos": 38.5
+  },
+  {
+   "d": "2026-12-03",
    "clics": 0,
-   "aff": 6,
-   "pos": 33.8
+   "aff": 17,
+   "pos": 24.8
   }
  ],
  "pages_28j": [
   {
    "page": "/",
    "clics": 10,
-   "aff": 17,
-   "pos": 2
+   "aff": 19,
+   "pos": 3.2
   },
   {
    "page": "/agenda/",
-   "clics": 4,
-   "aff": 66,
-   "pos": 15.6
+   "clics": 5,
+   "aff": 72,
+   "pos": 14.9
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 51,
-   "pos": 18.0
+   "aff": 60,
+   "pos": 20.1
   },
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 40,
-   "pos": 59.7
+   "aff": 44,
+   "pos": 60.1
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 19,
-   "pos": 20.9
+   "aff": 20,
+   "pos": 21.1
   }
  ],
  "recherches_28j": [
+  {
+   "q": "cinema pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 57
+  },
   {
    "q": "cinéma le chaudron",
    "clics": 0,
@@ -140,6 +152,18 @@
    "pos": 71.5
   },
   {
+   "q": "maree por.ic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 71
+  },
+  {
+   "q": "prefailles",
+   "clics": 0,
+   "aff": 2,
+   "pos": 26
+  },
+  {
    "q": "prefailles marché",
    "clics": 0,
    "aff": 3,
@@ -148,8 +172,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 9,
-   "pos": 25.7
+   "aff": 10,
+   "pos": 25.6
   }
  ]
 }
