@@ -283,21 +283,6 @@
   "url": "https://en.pornic.com/concours-d-illuminations-de-noel-la-bernerie-en-retz.html"
  },
  {
-  "id": "2026-12-01-escale-vigneronne-chateau-pornic",
-  "category": "Dîner gastronomique",
-  "date": "2026-12-01",
-  "desc": "Soirée unique mêlant patrimoine du château, vins du Domaine des Hautes Noëlles et cuisine du restaurant Saint Paul de Préfailles; renseignements au 02 40 31 53 49.",
-  "free": false,
-  "kids": false,
-  "org": "Château de Pornic, Domaine des Hautes Noëlles et restaurant Saint Paul",
-  "place": "Château de Pornic, 2 rue Fernand de Mun",
-  "time": "",
-  "title": "L'Escale vigneronne : dîner gastronomique au château de Pornic",
-  "town": "Pornic",
-  "type": "fete",
-  "url": "https://www.fest.fr/escale-vigneronne---diner-gastronomique-au-chateau-de-pornic-2738505.html"
- },
- {
   "id": "2026-12-01-expo-photo-bernerie",
   "category": "Exposition photo",
   "date": "2026-12-01",
@@ -312,112 +297,6 @@
   "town": "La Bernerie-en-Retz",
   "type": "expo",
   "url": "https://en.pornic.com/exposition-bicentenaire-de-la-photographie-la-bernerie-en-retz.html"
- },
- {
-  "town": "Saint-Brevin-les-Pins",
-  "type": "atelier",
-  "org": "L'Aiguille des Pins",
-  "place": "272 avenue de Mindin",
-  "free": false,
-  "kids": false,
-  "id": "2026-12-01-atelier-crochet-brevin",
-  "title": "Atelier crochet : bonnet et chapeau",
-  "date": "2026-12-01",
-  "time": "10h30–12h",
-  "category": "Atelier crochet",
-  "desc": "Préparation des cadeaux de Noël : bonnet et chapeau au crochet ; programme sur le site de L'Aiguille des Pins.",
-  "url": "https://www.jds.fr/saint-nazaire/activite-experience/ateliers/atelier-crochet-1835010_A"
- },
- {
-  "id": "2026-12-01-visite-distillerie-168-pornic",
-  "category": "Visite d'entreprise",
-  "date": "2026-12-01",
-  "desc": "Visite commentée d'une heure de la distillerie artisanale (whisky, gin, vodka, pastis…), réservation obligatoire (billets aux offices de tourisme).",
-  "free": false,
-  "kids": false,
-  "org": "Distillerie 168",
-  "place": "Distillerie 168, Les Réautés",
-  "time": "11h",
-  "title": "Visite de la Distillerie 168",
-  "town": "Pornic",
-  "type": "nature",
-  "url": "https://www.pornic.com/visite-de-la-distillerie-168-pornic.html"
- },
- {
-  "id": "2026-12-01-cyclistes-brillez-gare-pornic",
-  "title": "Cyclistes, brillez ! (place de la Gare)",
-  "date": "2026-12-01",
-  "time": "17h30–19h30",
-  "place": "Place de la Gare",
-  "town": "Pornic",
-  "type": "vielocale",
-  "category": "Vélo",
-  "org": "Pornic agglo Pays de Retz",
-  "desc": "Stand de Pornic agglo sur l'éclairage des vélos : contrôle gratuit avec l'association Place aux vélos en Retz, équipement offert et conseils pour rouler de nuit; gratuit, sans réservation.",
-  "url": "https://www.pornicagglo.fr/evenement/cyclistes-brillez-3/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-01-decoration-nature-st-hilaire",
-  "title": "Atelier décoration nature",
-  "date": "2026-12-01",
-  "time": "18h–19h30",
-  "place": "La Ferme à Cultures, La Prise",
-  "town": "Saint-Hilaire-de-Chaléons",
-  "type": "atelier",
-  "category": "Atelier créatif",
-  "org": "La Ferme à Cultures",
-  "desc": "Création de décorations avec des matériaux et végétaux récoltés dans la nature, matériel fourni, dès 10 ans ; 15 €, réservation auprès de l'association.",
-  "url": "https://www.pornic.com/decoration-nature-st-hilaire-de-chaleons-1.html",
-  "free": false,
-  "kids": true,
-  "ageMin": 10
- },
- {
-  "id": "2026-12-01-jam-jazz-brevin",
-  "title": "La Jam Jazz",
-  "date": "2026-12-01",
-  "time": "19h30",
-  "place": "Salle Kouign Amann, 135 avenue du Maréchal Joffre",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "category": "Jazz",
-  "org": "École intercommunale de musique",
-  "desc": "Jam session de la Semaine pas Banale : des musiciens improvisent librement sur des thèmes connus ; entrée libre sans réservation.",
-  "url": "https://www.saint-brevin.com/la-jam-jazz.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-01-soiree-video-budapest-brevin",
-  "title": "Soirée vidéo : courts métrages et « Budapest côté ville »",
-  "date": "2026-12-01",
-  "time": "20h30",
-  "place": "Espace Boby Lapointe, 108 avenue du Maréchal Joffre",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "category": "Projection vidéo",
-  "org": "",
-  "desc": "Projection de courts métrages de vidéastes amateurs et d'un film sur Budapest, tout public ; entrée libre, salle accessible PMR.",
-  "url": "https://www.saint-brevin.com/soiree-video-courts-metrages-et-budapest.html",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-01-ateliers-habitat-senior-chaumes",
-  "title": "Atelier habitat sénior",
-  "date": "2026-12-01",
-  "time": "9h30",
-  "place": "Maison des Jeunes, 28 rue du Stade",
-  "town": "Chaumes-en-Retz",
-  "type": "atelier",
-  "category": "Atelier seniors",
-  "org": "CLIC Pornic Agglo – Pays de Retz (animé par l'association Loki Ora)",
-  "desc": "Atelier de trois journées (3 novembre, 1er et 15 décembre, de 9h30 à 16h30) pour réfléchir à son futur logement en avançant en âge : informations, rencontres de professionnels, visites; gratuit, inscription obligatoire auprès du CLIC (02 40 39 80 40, clic@pornicagglo.fr).",
-  "url": "https://www.laplainesurmer.fr/agenda/ateliers-habitat-senior/",
-  "free": true,
-  "kids": false
  },
  {
   "id": "2026-12-02-contes-en-musique-st-pere",
@@ -1342,16 +1221,16 @@
   "id": "2026-12-05-marche-noel-plaine",
   "category": "Marché de Noël",
   "date": "2026-12-05",
-  "desc": "Marché de Noël de l'Association des commerçants et artisans (ACALP) avec plus de 25 exposants, de 10h à 18h : Père Noël, vin chaud, crêpes, huîtres, balade à poney, jeux pour enfants, pêche à la ligne, atelier maquillage, tombola et food-truck; entrée gratuite; défilé de la batterie-fanfare Le Réveil Plainais vers 11h dans le bourg (à confirmer).",
+  "desc": "Marché de Noël de l'Association des artisans et commerçants (ACALP) avec plus de 30 exposants, de 10h à 18h : Père Noël, jeux, pêche à la ligne, maquillage, balade à poney, château gonflable, tombola, vin chaud, crêpes, huîtres et food-truck; défilé du Réveil Plainais à 11h; entrée gratuite.",
   "free": true,
   "kids": true,
   "org": "ACALP",
-  "place": "Salle des Sports et Loisirs, 10 avenue des Sports",
+  "place": "Espace Sports et Loisirs",
   "time": "10h–18h",
   "title": "Marché de Noël de La Plaine-sur-Mer",
   "town": "La Plaine-sur-Mer",
   "type": "fete",
-  "url": "https://www.laplainesurmer.fr/wp-content/uploads/2026/11/Echo-plainais-n%C2%B0187.pdf"
+  "url": "https://www.laplainesurmer.fr/agenda/marche-de-noel-acalp/"
  },
  {
   "id": "2026-12-05-telethon-bernerie",
@@ -2616,6 +2495,21 @@
   "url": "https://www.pornic.fr/evenement/la-vie-sociale-rue-de-la-source-ses-commerces-ses-entreprises-dans-les-annees-1950-60/",
   "org": "Pornic Histoire",
   "free": false,
+  "kids": false
+ },
+ {
+  "id": "2026-12-09-reunion-nappes-brevin",
+  "title": "Réunion publique : inondations par remontée de nappes",
+  "date": "2026-12-09",
+  "time": "18h",
+  "place": "Salle des Dunes, 17 avenue Jules-Verne",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "vielocale",
+  "category": "Réunion publique",
+  "org": "Ville de Saint-Brevin-les-Pins et Communauté de communes Sud Estuaire",
+  "desc": "Présentation du programme d'études sur les inondations par remontée de nappes à Saint-Brevin (cartographie des nappes par le BRGM, réseau de piézomètres…) ; ouverte à tous.",
+  "url": "https://www.saint-brevin.fr/agenda/reunion-publique/",
+  "free": true,
   "kids": false
  },
  {
@@ -3936,6 +3830,21 @@
   "kids": false
  },
  {
+  "id": "2026-12-14-conseil-municipal-brevin",
+  "title": "Conseil municipal",
+  "date": "2026-12-14",
+  "time": "19h30",
+  "place": "Mairie, 1 place de l'Hôtel de Ville",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "vielocale",
+  "category": "Conseil municipal",
+  "org": "Ville de Saint-Brevin-les-Pins",
+  "desc": "Séance publique du conseil municipal, retransmise en direct sur la page Facebook de la Ville ; ordre du jour à venir.",
+  "url": "https://www.saint-brevin.fr/agenda/conseil-municipal/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2026-12-14-conseil-municipal-corsept",
   "title": "Conseil municipal",
   "date": "2026-12-14",
@@ -4325,6 +4234,21 @@
   "kids": false
  },
  {
+  "id": "2026-12-16-quartier-dans-la-ville-brevin",
+  "title": "Un quartier dans la ville : rencontre avec les élus",
+  "date": "2026-12-16",
+  "time": "18h",
+  "place": "Salle de l'Estuaire, 1 allée de la Loire",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "vielocale",
+  "category": "Réunion publique",
+  "org": "Ville de Saint-Brevin-les-Pins",
+  "desc": "Première des rencontres publiques de quartier avec les élus (actualité de la ville, questions, projets) ; ouverte à tous, quel que soit le quartier, questions possibles à l'avance sur le site de la Ville.",
+  "url": "https://www.saint-brevin.fr/agenda/un-quartier-dans-la-ville/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2026-12-16-semaine-musicale-noel-pornic",
   "title": "Semaine musicale de Noël : ensembles et Parcours Découverte",
   "date": "2026-12-16",
@@ -4697,9 +4621,9 @@
   "town": "Préfailles",
   "type": "spectacle",
   "category": "Théâtre",
-  "org": "Atelier théâtre de Préfailles",
-  "desc": "Les 12-17 ans de l'atelier « Théâtre et Scène » de Préfailles jouent des extraits de pièces de Molière pour clore leur premier trimestre; entrée libre.",
-  "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
+  "org": "Compagnie Népenthès-Théâtre (atelier ados Théâtre & scène)",
+  "desc": "Les ados de l'atelier « Théâtre & scène » jouent des extraits de Molière (« La comtesse d'Escarbagnas », « Le Tartuffe », « La princesse d'Élide »…), spectacle d'1h15; entrée libre dans la limite des places disponibles.",
+  "url": "https://www.prefailles.fr/agenda/latelier-ados-theatre-scene-de-prefailles-presente-moliere/",
   "free": true,
   "kids": true
  },
@@ -4805,6 +4729,23 @@
   ]
  },
  {
+  "id": "2026-12-19-atelier-objet-deco-jardin-retz-pornic",
+  "title": "Atelier enfants : création d'un objet déco (4-11 ans)",
+  "date": "2026-12-19",
+  "time": "10h30–12h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier créatif d'1h30 en petit groupe, sans accompagnant : chaque enfant réalise un objet décoratif sur le thème de la nature et le rapporte ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-creation-objet-deco-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
+ },
+ {
   "id": "2026-12-19-decoration-nature-st-hilaire",
   "title": "Atelier décoration nature",
   "date": "2026-12-19",
@@ -4867,6 +4808,23 @@
   "kids": true,
   "ageMin": 5,
   "ageMax": 15
+ },
+ {
+  "id": "2026-12-19-atelier-metal-jardin-retz-pornic",
+  "title": "Atelier enfants : métal à repousser (4-11 ans)",
+  "date": "2026-12-19",
+  "time": "13h30–15h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Initiation au métal à repousser en 1h30 (5 enfants au plus, sans accompagnant) pour créer une suspension en relief, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-metal-a-repousser-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
  },
  {
   "id": "2026-12-19-atelier-parents-enfants-cirque-brevin",
@@ -4961,6 +4919,21 @@
   "kids": true
  },
  {
+  "id": "2026-12-19-conf-anne-mandeville-bernerie",
+  "title": "Conférence : l'œuvre d'Anne Mandeville",
+  "date": "2026-12-19",
+  "time": "15h",
+  "place": "Nouvelle Maison de l'Histoire, rue du Clos du Pin",
+  "town": "La Bernerie-en-Retz",
+  "type": "vielocale",
+  "category": "Conférence",
+  "org": "Société d'histoire du Pays de Retz (SHPR)",
+  "desc": "Dernière conférence de l'année : le parcours et les tableaux du pays de Retz de la peintre Anne Mandeville, présentés par la vice-présidente de la SHPR ; 5 € pour les non-adhérents, réservation à contact@shpr.fr.",
+  "url": "https://www.pornic.com/conference-loeuvre-danne-mandeville-la-bernerie-en-retz.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2026-12-19-pr-paillette-brevin",
   "title": "Spectacle enfants : Pr Paillette – La Fabrique à Cadeaux",
   "date": "2026-12-19",
@@ -4991,6 +4964,23 @@
   "type": "fete",
   "url": "https://www.pornic.com/arrivee-du-pere-noel-a-tharon-plage-st-michel-chef-chef.html",
   "org": "Association des commerçants et artisans de Tharon-Plage / Saint-Michel-Chef-Chef"
+ },
+ {
+  "id": "2026-12-19-atelier-argile-jardin-retz-pornic",
+  "title": "Atelier enfants : l'argile (4-11 ans)",
+  "date": "2026-12-19",
+  "time": "15h30–17h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier enfants d'1h30 sans accompagnant : modelage d'argile pour créer médaillons et suspensions, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-4-a-11-ans-l-argile-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
  },
  {
   "id": "2026-12-19-visite-bains-de-mer-pornic",
@@ -6035,6 +6025,23 @@
   "kids": true
  },
  {
+  "id": "2026-12-26-atelier-argile-jardin-retz-pornic",
+  "title": "Atelier enfants : l'argile (4-11 ans)",
+  "date": "2026-12-26",
+  "time": "10h30–12h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier enfants d'1h30 sans accompagnant : modelage d'argile pour créer médaillons et suspensions, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-4-a-11-ans-l-argile-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
+ },
+ {
   "id": "2026-12-26-visite-port-ville-haute-pornic",
   "category": "Visite guidée",
   "date": "2026-12-26",
@@ -6080,6 +6087,23 @@
   "free": false,
   "kids": true,
   "ageMin": 5
+ },
+ {
+  "id": "2026-12-26-atelier-metal-jardin-retz-pornic",
+  "title": "Atelier enfants : métal à repousser (4-11 ans)",
+  "date": "2026-12-26",
+  "time": "15h30–17h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Initiation au métal à repousser en 1h30 (5 enfants au plus, sans accompagnant) pour créer une suspension en relief, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-metal-a-repousser-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
  },
  {
   "id": "2026-12-26-chalets-gourmands-st-viaud",
@@ -6299,6 +6323,23 @@
   "ageMax": 7
  },
  {
+  "id": "2026-12-28-atelier-argile-jardin-retz-pornic",
+  "title": "Atelier enfants : l'argile (4-11 ans)",
+  "date": "2026-12-28",
+  "time": "15h30–17h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier enfants d'1h30 sans accompagnant : modelage d'argile pour créer médaillons et suspensions, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-4-a-11-ans-l-argile-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
+ },
+ {
   "id": "2026-12-28-magie-rollini-poche-pornic",
   "title": "Magie : « Hasard ou coïncidence ? » de Gilles Rollini",
   "date": "2026-12-28",
@@ -6487,6 +6528,23 @@
   "ageMin": 5
  },
  {
+  "id": "2026-12-30-atelier-metal-jardin-retz-pornic",
+  "title": "Atelier enfants : métal à repousser (4-11 ans)",
+  "date": "2026-12-30",
+  "time": "10h30–12h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Initiation au métal à repousser en 1h30 (5 enfants au plus, sans accompagnant) pour créer une suspension en relief, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-metal-a-repousser-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
+ },
+ {
   "id": "2026-12-30-plantons-27-arbres-bernerie",
   "title": "Plantons 27 arbres pour 2027",
   "date": "2026-12-30",
@@ -6500,6 +6558,23 @@
   "url": "https://www.pornic.com/plantons-27-arbres-pour-2027-la-bernerie-en-retz.html",
   "free": true,
   "kids": true
+ },
+ {
+  "id": "2026-12-30-atelier-objet-deco-jardin-retz-pornic",
+  "title": "Atelier enfants : création d'un objet déco (4-11 ans)",
+  "date": "2026-12-30",
+  "time": "13h30–15h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier créatif d'1h30 en petit groupe, sans accompagnant : chaque enfant réalise un objet décoratif sur le thème de la nature et le rapporte ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-creation-objet-deco-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
  },
  {
   "id": "2026-12-30-atelier-bijou-brevin",
@@ -6547,6 +6622,23 @@
   "free": false,
   "kids": true,
   "ageMin": 5
+ },
+ {
+  "id": "2026-12-30-atelier-argile-jardin-retz-pornic",
+  "title": "Atelier enfants : l'argile (4-11 ans)",
+  "date": "2026-12-30",
+  "time": "15h30–17h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier enfants d'1h30 sans accompagnant : modelage d'argile pour créer médaillons et suspensions, matériel et collation compris ; 19 €, réservation obligatoire dans les offices de tourisme de Destination Pornic.",
+  "url": "https://www.pornic.com/ateliers-d-anne-laure-4-a-11-ans-l-argile-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
  },
  {
   "id": "2026-12-30-visite-heures-sombres-pornic",
@@ -6949,6 +7041,22 @@
   "end": "2027-01-03"
  },
  {
+  "id": "2027-01-02-vide-resto-le-21-pornic",
+  "title": "Le 21 : vide-resto avant travaux",
+  "date": "2027-01-02",
+  "end": "2027-01-03",
+  "time": "9h–18h",
+  "place": "Restaurant Le 21, plage de la Birochère",
+  "town": "Pornic",
+  "type": "brocante",
+  "category": "Déstockage",
+  "org": "Le 21",
+  "desc": "Le restaurant de la Birochère vend son matériel et son mobilier avant travaux (tables, verres, éléments de bar, assiettes, décoration) ; entrée libre, prévoir de quoi transporter ses achats.",
+  "url": "https://www.pornic.com/le-21-vide-resto-pornic.html",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-01-03-expo-vehicules-anciens-st-michel",
   "title": "Exposition de véhicules anciens",
   "date": "2027-01-03",
@@ -6962,6 +7070,22 @@
   "url": "https://www.pornic.com/exposition-de-vehicules-anciens-st-michel-chef-chef.html",
   "free": true,
   "kids": true
+ },
+ {
+  "id": "2027-01-03-ptits-cinephiles-bernerie",
+  "title": "Les p'tits cinéphiles + atelier : « Les ours gloutons au Pôle Nord »",
+  "date": "2027-01-03",
+  "time": "10h30–12h",
+  "place": "Cinéma Jeanne d'Arc, rue de la Mer",
+  "town": "La Bernerie-en-Retz",
+  "type": "atelier",
+  "category": "Ciné-atelier enfants",
+  "org": "Cinéma Jeanne d'Arc",
+  "desc": "Première séance de cinéma en douceur dès 3 ans (son modéré, peu d'obscurité) : cinq fables racontées et chantées par Philippe Katerine, puis un atelier gratuit sur réservation ; séance 4 €.",
+  "url": "https://www.pornic.com/les-p-tits-cinephiles-et-atelier-la-bernerie-en-retz.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 3
  },
  {
   "id": "2027-01-03-haaaa-poche-pornic",
@@ -7221,6 +7345,21 @@
   "url": "https://www.pornic.fr/evenement/swing-37/",
   "free": false,
   "kids": true
+ },
+ {
+  "id": "2027-01-10-voeux-maire-st-michel",
+  "title": "Cérémonie des vœux du maire",
+  "date": "2027-01-10",
+  "time": "10h30",
+  "place": "Complexe sportif de la Viauderie, rue de la Viauderie",
+  "town": "Saint-Michel-Chef-Chef",
+  "type": "vielocale",
+  "category": "Vœux",
+  "org": "Mairie de Saint-Michel-Chef-Chef",
+  "desc": "Le maire fait le bilan de l'année et présente les projets à venir, dans un moment de rencontre et de convivialité ; renseignements à la mairie, 02 40 64 99 99.",
+  "url": "https://www.jds.fr/pornic/manifestations/ceremonie-des-v-ux-de-saint-michel-chef-chef-1878822_A",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-10-dimanche-ludo-corsept",
@@ -9228,6 +9367,22 @@
   "kids": false
  },
  {
+  "id": "2027-03-01-expo-chant-couleurs-bernerie",
+  "title": "Exposition : Le chant des couleurs",
+  "date": "2027-03-01",
+  "end": "2027-04-17",
+  "time": "",
+  "place": "Bibliothèque Olympe de Gouges, 3 chaussée du Pays de Retz",
+  "town": "La Bernerie-en-Retz",
+  "type": "expo",
+  "category": "Exposition",
+  "org": "Bibliothèque Olympe de Gouges",
+  "desc": "Exposition de peintures à la bibliothèque, aux heures d'ouverture ; infos au 02 44 06 25 89.",
+  "url": "https://mairie-labernerie.fr/evenement/exposition-le-chant-des-couleurs/",
+  "free": true,
+  "kids": false
+ },
+ {
   "title": "Spectacle enfants : Quand le chat n'est pas là… ça part en live !",
   "date": "2027-03-03",
   "place": "Le Canotier, 7 avenue des Frères Lumière",
@@ -9272,5 +9427,52 @@
   "kids": true,
   "id": "2027-03-03-chat-pas-la-15h-canotier-brevin",
   "time": "15h"
+ },
+ {
+  "id": "2027-03-04-heure-conte-6-8-ans-bernerie",
+  "title": "Heure du conte des petites vacances (6-8 ans)",
+  "date": "2027-03-04",
+  "time": "10h30–11h30",
+  "place": "Bibliothèque Olympe de Gouges, 3 chaussée du Pays de Retz",
+  "town": "La Bernerie-en-Retz",
+  "type": "atelier",
+  "category": "Conte",
+  "org": "Bibliothèque Olympe de Gouges",
+  "desc": "Histoires racontées par les bénévoles de la bibliothèque pour les 6-8 ans ; gratuit sur inscription (02 44 06 25 89).",
+  "url": "https://mairie-labernerie.fr/evenement/heure-du-conte-des-petites-vacances-6-8-ans-2/",
+  "free": true,
+  "kids": true,
+  "ageMin": 6,
+  "ageMax": 8
+ },
+ {
+  "id": "2027-03-04-don-du-sang-st-pere",
+  "title": "Don du sang",
+  "date": "2027-03-04",
+  "time": "16h–19h",
+  "place": "Salle de la Bergerie, rue de la Bergerie",
+  "town": "Saint-Père-en-Retz",
+  "type": "vielocale",
+  "category": "Don du sang",
+  "org": "Association pour le don du sang",
+  "desc": "Collecte de sang de 16h à 19h, inscription sur le site de l'Établissement français du sang.",
+  "url": "https://www.saintpereenretz.fr/events/don-du-sang-4/",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-03-04-repair-cafe-tharon",
+  "title": "Repair café de Tharon",
+  "date": "2027-03-04",
+  "time": "17h30",
+  "place": "Café du Square, rue de la Convention, Tharon",
+  "town": "Saint-Michel-Chef-Chef",
+  "type": "atelier",
+  "category": "Repair café",
+  "org": "Association Réinventons-nous",
+  "desc": "Des bénévoles aident à réparer petits appareils électriques, vêtements et objets du quotidien autour d'un café, de 17h30 à 19h30 ; sans inscription.",
+  "url": "https://www.jds.fr/pornic/activite-experience/ateliers/repair-cafe-de-tharon-1728944_A",
+  "free": true,
+  "kids": false
  }
 ]
