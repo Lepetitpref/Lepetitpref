@@ -1,60 +1,60 @@
 {
- "maj": "2026-12-03T05:43:14.620Z",
+ "maj": "2026-12-04T04:33:56.485Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du jeudi 3 décembre 2026 à 06H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du jeudi 3 décembre 2026 à 18H15 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le jeudi 3 décembre 2026 à 00H00 UTC, et évolution",
+    "t": "Situation générale le jeudi 3 décembre 2026 à 12H00 UTC, et évolution",
     "l": [
-     "Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée."
+     "Anticyclone 1038 hPa en mer du Nord, se décalant vers l'est et prévu 1041 hPa sur l'Allemagne vendredi midi. Dépression relative 1028 hPa au large du Golfe de Gascogne se décalant vers le nord en se comblant. Le thalweg associé se prolonge jusqu'à l'est de la Manche."
     ]
    },
    {
-    "t": "Observations le jeudi 3 décembre 2026 à 03H00 UTC",
+    "t": "Observations le jeudi 3 décembre 2026 à 15H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Sud 14 nœuds, couvert, pluies ou bruines, visibilité 4 milles. Belle Ile : vent Sud 12 nœuds, clair ou peu nuageux, visibilité 10 milles. Ile d'Yeu : vent Sud-Sud-Est 4 nœuds, mer agitée, clair ou peu nuageux, visibilité 8 milles. Groix : vent Sud 10 nœuds, mer peu agitée, très nuageux à couvert, visibilité 5 milles. Pointe de Chemoulin : vent Est 4 nœuds, mer belle, nuageux avec éclaircies, visibilité 3 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour la journée du jeudi 3 décembre",
-    "l": [
-     "VENT : Sud à Sud-Est 2 à 4, revenant Sud-Est l'après-midi.",
-     "MER : agitée, localement forte au large de Penmarc'h au début, s'atténuant peu agitée à agitée en fin d'après-midi.",
-     "HOULE : Ouest à Sud-Ouest 1.5 à 2 m, s'atténuant Ouest 1 à 1.5 m l'après-midi.",
-     "TEMPS : couvert avec petites pluies. Bancs de brume.",
-     "VISIBILITE : moyenne à mauvaise sous pluie ou brume."
+     "Pointe de Penmarc'h : vent Sud-Sud-Est 16 nœuds, couvert, pluies ou bruines, visibilité 2 milles. Belle Ile : vent Est 6 nœuds, très nuageux à couvert, visibilité 5 milles. Ile d'Yeu : vent Est-Sud-Est 4 nœuds, mer peu agitée, clair ou peu nuageux, visibilité 5 milles. Groix : vent Est-Sud-Est 6 nœuds, mer peu agitée, très nuageux à couvert, visibilité 3 milles. Pointe de Chemoulin : vent Sud-Sud-Ouest 2 nœuds, mer belle, clair ou peu nuageux, visibilité 3 milles."
     ]
    },
    {
     "t": "Prévisions pour la nuit du jeudi 3 décembre au vendredi 4 décembre",
     "l": [
-     "VENT : Sud-Est 3 à 4, mais 2 à 3 au sud de Noirmoutier jusqu'en milieu de nuit.",
+     "VENT : Sud-Est 2 à 4.",
      "MER : peu agitée à agitée.",
      "HOULE : Ouest 0.5 à 1 m, localement 1.5 m vers le large.",
-     "TEMPS : nuageux à très nuageux avec petites pluies. Bancs de brume.",
-     "VISIBILITE : moyenne à mauvaise sous brume."
+     "TEMPS : couvert et pluvieux. Bancs de brume.",
+     "VISIBILITE : moyenne à mauvaise sous pluies ou par brume."
     ]
    },
    {
-    "t": "Tendance pour la journée du vendredi 4 décembre",
+    "t": "Prévisions pour la journée du vendredi 4 décembre",
     "l": [
-     "VENT : Est à Sud-Est 3 à 4, mais 2 à 3 au sud de Noirmoutier.",
-     "MER : peu agitée à agitée.",
+     "VENT : Est à Sud-Est 2 à 4.",
+     "MER : peu agitée, localement agitée vers Penmarc'h.",
      "HOULE : Ouest 0.5 à 1 m.",
-     "TEMPS : très nuageux avec petites pluies de Penmarc'h à Belle-Ile. Bancs de brume côtiers le matin.",
-     "VISIBILITE : bonne, localement moyenne à mauvaise sous pluie ou brume."
+     "TEMPS : couvert et pluvieux. Bancs de brume.",
+     "VISIBILITE : moyenne à mauvaise sous pluies ou par brume."
+    ]
+   },
+   {
+    "t": "Tendance pour la nuit du 4 au 5, et la journée du samedi 5 décembre",
+    "l": [
+     "VENT : Est à Sud-Est 2 à 4, revenant Est à Nord-Est l'après-midi.",
+     "MER : peu agitée, localement agitée vers Penmarc'h, devenant peu agitée à agitée en fin de nuit.",
+     "HOULE : Ouest 0.5 à 1 m, devenant longue 1 à 1.5 m en fin de nuit, et jusqu'à 2 m vers Penmarc'h.",
+     "TEMPS : couvert et pluvieux, quelques éclaircies en fin d'après-midi.",
+     "VISIBILITE : moyenne à mauvaise sous pluies ou par brume, puis bonne en fin d'après-midi."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le jeudi 3 décembre 2026, vers 12H30 légales",
+  "prochain": "Prochain bulletin le vendredi 4 décembre 2026, vers 06H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-03T05:43:24.392Z"
+  "lu": "2026-12-04T04:34:07.161Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-03 06:00",
+  "heure": "2026-12-04 04:30",
   "h13": null,
   "hmax": null,
   "t13": null,
