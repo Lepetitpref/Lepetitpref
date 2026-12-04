@@ -31,7 +31,7 @@ function page(o) {
   var et = ETAT[o.chemin] || {}; if (et.e !== emp) et = { e: emp, j: auj }; ETAT[o.chemin] = et;
   var majP = new Date(et.j + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   var autres = PAGES_LIENS.filter(function (p) { return p[0] !== o.chemin; }).map(function (p) { return '<a href="/' + p[0] + '/">' + esc(p[1]) + '</a>'; }).join(' · ');
-  var ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: o.h1, url: url, description: o.desc, inLanguage: 'fr', dateModified: et.j, isPartOf: { '@type': 'WebSite', name: 'Le Petit Préf', url: SITE + '/' } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Le Petit Préf', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: o.h1, item: url }] }].concat(o.ld || []);
+  var ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: o.h1, url: url, description: o.desc, inLanguage: 'fr', dateModified: et.j, isPartOf: { '@type': 'WebSite', name: 'Le Petit Préf', url: SITE + '/' } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Le Petit Préf', item: SITE + '/' }, ].concat(o.parent ? [{ '@type': 'ListItem', position: 2, name: o.parent[1], item: SITE + '/' + o.parent[0] + '/' }, { '@type': 'ListItem', position: 3, name: o.h1, item: url }] : [{ '@type': 'ListItem', position: 2, name: o.h1, item: url }]) }].concat(o.ld || []);
   var html = '<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     '<title>' + esc(o.titre) + '</title>\n<meta name="description" content="' + esc(o.desc) + '">\n<link rel="canonical" href="' + url + '">\n' +
     '<meta property="article:modified_time" content="' + et.j + '">\n<meta property="og:title" content="' + esc(o.titre) + '">\n<meta property="og:description" content="' + esc(o.desc) + '">\n<meta property="og:url" content="' + url + '">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Le Petit Préf">\n<meta property="og:image" content="' + SITE + '/images/partage.jpg?v=5">\n' +
@@ -39,11 +39,11 @@ function page(o) {
     '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">\n' +
     '<style>' + CSS + '</style>\n' + ld.map(function (x) { return '<script type="application/ld+json">' + JSON.stringify(x).replace(/</g, '\\u003c') + '</script>'; }).join('\n') + '\n</head>\n<body>\n' +
     '<header class="top"><a class="marque" href="/">Le Petit Préf</a><a class="ouvrir" href="/' + o.app + '">Ouvrir l\'app</a></header>\n<main>\n' +
-    '<nav class="fil"><a href="/">Accueil</a> › ' + esc(o.h1) + '</nav>\n<h1>' + esc(o.h1) + '</h1>\n<p class="intro">' + o.intro + '</p>\n' +
+    '<nav class="fil"><a href="/">Accueil</a> › ' + (o.parent ? '<a href="/' + o.parent[0] + '/">' + esc(o.parent[1]) + '</a> › ' : '') + esc(o.h1) + '</nav>\n<h1>' + esc(o.h1) + '</h1>\n<p class="intro">' + o.intro + '</p>\n' + (o.haut || '') +
     '<p class="cta"><a class="btn" href="/' + o.app + '">' + esc(o.bouton || 'Voir dans Le Petit Préf') + ' →</a></p>\n' + o.corps +
     '\n<p class="cta"><a class="btn" href="/' + o.app + '">' + esc(o.bouton || 'Voir dans Le Petit Préf') + ' →</a></p>\n' +
     '<p class="maj">Mis à jour le ' + esc(majP) + '. Le Petit Préf, carnet gratuit et sans publicité de Préfailles et des alentours : les informations viennent des communes, des offices de tourisme, des cinémas et des associations, qui restent la référence.</p>\n' +
-    '<nav class="autres"><b>Aussi sur Le Petit Préf :</b> ' + autres + '</nav>\n</main>\n' + "<script>(function(){if(!/(^|\\.)lepetitpref\\.fr$/.test(location.hostname))return;try{if(localStorage.getItem('pp-editeur')==='1'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent||''))return;}catch(e){return;}\nvar U='https://compteur.square-brook-9d65.workers.dev/hit?n=1&i=0&k=',j=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),P='" + o.chemin + "',ok=0;\nfunction h(k){try{fetch(U+encodeURIComponent('quiz-pp-'+k),{method:'POST',cache:'no-store',keepalive:true}).catch(function(){});}catch(e){}}\nh('seo-brut-'+j);function go(){if(ok)return;ok=1;var r=document.referrer||'';h('seo-'+j);h('seo');h('seo-'+P+'-'+j);h('seo-source-'+(/google|bing|qwant|duckduckgo|ecosia|yahoo|yandex/i.test(r)?'moteur':r&&r.indexOf(location.hostname)<0?'site':'direct')+'-'+j);}\n['pointerdown','touchstart','keydown','wheel','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});setTimeout(go,10000);\ndocument.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,a.ouvrir');if(a){go();h('seo-vers-app-'+j);}},true);})();</script>" + '\n</body>\n</html>\n';
+    '<nav class="autres"><b>Aussi sur Le Petit Préf :</b> ' + autres + '</nav>\n</main>\n' + "<script>(function(){if(!/(^|\\.)lepetitpref\\.fr$/.test(location.hostname))return;try{if(localStorage.getItem('pp-editeur')==='1'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent||''))return;}catch(e){return;}\nvar U='https://compteur.square-brook-9d65.workers.dev/hit?n=1&i=0&k=',j=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),P='" + (o.cle || o.chemin) + "',ok=0;\nfunction h(k){try{fetch(U+encodeURIComponent('quiz-pp-'+k),{method:'POST',cache:'no-store',keepalive:true}).catch(function(){});}catch(e){}}\nh('seo-brut-'+j);function go(){if(ok)return;ok=1;var r=document.referrer||'';h('seo-'+j);h('seo');h('seo-'+P+'-'+j);h('seo-source-'+(/google|bing|qwant|duckduckgo|ecosia|yahoo|yandex/i.test(r)?'moteur':r&&r.indexOf(location.hostname)<0?'site':'direct')+'-'+j);}\n['pointerdown','touchstart','keydown','wheel','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});setTimeout(go,10000);\ndocument.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,a.ouvrir');if(a){go();h('seo-vers-app-'+j);}},true);})();</script>" + '\n</body>\n</html>\n';
   fs.mkdirSync(path.join(R, o.chemin), { recursive: true });
   fs.writeFileSync(path.join(R, o.chemin, 'index.html'), html);
   PAGES.push(o.chemin);
@@ -61,15 +61,17 @@ var CSS = ':root{--bg:#f6f6f3;--card:#fff;--ink:#1c1d22;--muted:#5d6068;--line:#
   '.liste b{display:block}.liste small{display:block;color:var(--muted);font-size:14px}' +
   'table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-variant-numeric:tabular-nums}' +
   'th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}th{color:var(--muted);font-weight:500;font-size:14px}' +
+  'h3{font-size:17px;font-weight:600;margin:16px 0 4px}.fiche{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 14px;margin:12px 0}.fiche p{margin:10px 0}.liste b a{color:var(--ink)}' +
   '.maj{color:var(--muted);font-size:14px;margin-top:28px}.autres{font-size:15px;margin:16px 0 32px;line-height:2}.autres a{color:var(--accent)}a{color:var(--accent)}';
-var PAGES_LIENS = [['ce-week-end', 'Ce week-end à Préfailles'], ['pornic', 'Que faire à Pornic'], ['saint-brevin', 'Que faire à Saint-Brevin'], ['la-bernerie', 'Que faire à La Bernerie'], ['agenda', 'Agenda de Préfailles et Pornic'], ['cinema', 'Cinéma à Préfailles et Pornic'], ['marees', 'Marées à Préfailles'], ['restaurants', 'Restaurants à Préfailles'], ['marches', 'Marchés de Pornic et alentours'], ['plages', 'Plages de Préfailles'], ['que-faire', 'Que faire à Préfailles']];
+var PAGES_LIENS = [['ce-week-end', 'Ce week-end à Préfailles'], ['pornic', 'Que faire à Pornic'], ['saint-brevin', 'Que faire à Saint-Brevin'], ['la-bernerie', 'Que faire à La Bernerie'], ['agenda', 'Agenda de Préfailles et Pornic'], ['cinema', 'Cinéma à Préfailles et Pornic'], ['marees', 'Marées à Préfailles'], ['marees/la-plaine-sur-mer', 'Marées à La Plaine-sur-Mer'], ['marees/pornic', 'Marées à Pornic'], ['restaurants', 'Restaurants à Préfailles'], ['marches', 'Marchés de Pornic et alentours'], ['plages', 'Plages de Préfailles'], ['que-faire', 'Que faire à Préfailles']];
 
 // ---------- Agenda ----------
 var EV = J('donnees/events.json').filter(function (e) { return (e.end || e.date) >= auj && e.date <= plus(auj, 30); });
 var jours14 = []; for (var i = 0; i < 14; i++) jours14.push(plus(auj, i));
 var PROCHE = ['Préfailles', 'La Plaine-sur-Mer', 'Pornic', 'Saint-Michel-Chef-Chef'];
 var evDuJour = function (j) { return EV.filter(function (e) { return e.date <= j && (e.end || e.date) >= j && (!e.days || e.days.indexOf(new Date(j + 'T12:00:00Z').getUTCDay()) >= 0); }); };
-var evLi = function (e) { return '<li id="ev-' + esc(e.id) + '"><b>' + esc(e.title) + '</b><small>' + esc([e.time, e.place, e.town].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</li>'; };
+var evUrl = function (e) { return /^[a-z0-9-]+$/.test(e.id) ? '/evenement/' + e.id + '/' : ''; };
+var evLi = function (e) { return '<li id="ev-' + esc(e.id) + '"><b>' + (evUrl(e) ? '<a href="' + evUrl(e) + '">' + esc(e.title) + '</a>' : esc(e.title)) + '</b><small>' + esc([e.time, e.place, e.town].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</li>'; };
 var corpsAg = '';
 jours14.forEach(function (j) {
   var L = evDuJour(j).filter(function (e) { return !e.end || e.date === j; }); // les expos sur plusieurs jours seulement le 1er jour
@@ -85,16 +87,56 @@ var nAg = EV.filter(function (e) { return e.date <= plus(auj, 13); }).length;
 var ldEv = EV.filter(function (e) { return e.date >= auj && e.date <= plus(auj, 13) && e.place && e.place !== e.town && CP[e.town]; }).slice(0, 60).map(function (e) {
   var o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: e.date + (/^\d{1,2}h/.test(e.time || '') ? 'T' + e.time.replace(/^(\d{1,2})h(\d{2})?.*$/, function (m, h, mi) { return ('0' + h).slice(-2) + ':' + (mi || '00'); }) + ':00' + decal(e.date) : ''),
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled',
-    location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/agenda/#ev-' + encodeURIComponent(e.id) };
+    location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/evenement/' + e.id + '/' };
   if (e.end) o.endDate = e.end; if (e.desc) o.description = e.desc; if (e.url) o.sameAs = e.url;
   if (e.org) o.organizer = { '@type': 'Organization', name: e.org };
   if (e.free) { o.isAccessibleForFree = true; o.offers = { '@type': 'Offer', price: 0, priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: SITE + '/agenda/' }; }
   return o;
 });
-page({ chemin: 'agenda', titre: 'Agenda Préfailles et Pornic : sorties, concerts, animations (14 jours)', h1: 'Agenda de Préfailles et des alentours',
+var dCourt = function (j) { return new Date(j + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', timeZone: 'UTC' }); };
+var dSans = function (j) { return String(new Date(j + 'T12:00:00Z').getUTCDate()); };
+var plage14 = (auj.slice(0, 7) === plus(auj, 13).slice(0, 7) ? dSans(auj) : dCourt(auj)) + ' au ' + dCourt(plus(auj, 13));
+var nAuj = evDuJour(auj).length, nPrefS = aPref.length;
+corpsAg += '<h2>Questions fréquentes</h2>\n<h3>Que faire aujourd\'hui à Préfailles et autour ?</h3>\n<p>' + (nAuj ? nAuj + ' rendez-vous sont annoncés aujourd\'hui (' + esc(jourL(auj)) + ') à Préfailles et autour : ils sont en tête de cette page, jour par jour.' : 'Aucun rendez-vous n\'est annoncé aujourd\'hui : voici les jours suivants.') + '</p>\n<h3>Y a-t-il quelque chose à Préfailles même cette semaine ?</h3>\n<p>' + (nPrefS ? nPrefS + ' rendez-vous à Préfailles d\'ici 7 jours, listés en haut de la page.' : 'Rien d\'annoncé à Préfailles même cette semaine ; les communes voisines (La Plaine-sur-Mer, Pornic) sont à quelques minutes.') + '</p>\n';
+page({ chemin: 'agenda', titre: 'Agenda Préfailles, Pornic : que faire du ' + plage14 + ' ?', h1: 'Agenda de Préfailles et des alentours',
   desc: 'Concerts, spectacles, marchés de Noël, lotos, vide-greniers, sorties en famille : l\'agenda des 14 prochains jours à Préfailles, Pornic, La Plaine-sur-Mer, Saint-Brevin et autour, mis à jour chaque matin.',
   intro: 'Les sorties des 14 prochains jours à Préfailles et autour (Pornic, La Plaine-sur-Mer, Saint-Michel-Chef-Chef, Saint-Brevin, La Bernerie…), reprises chaque matin des sites des communes, de l\'office de tourisme et des associations : ' + nAg + ' rendez-vous. La suite, les filtres par jour et par distance sont dans l\'app.',
   corps: corpsAg, app: '#agenda', bouton: 'Voir l\'agenda avec les filtres', ld: ldEv });
+
+// ---------- Une page par événement (/evenement/<id>/) : 60 prochains jours ----------
+var EVP = J('donnees/events.json').filter(function (e) { return (e.end || e.date) >= auj && e.date <= plus(auj, 60) && /^[a-z0-9-]+$/.test(e.id); });
+var heureLD = function (e) { var m = /^(\d{1,2})h(\d{2})?/.exec(e.time || ''); return e.date + (m ? 'T' + ('0' + m[1]).slice(-2) + ':' + (m[2] || '00') + ':00' + decal(e.date) : ''); };
+var ldEvent = function (e, url) {
+  var o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: heureLD(e), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: { '@type': 'Place', name: e.place || e.town, address: { '@type': 'PostalAddress', streetAddress: e.place || e.town, postalCode: CP[e.town] || '', addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: url };
+  if (e.end) o.endDate = e.end; if (e.desc) o.description = e.desc; if (e.url) o.sameAs = e.url; if (e.org) o.organizer = { '@type': 'Organization', name: e.org };
+  if (e.free) { o.isAccessibleForFree = true; o.offers = { '@type': 'Offer', price: 0, priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: url }; }
+  return o;
+};
+var EV_PAGES = [];
+EVP.forEach(function (e) {
+  var url = SITE + '/evenement/' + e.id + '/';
+  var quand = cap(jourL(e.date)) + (e.end && e.end > e.date ? ' au ' + jourL(e.end) : '') + (e.time ? ', ' + e.time : '');
+  var ou = [e.place, e.town].filter(Boolean).join(', ');
+  var memeJour = EV.filter(function (x) { return x.id !== e.id && x.date === e.date && PROCHE.indexOf(x.town) >= 0; }).slice(0, 6);
+  var corps = '<div class="fiche">' +
+    '<p><b>Quand</b> : ' + esc(quand) + '</p>' +
+    (ou ? '<p><b>Où</b> : ' + esc(ou) + '</p>' : '') +
+    (e.org ? '<p><b>Organisé par</b> : ' + esc(e.org) + '</p>' : '') +
+    (e.free ? '<p><b>Entrée</b> : gratuite</p>' : '') +
+    (e.ageMin != null || e.ageMax != null ? '<p><b>Âge</b> : ' + esc(e.ageMin != null && e.ageMax != null ? e.ageMin + ' à ' + e.ageMax + ' ans' : e.ageMin != null ? 'dès ' + e.ageMin + ' ans' : 'jusqu\'à ' + e.ageMax + ' ans') + '</p>' : '') +
+    (e.desc ? '<p>' + esc(e.desc) + '</p>' : '') +
+    (e.url ? '<p><a href="' + esc(e.url) + '" rel="nofollow noopener">Source officielle et renseignements ↗</a></p>' : '') + '</div>\n' +
+    '<p class="intro">Les dates et horaires viennent de la source ci-dessus ; en cas de doute, vérifiez auprès de l\'organisateur avant de vous déplacer.</p>\n' +
+    (memeJour.length ? '<h2>Le même jour autour de Préfailles</h2>\n<ul class="liste">' + memeJour.map(evLi).join('') + '</ul>\n' : '') +
+    '<p><a href="/agenda/">Tout l\'agenda des 14 prochains jours</a> · <a href="/ce-week-end/">Ce week-end</a></p>';
+  var desc = (e.title + ' · ' + quand + (ou ? ' · ' + ou : '') + '. ' + (e.desc || '')).slice(0, 300);
+  page({ chemin: 'evenement/' + e.id, cle: 'evenement', parent: ['agenda', 'Agenda'], titre: e.title + ' · ' + e.town + ', ' + jourL(e.date), h1: e.title,
+    desc: desc, intro: esc(quand) + (ou ? ' · ' + esc(ou) : ''), corps: corps, app: '#ev-' + e.id, bouton: 'Voir dans l\'agenda du Petit Préf', ld: [ldEvent(e, url)] });
+  EV_PAGES.push(e.id);
+});
+// pages d'événements passés : on les retire (dossier et état)
+(function () { var d = path.join(R, 'evenement'); if (!fs.existsSync(d)) return; fs.readdirSync(d).forEach(function (id) { if (EV_PAGES.indexOf(id) < 0) { fs.rmSync(path.join(d, id), { recursive: true, force: true }); delete ETAT['evenement/' + id]; } }); })();
 
 // ---------- Cinéma ----------
 var CI = J('donnees/cinema.json').filter(function (c) { return c.date >= auj; });
@@ -105,26 +147,45 @@ Array.from(new Set(CI.map(function (c) { return c.date; }))).sort().slice(0, 10)
   salles.sort(function (a, b) { return (/Préfailles/.test(a) ? 0 : 1) - (/Préfailles/.test(b) ? 0 : 1) || a.localeCompare(b); });
   corpsCi += '<h2>' + esc(cap(jourL(j))) + '</h2>\n' + salles.map(function (s) { return '<p><b>' + esc(nomCine(s)) + '</b></p><ul class="liste">' + L.filter(function (c) { return c.cinema === s; }).map(function (c) { return '<li><b>' + esc(c.film) + '</b><small>' + esc([(c.times || []).join(', '), c.version, c.genre].filter(Boolean).join(' · ')) + '</small></li>'; }).join('') + '</ul>'; }).join('\n');
 });
-page({ chemin: 'cinema', titre: 'Cinéma Préfailles, Pornic, Saint-Brevin : séances et horaires', h1: 'Cinéma à Préfailles, Pornic et Saint-Brevin',
+var ciAuj = CI.filter(function (c) { return c.date === auj; }), ciPref = ciAuj.filter(function (c) { return /Préfailles/.test(c.cinema); });
+corpsCi += '<h2>Questions fréquentes</h2>\n<h3>Quels films aujourd\'hui au cinéma de Préfailles ?</h3>\n<p>' + (ciPref.length ? 'Aujourd\'hui, ' + esc(jourL(auj)) + ', à L\'Atlantique : ' + ciPref.map(function (c) { return esc(c.film) + ' (' + esc((c.times || []).join(', ')) + (c.version ? ', ' + esc(c.version) : '') + ')'; }).join(' ; ') + '.' : 'Pas de séance aujourd\'hui à L\'Atlantique de Préfailles' + (ciAuj.length ? ' ; ' + new Set(ciAuj.map(function (c) { return c.film; })).size + ' films passent aujourd\'hui dans les salles voisines, listés plus haut.' : '.')) + '</p>\n' +
+  '<h3>Quels cinémas autour de Préfailles ?</h3>\n<p>L\'Atlantique à Préfailles, Ciné Toiles de Retz et Saint-Joseph à Pornic, Cinéjade à Saint-Brevin-les-Pins, le Jeanne d\'Arc à La Bernerie-en-Retz et le cinéma de Saint-Michel-Chef-Chef.</p>\n';
+page({ chemin: 'cinema', titre: 'Cinéma Préfailles, Pornic, Saint-Brevin : séances aujourd\'hui (' + jourL(auj) + ') et cette semaine', h1: 'Cinéma à Préfailles, Pornic et Saint-Brevin',
   desc: 'Les séances des cinémas L\'Atlantique de Préfailles, Ciné Toiles de Retz et Saint-Joseph à Pornic, et Cinéjade à Saint-Brevin : films, horaires, VF et VOST.',
   intro: 'Les horaires des quatre cinémas autour de Préfailles : L\'Atlantique (Préfailles), Ciné Toiles de Retz et Saint-Joseph (Pornic), Cinéjade (Saint-Brevin-les-Pins), repris chaque matin des programmes des salles.',
   corps: corpsCi || '<p>Pas de séance publiée pour les prochains jours.</p>', app: '#cine', bouton: 'Voir les séances dans l\'app' });
 
-// ---------- Marées ----------
-var corpsMa = '<table><thead><tr><th>Jour</th><th>Basse mer</th><th>Pleine mer</th><th>Coef.</th></tr></thead><tbody>';
-for (var k = 0; k < 14; k++) {
-  var j = plus(auj, k), T = A.tidesOfDay(j), bm = T.filter(function (e) { return e.k === 'BM'; }), pm = T.filter(function (e) { return e.k === 'PM'; });
-  var f = function (L) { return L.map(function (e) { return heure(e.ms) + ' (' + e.h.toFixed(1).replace('.', ',') + ' m)'; }).join('<br>'); };
-  corpsMa += '<tr><td>' + esc(cap(jourL(j))) + '</td><td>' + f(bm) + '</td><td>' + f(pm) + '</td><td>' + (A.maxCoef(j) || '') + '</td></tr>';
-}
-corpsMa += '</tbody></table>\n<p class="intro">Heures de Paris, calculées pour le port de Pornic (données SHOM) : à Préfailles la mer monte et descend à quelques minutes près. À titre indicatif, ne pas utiliser pour la navigation. Grande marée à partir d\'un coefficient de 90 environ, idéal pour la pêche à pied.</p>';
-var GM = []; for (var g = 0; g < 45; g++) { var jg = plus(auj, g), cg = A.maxCoef(jg); if (cg >= 90) GM.push([jg, cg]); }
-corpsMa += '<h2>Grandes marées à venir</h2>\n' + (GM.length ? '<ul class="liste">' + GM.map(function (x) { var bm = A.tidesOfDay(x[0]).filter(function (e) { return e.k === 'BM'; }); return '<li><b>' + esc(cap(jourL(x[0]))) + ' · coefficient ' + x[1] + '</b><small>Basse mer ' + bm.map(function (e) { return heure(e.ms); }).join(' et ') + ' : le bon moment pour la pêche à pied commence environ 2 h avant.</small></li>'; }).join('') + '</ul>' : '<p>Pas de coefficient de 90 ou plus dans les 45 prochains jours.</p>') + '\n<p class="intro">Pêche à pied : tailles minimales, quantités et zones fermées sont dans l\'app (Mer, Pêche à pied).</p>';
+// ---------- Marées : Préfailles (/marees/) et une page par commune proche (/marees/<commune>/) ----------
+// Calcul harmonique pour le port de Pornic (SHOM) : valable à quelques minutes près sur cette côte. Pas de page pour Saint-Brevin (estuaire de la Loire : heures différentes).
 var moisT = new Date(auj + 'T12:00:00Z').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-page({ chemin: 'marees', titre: 'Marées Préfailles ' + moisT + ' : horaires et coefficients', h1: 'Marées à Préfailles',
-  desc: 'Heures de basse mer et de pleine mer, hauteurs et coefficients des marées à Préfailles (port de Pornic) pour les 14 prochains jours. Grandes marées et pêche à pied.',
-  intro: 'Horaires des marées pour les 14 prochains jours à Préfailles, avec hauteurs et coefficients. Dans l\'app : la courbe de la marée heure par heure, la météo de la mer, le vent, la houle et les bons créneaux de pêche à pied.',
-  corps: corpsMa, app: '#mer', bouton: 'Voir la marée heure par heure' });
+var GM = []; for (var g = 0; g < 45; g++) { var jg = plus(auj, g), cg = A.maxCoef(jg); if (cg >= 90) GM.push([jg, cg]); }
+var hm = function (L) { return L.map(function (e) { return heure(e.ms); }).join(' et '); };
+var Tauj = A.tidesOfDay(auj), BMauj = Tauj.filter(function (e) { return e.k === 'BM'; }), PMauj = Tauj.filter(function (e) { return e.k === 'PM'; });
+function corpsMarees(nom, port) {
+  var c = '<h2>Aujourd\'hui, ' + esc(jourL(auj)) + '</h2>\n<p>Basse mer à ' + hm(BMauj) + ', pleine mer à ' + hm(PMauj) + (A.maxCoef(auj) ? ', coefficient ' + A.maxCoef(auj) : '') + '.</p>\n' +
+    '<h2>Les 14 prochains jours</h2>\n<table><thead><tr><th>Jour</th><th>Basse mer</th><th>Pleine mer</th><th>Coef.</th></tr></thead><tbody>';
+  for (var k = 0; k < 14; k++) {
+    var j = plus(auj, k), T = A.tidesOfDay(j), bm = T.filter(function (e) { return e.k === 'BM'; }), pm = T.filter(function (e) { return e.k === 'PM'; });
+    var f = function (L) { return L.map(function (e) { return heure(e.ms) + ' (' + e.h.toFixed(1).replace('.', ',') + ' m)'; }).join('<br>'); };
+    c += '<tr><td>' + esc(cap(jourL(j))) + '</td><td>' + f(bm) + '</td><td>' + f(pm) + '</td><td>' + (A.maxCoef(j) || '') + '</td></tr>';
+  }
+  c += '</tbody></table>\n<p class="intro">Heures de Paris, calculées pour le port de Pornic (données SHOM)' + (port ? '' : ' : à ' + esc(nom) + ', la mer monte et descend à quelques minutes près') + '. À titre indicatif, ne pas utiliser pour la navigation.</p>\n' +
+    '<h2>Grandes marées à venir</h2>\n' + (GM.length ? '<ul class="liste">' + GM.map(function (x) { var bm = A.tidesOfDay(x[0]).filter(function (e) { return e.k === 'BM'; }); return '<li><b>' + esc(cap(jourL(x[0]))) + ' · coefficient ' + x[1] + '</b><small>Basse mer ' + hm(bm) + ' : le bon moment pour la pêche à pied commence environ 2 h avant.</small></li>'; }).join('') + '</ul>' : '<p>Pas de coefficient de 90 ou plus dans les 45 prochains jours.</p>') +
+    '\n<h2>Questions fréquentes</h2>\n<h3>À quelle heure est la marée basse aujourd\'hui à ' + esc(nom) + ' ?</h3>\n<p>Aujourd\'hui, ' + esc(jourL(auj)) + ', la basse mer est à ' + hm(BMauj) + ' et la pleine mer à ' + hm(PMauj) + '.</p>\n' +
+    '<h3>Quand sont les prochaines grandes marées ?</h3>\n<p>' + (GM.length ? 'Le prochain coefficient de 90 ou plus : ' + esc(jourL(GM[0][0])) + ' (coefficient ' + GM[0][1] + ').' : 'Pas de coefficient de 90 ou plus dans les 45 prochains jours.') + '</p>\n' +
+    '<h3>Quand aller à la pêche à pied ?</h3>\n<p>Par grand coefficient, à partir de 2 h avant la basse mer, en remontant dès que la mer revient. Tailles minimales, quantités et zones fermées : dans l\'app, rubrique Mer, Pêche à pied.</p>\n' +
+    '<p>Marées dans les communes voisines : ' + MAREES.filter(function (m) { return m[1] !== nom; }).map(function (m) { return '<a href="/' + m[0] + '/">' + esc(m[1]) + '</a>'; }).join(' · ') + '</p>';
+  return c;
+}
+var MAREES = [['marees', 'Préfailles'], ['marees/la-plaine-sur-mer', 'La Plaine-sur-Mer'], ['marees/pornic', 'Pornic'], ['marees/la-bernerie', 'La Bernerie-en-Retz'], ['marees/les-moutiers', 'Les Moutiers-en-Retz']];
+MAREES.forEach(function (m) {
+  var nom = m[1], port = nom === 'Pornic', jc = new Date(auj + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+  page({ chemin: m[0], cle: m[0] === 'marees' ? 'marees' : 'marees-commune', parent: m[0] === 'marees' ? null : ['marees', 'Marées'],
+    titre: 'Horaires des marées à ' + nom + ' aujourd\'hui (' + jc + ') et cette semaine', h1: 'Marées à ' + nom,
+    desc: 'Marée à ' + nom + ' aujourd\'hui : basse mer ' + hm(BMauj) + ', pleine mer ' + hm(PMauj) + (A.maxCoef(auj) ? ', coefficient ' + A.maxCoef(auj) : '') + '. Horaires, hauteurs et coefficients des 14 prochains jours, grandes marées et pêche à pied.',
+    intro: 'Les horaires des marées à ' + esc(nom) + ' pour aujourd\'hui et les 14 prochains jours, avec hauteurs et coefficients, et les prochaines grandes marées. Dans l\'app : la courbe heure par heure, la météo de la mer, le vent et la houle.',
+    corps: corpsMarees(nom, port), app: '#mer', bouton: 'Voir la marée heure par heure' });
+});
 
 // ---------- Lieux : restaurants, marchés, plages ----------
 var DJ = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
@@ -144,10 +205,12 @@ page({ chemin: 'restaurants', titre: 'Restaurants à Préfailles, La Plaine-sur-
   intro: RESTOS.length + ' restaurants et crêperies à Préfailles et autour, avec leurs horaires quand ils sont publiés (indicatifs : appelez avant). Dans l\'app : ce qui est ouvert ce midi ou ce soir, la vue sur la mer, la carte et l\'itinéraire.',
   corps: blocsVille(RESTOS, true), app: '#manger', bouton: 'Voir ce qui est ouvert aujourd\'hui' });
 var MARCHES = A.ACTS.filter(function (a) { return a.cat === 'marche'; });
-page({ chemin: 'marches', titre: 'Marchés autour de Préfailles et Pornic : jours et horaires', h1: 'Marchés autour de Préfailles et Pornic',
+var marQ = ['Préfailles', 'La Plaine-sur-Mer', 'Pornic'].map(function (v) { var L = MARCHES.filter(function (a) { return a.town === v; }); return L.length ? '<h3>Quel jour est le marché ' + (v === 'Pornic' ? 'à Pornic' : 'de ' + esc(v)) + ' ?</h3>\n<p>' + L.map(function (a) { var h = horaires(a); return esc(a.n) + (h ? ' : ' + esc(h) : '') + (a.season ? ' (' + esc(a.season) + ')' : ''); }).join(' ; ') + '.</p>' : ''; }).join('\n');
+var moisM = new Date(auj + 'T12:00:00Z').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+page({ chemin: 'marches', titre: 'Marchés à Préfailles, La Plaine-sur-Mer et Pornic : jours et horaires (' + moisM + ')', h1: 'Marchés autour de Préfailles et Pornic',
   desc: 'Jours et horaires des marchés de Préfailles, La Plaine-sur-Mer, Pornic, Saint-Michel-Chef-Chef, Saint-Brevin, La Bernerie et alentours, marchés d\'été et à l\'année.',
   intro: 'Les ' + MARCHES.length + ' marchés autour de Préfailles et de Pornic, avec leurs jours, leurs heures et leur saison (programme des marchés de l\'office de tourisme et des communes).',
-  corps: blocsVille(MARCHES, true), app: '#manger', bouton: 'Voir le prochain marché' });
+  corps: blocsVille(MARCHES, true) + (marQ ? '\n<h2>Questions fréquentes</h2>\n' + marQ : ''), app: '#manger', bouton: 'Voir le prochain marché' });
 var PLAGES = A.ACTS.filter(function (a) { return a.cat === 'plage'; });
 page({ chemin: 'plages', titre: 'Plages de Préfailles et des alentours : surveillance, accès, chiens', h1: 'Plages de Préfailles et des alentours',
   desc: 'Les plages de Préfailles (Anse du Sud, Grande Plage, Port-Meleu, Margaret…), La Plaine-sur-Mer, Pornic et autour : sable ou rochers, surveillance l\'été, accès et chiens.',
@@ -161,7 +224,7 @@ var corpsQF = '<h2>Cette semaine</h2>\n<ul class="liste">' + semaine.map(functio
   Object.keys(cats).map(function (c) { var L = cats[c].sort(function (a, b) { return (a.town === 'Préfailles' ? 0 : 1) - (b.town === 'Préfailles' ? 0 : 1) || a.n.localeCompare(b.n); }).slice(0, 12);
     return '<h2>' + esc(A.CATS[c] || c) + '</h2>\n<ul class="liste">' + L.map(function (a) { return '<li><b>' + esc(a.n) + '</b><small>' + esc(a.town) + '</small>' + (a.d ? '<small>' + esc(a.d) + '</small>' : '') + '</li>'; }).join('') + '</ul>'; }).join('\n') +
   '\n<h2>Et aussi</h2>\n<ul class="liste"><li><a href="/marees/">Les marées et les grandes marées pour la pêche à pied</a></li><li><a href="/plages/">Les plages</a></li><li><a href="/cinema/">Le cinéma</a></li><li><a href="/restaurants/">Les restaurants</a></li><li><a href="/marches/">Les marchés</a></li></ul>';
-page({ chemin: 'que-faire', titre: 'Que faire à Préfailles ? Sorties, activités, balades, en famille', h1: 'Que faire à Préfailles et autour ?',
+page({ chemin: 'que-faire', titre: 'Que faire à Préfailles cette semaine ? Sorties, activités, balades (' + moisM + ')', h1: 'Que faire à Préfailles et autour ?',
   desc: 'Idées de sorties à Préfailles et autour : les événements de la semaine, activités, balades, sports nautiques, visites, sorties en famille et adresses pour les jours de pluie.',
   intro: 'Ce qui se passe cette semaine à Préfailles et autour, et les activités pour toute l\'année : nature et balades, mer et glisse, culture et visites, sorties pour les enfants.',
   corps: corpsQF, app: '#activites', bouton: 'Voir les activités dans l\'app' });
@@ -187,7 +250,7 @@ page({ chemin: 'que-faire', titre: 'Que faire à Préfailles ? Sorties, activit�
       (Object.keys(films).length ? '<p><b>Cinéma</b> : ' + Object.keys(films).sort().map(function (f) { return esc(f) + ' (' + esc(films[f].join(' ; ')) + ')'; }).join(' · ') + '</p>\n' : '') +
       '<p><b>Marée</b> : basse mer ' + T.filter(function (e) { return e.k === 'BM'; }).map(function (e) { return heure(e.ms); }).join(' et ') + ', pleine mer ' + T.filter(function (e) { return e.k === 'PM'; }).map(function (e) { return heure(e.ms); }).join(' et ') + (mx ? ', coefficient ' + mx : '') + '.</p>\n';
     L.filter(function (e) { return e.place && e.place !== e.town && CP[e.town]; }).slice(0, 25).forEach(function (e) {
-      var m = /^(\d{1,2})h(\d{2})?/.exec(e.time || ''), o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: e.date + (m ? 'T' + ('0' + m[1]).slice(-2) + ':' + (m[2] || '00') + ':00' + decal(e.date) : ''), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/ce-week-end/' };
+      var m = /^(\d{1,2})h(\d{2})?/.exec(e.time || ''), o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: e.date + (m ? 'T' + ('0' + m[1]).slice(-2) + ':' + (m[2] || '00') + ':00' + decal(e.date) : ''), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/evenement/' + e.id + '/' };
       if (e.end) o.endDate = e.end; if (e.desc) o.description = e.desc; if (e.url) o.sameAs = e.url; if (e.org) o.organizer = { '@type': 'Organization', name: e.org }; ldW.push(o); });
   });
   var expos = EV.filter(function (e) { return e.end && e.date < d1 && e.end >= d0 && PROCHE.indexOf(e.town) >= 0; });
@@ -224,7 +287,7 @@ COMMUNES.forEach(function (c) {
   if (pla.length) corps += '<h2>Plages</h2>\n' + liste(pla, false) + '\n';
   Object.keys(act).forEach(function (k) { corps += '<h2>' + esc(A.CATS[k] || k) + '</h2>\n<ul class="liste">' + act[k].sort(function (a, b) { return a.n.localeCompare(b.n); }).map(function (a) { return '<li><b>' + esc(a.n) + '</b>' + (a.d ? '<small>' + esc(a.d) + '</small>' : '') + '</li>'; }).join('') + '</ul>\n'; });
   var ldE = ev.filter(function (e) { return e.date >= auj && e.place && e.place !== e.town; }).slice(0, 40).map(function (e) { var m = /^(\d{1,2})h(\d{2})?/.exec(e.time || ''), sd = e.date + (m ? 'T' + ('0' + m[1]).slice(-2) + ':' + (m[2] || '00') + ':00' + decal(e.date) : '');
-    var o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: sd, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/' + c[0] + '/' };
+    var o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: sd, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/evenement/' + e.id + '/' };
     if (e.end) o.endDate = e.end; if (e.desc) o.description = e.desc; if (e.url) o.sameAs = e.url; if (e.org) o.organizer = { '@type': 'Organization', name: e.org }; return o; });
   page({ chemin: c[0], titre: 'Que faire à ' + nom + ' : agenda, restaurants, marchés, plages', h1: 'Que faire à ' + nom + ' ?',
     desc: 'À ' + nom + ' : les sorties des 14 prochains jours' + (ci.length ? ', le cinéma' : '') + ', les marchés, ' + res.length + ' restaurants et crêperies avec leurs horaires, les plages et les activités. Mis à jour chaque matin.',
@@ -238,4 +301,4 @@ var sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.site
   PAGES.map(function (p) { return '<url><loc>' + SITE + '/' + p + '/</loc><lastmod>' + ETAT[p].j + '</lastmod></url>'; }).join('\n') + '\n</urlset>\n';
 fs.writeFileSync(path.join(R, 'sitemap.xml'), sm);
 fs.writeFileSync(ETATF, JSON.stringify(ETAT, null, 1));
-console.log('OK · pages :', PAGES.join(', '), '· événements', EV.length, '· séances', CI.length, '· restos', RESTOS.length, '· marchés', MARCHES.length, '· plages', PLAGES.length);
+console.log('OK · pages :', PAGES.filter(function (p) { return p.indexOf('evenement/') < 0; }).join(', '), '· pages événement', EV_PAGES.length, '· événements', EV.length, '· séances', CI.length, '· restos', RESTOS.length, '· marchés', MARCHES.length, '· plages', PLAGES.length);
