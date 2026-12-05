@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-04T05:33:35+00:00",
+ "maj": "2026-12-05T06:12:49+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 16,
-  "aff": 202,
-  "ctr": 0.079,
-  "pos": 26.5
+  "aff": 218,
+  "ctr": 0.073,
+  "pos": 26.4
  },
  "jours": [
   {
@@ -90,8 +90,14 @@
   {
    "d": "2026-12-03",
    "clics": 0,
-   "aff": 17,
-   "pos": 24.8
+   "aff": 19,
+   "pos": 23.4
+  },
+  {
+   "d": "2026-12-04",
+   "clics": 0,
+   "aff": 14,
+   "pos": 26.1
   }
  ],
  "pages_28j": [
@@ -104,14 +110,14 @@
   {
    "page": "/agenda/",
    "clics": 5,
-   "aff": 72,
-   "pos": 14.9
+   "aff": 81,
+   "pos": 16.0
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 60,
-   "pos": 20.1
+   "aff": 66,
+   "pos": 20.5
   },
   {
    "page": "/marees/",
@@ -122,8 +128,8 @@
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 20,
-   "pos": 21.1
+   "aff": 23,
+   "pos": 24.1
   }
  ],
  "recherches_28j": [
@@ -132,6 +138,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 57
+  },
+  {
+   "q": "cinema toiles de retz programme",
+   "clics": 0,
+   "aff": 2,
+   "pos": 10.5
   },
   {
    "q": "cinéma le chaudron",
@@ -172,8 +184,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 10,
-   "pos": 25.6
+   "aff": 11,
+   "pos": 25.5
   }
  ]
 }
