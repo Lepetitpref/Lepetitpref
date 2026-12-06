@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-06T06:13:00+00:00",
+ "maj": "2026-12-06T13:56:05+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 16,
-  "aff": 240,
-  "ctr": 0.067,
-  "pos": 25.7
+  "aff": 250,
+  "ctr": 0.064,
+  "pos": 26.6
  },
  "jours": [
   {
@@ -102,8 +102,8 @@
   {
    "d": "2026-12-05",
    "clics": 0,
-   "aff": 20,
-   "pos": 17.4
+   "aff": 27,
+   "pos": 29.7
   }
  ],
  "pages_28j": [
@@ -116,20 +116,38 @@
   {
    "page": "/agenda/",
    "clics": 5,
-   "aff": 86,
-   "pos": 16
+   "aff": 87,
+   "pos": 16.1
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 74,
-   "pos": 19.5
+   "aff": 75,
+   "pos": 19.9
+  },
+  {
+   "page": "/evenement/2026-12-05-marche-telethon-st-michel/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 2
+  },
+  {
+   "page": "/evenement/2026-12-06-marche-noel-jumelage-pornic/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 9
   },
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 47,
-   "pos": 59.5
+   "aff": 52,
+   "pos": 61.0
+  },
+  {
+   "page": "/plages/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 34
   },
   {
    "page": "/que-faire/",
@@ -156,6 +174,18 @@
    "clics": 0,
    "aff": 2,
    "pos": 70.5
+  },
+  {
+   "q": "cinéma sainte marie sur mer programme",
+   "clics": 0,
+   "aff": 2,
+   "pos": 49
+  },
+  {
+   "q": "horaire maree pornic",
+   "clics": 0,
+   "aff": 4,
+   "pos": 82.5
   },
   {
    "q": "horaires des marées la plaine sur mer",
