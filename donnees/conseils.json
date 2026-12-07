@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-07",
  "communes": {
   "prefailles": {
    "page_cr": "https://www.prefailles.fr/les-conseils-municipaux/",
@@ -274,7 +274,12 @@
   },
   "brevin": {
    "page_cr": "https://www.saint-brevin.fr/categorie-documents/deliberations-du-conseil-municipal/",
-   "prochain": null,
+   "prochain": {
+    "date": "2026-12-14",
+    "heure": "19:30",
+    "lieu": "Mairie, 1 place de l'Hôtel de ville",
+    "source": "https://www.saint-brevin.fr/agenda/conseil-municipal/"
+   },
    "seances": [
     {
      "date": "2026-11-02",

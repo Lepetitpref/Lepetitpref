@@ -279,3 +279,4 @@ Surf good around #h · Plage de Margaret
 next: Wednesday #h–#h · Préfailles
 next: tomorrow #h–#h · Préfailles
 Place de la Gare
+next: @J #h–#h · Préfailles
