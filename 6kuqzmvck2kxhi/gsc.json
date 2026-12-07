@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-06T13:56:05+00:00",
+ "maj": "2026-12-07T06:12:57+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 16,
-  "aff": 250,
-  "ctr": 0.064,
-  "pos": 26.6
+  "clics": 21,
+  "aff": 312,
+  "ctr": 0.067,
+  "pos": 23.9
  },
  "jours": [
   {
@@ -102,58 +102,130 @@
   {
    "d": "2026-12-05",
    "clics": 0,
-   "aff": 27,
-   "pos": 29.7
+   "aff": 29,
+   "pos": 28.1
+  },
+  {
+   "d": "2026-12-06",
+   "clics": 5,
+   "aff": 63,
+   "pos": 13.2
   }
  ],
  "pages_28j": [
   {
    "page": "/",
-   "clics": 10,
-   "aff": 21,
-   "pos": 3.5
+   "clics": 11,
+   "aff": 22,
+   "pos": 3.4
   },
   {
    "page": "/agenda/",
-   "clics": 5,
-   "aff": 87,
-   "pos": 16.1
+   "clics": 6,
+   "aff": 92,
+   "pos": 15.6
+  },
+  {
+   "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
+   "clics": 2,
+   "aff": 18,
+   "pos": 3.8
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 75,
-   "pos": 19.9
+   "aff": 81,
+   "pos": 20.5
+  },
+  {
+   "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
+   "clics": 1,
+   "aff": 2,
+   "pos": 3.5
   },
   {
    "page": "/evenement/2026-12-05-marche-telethon-st-michel/",
    "clics": 0,
+   "aff": 3,
+   "pos": 6.7
+  },
+  {
+   "page": "/evenement/2026-12-05-telethon-bernerie/",
+   "clics": 0,
    "aff": 1,
-   "pos": 2
+   "pos": 7
+  },
+  {
+   "page": "/evenement/2026-12-06-marche-noel-adca-villeneuve/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 7.5
   },
   {
    "page": "/evenement/2026-12-06-marche-noel-jumelage-pornic/",
+   "clics": 0,
+   "aff": 9,
+   "pos": 7.4
+  },
+  {
+   "page": "/evenement/2026-12-08-spectacle-noel-prefailles/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 4
+  },
+  {
+   "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
    "clics": 0,
    "aff": 1,
    "pos": 9
   },
   {
+   "page": "/evenement/2026-12-20-solstice-hiver-paimboeuf/",
+   "clics": 0,
+   "aff": 3,
+   "pos": 7
+  },
+  {
+   "page": "/evenement/2026-12-30-visite-heures-sombres-pornic/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 3
+  },
+  {
+   "page": "/evenement/2027-01-24-cinefilou-petite-casbah-brevin/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 6
+  },
+  {
    "page": "/marees/",
    "clics": 0,
-   "aff": 52,
-   "pos": 61.0
+   "aff": 56,
+   "pos": 61.4
+  },
+  {
+   "page": "/marees/la-bernerie/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 32
   },
   {
    "page": "/plages/",
    "clics": 0,
+   "aff": 4,
+   "pos": 12
+  },
+  {
+   "page": "/pornic/",
+   "clics": 0,
    "aff": 1,
-   "pos": 34
+   "pos": 16
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 27,
-   "pos": 23.6
+   "aff": 30,
+   "pos": 23.2
   }
  ],
  "recherches_28j": [
@@ -200,6 +272,12 @@
    "pos": 71.5
   },
   {
+   "q": "horaires marées préfailles",
+   "clics": 0,
+   "aff": 2,
+   "pos": 43
+  },
+  {
    "q": "maree por.ic",
    "clics": 0,
    "aff": 2,
@@ -220,8 +298,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 12,
-   "pos": 25.7
+   "aff": 13,
+   "pos": 27.2
   },
   {
    "q": "événements pornic",
