@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-07T06:12:57+00:00",
+ "maj": "2026-12-07T16:14:10+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 21,
-  "aff": 312,
-  "ctr": 0.067,
-  "pos": 23.9
+  "clics": 22,
+  "aff": 350,
+  "ctr": 0.063,
+  "pos": 24.5
  },
  "jours": [
   {
@@ -108,8 +108,8 @@
   {
    "d": "2026-12-06",
    "clics": 5,
-   "aff": 63,
-   "pos": 13.2
+   "aff": 82,
+   "pos": 19.2
   }
  ],
  "pages_28j": [
@@ -128,20 +128,26 @@
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
    "clics": 2,
-   "aff": 18,
-   "pos": 3.8
+   "aff": 27,
+   "pos": 3.9
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 81,
-   "pos": 20.5
+   "aff": 84,
+   "pos": 21.3
   },
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 1,
-   "aff": 2,
-   "pos": 3.5
+   "aff": 6,
+   "pos": 5.5
+  },
+  {
+   "page": "/plages/",
+   "clics": 1,
+   "aff": 8,
+   "pos": 21.8
   },
   {
    "page": "/evenement/2026-12-05-marche-telethon-st-michel/",
@@ -174,6 +180,12 @@
    "pos": 4
   },
   {
+   "page": "/evenement/2026-12-12-magie-noel-vue/",
+   "clics": 0,
+   "aff": 3,
+   "pos": 4.3
+  },
+  {
    "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
    "clics": 0,
    "aff": 1,
@@ -182,8 +194,8 @@
   {
    "page": "/evenement/2026-12-20-solstice-hiver-paimboeuf/",
    "clics": 0,
-   "aff": 3,
-   "pos": 7
+   "aff": 4,
+   "pos": 6.2
   },
   {
    "page": "/evenement/2026-12-30-visite-heures-sombres-pornic/",
@@ -200,40 +212,46 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 56,
-   "pos": 61.4
+   "aff": 58,
+   "pos": 62.1
   },
   {
    "page": "/marees/la-bernerie/",
    "clics": 0,
-   "aff": 1,
-   "pos": 32
+   "aff": 4,
+   "pos": 42.2
   },
   {
-   "page": "/plages/",
+   "page": "/marees/la-plaine-sur-mer/",
    "clics": 0,
-   "aff": 4,
-   "pos": 12
+   "aff": 1,
+   "pos": 29
+  },
+  {
+   "page": "/marees/pornic/",
+   "clics": 0,
+   "aff": 5,
+   "pos": 73
   },
   {
    "page": "/pornic/",
    "clics": 0,
-   "aff": 1,
-   "pos": 16
+   "aff": 3,
+   "pos": 33
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 30,
-   "pos": 23.2
+   "aff": 31,
+   "pos": 22.8
   }
  ],
  "recherches_28j": [
   {
    "q": "cinema pornic",
    "clics": 0,
-   "aff": 2,
-   "pos": 57
+   "aff": 3,
+   "pos": 56
   },
   {
    "q": "cinema toiles de retz programme",
@@ -272,10 +290,22 @@
    "pos": 71.5
   },
   {
+   "q": "horaires marées pornic",
+   "clics": 0,
+   "aff": 3,
+   "pos": 73.3
+  },
+  {
    "q": "horaires marées préfailles",
    "clics": 0,
    "aff": 2,
    "pos": 43
+  },
+  {
+   "q": "maree haute pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 77.5
   },
   {
    "q": "maree por.ic",
@@ -284,10 +314,22 @@
    "pos": 71
   },
   {
-   "q": "prefailles",
+   "q": "maree pornic",
    "clics": 0,
    "aff": 2,
-   "pos": 26
+   "pos": 72.5
+  },
+  {
+   "q": "maree saint nic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 81.5
+  },
+  {
+   "q": "prefailles",
+   "clics": 0,
+   "aff": 3,
+   "pos": 21.3
   },
   {
    "q": "prefailles marché",
