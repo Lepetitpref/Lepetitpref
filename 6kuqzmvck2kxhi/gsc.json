@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-08T06:12:53+00:00",
+ "maj": "2026-12-08T15:54:20+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 26,
-  "aff": 456,
-  "ctr": 0.057,
-  "pos": 25.3
+  "clics": 28,
+  "aff": 510,
+  "ctr": 0.055,
+  "pos": 26.1
  },
  "jours": [
   {
@@ -114,8 +114,8 @@
   {
    "d": "2026-12-07",
    "clics": 5,
-   "aff": 125,
-   "pos": 26.8
+   "aff": 158,
+   "pos": 31.3
   }
  ],
  "pages_28j": [
@@ -133,15 +133,15 @@
   },
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
-   "clics": 3,
-   "aff": 56,
-   "pos": 4.1
+   "clics": 5,
+   "aff": 78,
+   "pos": 4.3
   },
   {
    "page": "/evenement/2026-12-12-magie-noel-vue/",
    "clics": 2,
-   "aff": 14,
-   "pos": 4.1
+   "aff": 17,
+   "pos": 3.6
   },
   {
    "page": "/cinema/",
@@ -152,8 +152,8 @@
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 1,
-   "aff": 12,
-   "pos": 4.5
+   "aff": 15,
+   "pos": 5
   },
   {
    "page": "/evenement/2026-12-22-apres-midi-dansant-clion/",
@@ -164,8 +164,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 15,
-   "pos": 34.1
+   "aff": 17,
+   "pos": 41.2
   },
   {
    "page": "/evenement/2026-12-05-arretez-tout-ca-cle-dor-chaumes/",
@@ -218,7 +218,7 @@
   {
    "page": "/evenement/2026-12-09-contes-musiques-gourmandes-pornic/",
    "clics": 0,
-   "aff": 2,
+   "aff": 3,
    "pos": 5
   },
   {
@@ -242,8 +242,8 @@
   {
    "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
    "clics": 0,
-   "aff": 1,
-   "pos": 9
+   "aff": 2,
+   "pos": 6
   },
   {
    "page": "/evenement/2026-12-20-noel-lamas-st-michel/",
@@ -272,26 +272,26 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 67,
-   "pos": 64.5
+   "aff": 76,
+   "pos": 66.0
   },
   {
    "page": "/marees/la-bernerie/",
    "clics": 0,
-   "aff": 7,
-   "pos": 48.1
+   "aff": 9,
+   "pos": 48.4
   },
   {
    "page": "/marees/la-plaine-sur-mer/",
    "clics": 0,
-   "aff": 7,
-   "pos": 52
+   "aff": 13,
+   "pos": 55.9
   },
   {
    "page": "/marees/pornic/",
    "clics": 0,
-   "aff": 18,
-   "pos": 65
+   "aff": 23,
+   "pos": 63.6
   },
   {
    "page": "/pornic/",
@@ -332,6 +332,24 @@
    "pos": 49
   },
   {
+   "q": "coefficient de marée pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 81
+  },
+  {
+   "q": "coefficient marée port giraud",
+   "clics": 0,
+   "aff": 3,
+   "pos": 77.3
+  },
+  {
+   "q": "grande marée la plaine-sur-mer",
+   "clics": 0,
+   "aff": 3,
+   "pos": 59.7
+  },
+  {
    "q": "heure des marées pornic",
    "clics": 0,
    "aff": 2,
@@ -340,8 +358,8 @@
   {
    "q": "horaire maree pornic",
    "clics": 0,
-   "aff": 4,
-   "pos": 82.5
+   "aff": 6,
+   "pos": 80.2
   },
   {
    "q": "horaires des marées la plaine sur mer",
@@ -372,6 +390,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 43
+  },
+  {
+   "q": "maree basse pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 83
   },
   {
    "q": "maree haute pornic",
@@ -408,6 +432,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 76.5
+  },
+  {
+   "q": "plage prefailles",
+   "clics": 0,
+   "aff": 2,
+   "pos": 94.5
   },
   {
    "q": "prefailles",
