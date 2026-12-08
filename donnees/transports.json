@@ -88,14 +88,18 @@
    "nom": "TER Aléop Nantes – Sainte-Pazanne – Pornic",
    "trajet": "Pornic – Sainte-Pazanne – Nantes",
    "prix": "Tarif TER (non relevé sur une source officielle) ; à partir du 4 janv. 2027, pass Aléop Multi car + train 35 €/jour pour 1 à 5 personnes",
-   "valid": "31 août – 12 décembre 2026 (nouveaux horaires à partir du 13 décembre 2026)",
+   "valid": "31 août – 12 décembre 2026, puis 13 décembre 2026 – 31/05/2027",
    "source": {
     "n": "Fiche horaire TER Aléop Nantes – Ste-Pazanne – Pornic (31/08 – 12/12/2026), recoupée avec SNCF Connect et l-itineraire.com (semaine du 10 au 17 nov. 2026)",
     "url": "https://aleop.paysdelaloire.fr/file/36724/download?token=8DY34doU"
    },
    "note": "Gare de Pornic à ~10 km de Préfailles : y aller en car 315 (arrêt Théâtre St-Gilles / Terres Jarries) ou 303. Les tickets Naolib sont valables dans les TER à l'intérieur de Nantes Métropole. Possible remplacement par car le dimanche 15 nov. au matin (signalé par l-itineraire.com) : vérifier avant de partir.",
    "debut": "2026-08-31",
-   "fin": "2026-12-12"
+   "fin": "2027-05-31",
+   "source_2027": {
+    "n": "GTFS officiel SNCF (horaires théoriques, version 2026-12-07)",
+    "url": "https://transport.data.gouv.fr/datasets/horaires-sncf"
+   }
   },
   {
    "id": "TER1",
@@ -103,14 +107,18 @@
    "nom": "TER Aléop ligne 1 Nantes – Saint-Nazaire – Le Croisic",
    "trajet": "Nantes – Savenay – Saint-Nazaire – La Baule – Le Croisic",
    "prix": "Tarif TER (non relevé sur une source officielle). Les trains numérotés sur 4 chiffres sont des TGV INOUI venant de Paris : billet TGV avec réservation.",
-   "valid": "31 août – 12 décembre 2026 (nouveaux horaires à partir du 13 décembre 2026)",
+   "valid": "31 août – 12 décembre 2026, puis 13 décembre 2026 – 31/05/2027",
    "source": {
     "n": "Fiche horaire TER Aléop ligne 1 Nantes – Saint-Nazaire – Le Croisic (31/08 – 12/12/2026)",
     "url": "https://aleop.paysdelaloire.fr/file/36732/download?token=ea-RDuXy"
    },
    "note": "La gare de Saint-Nazaire est le terminus du car 315 (arrêt « Gare SNCF »).",
    "debut": "2026-08-31",
-   "fin": "2026-12-12"
+   "fin": "2027-05-31",
+   "source_2027": {
+    "n": "GTFS officiel SNCF (horaires théoriques, version 2026-12-07)",
+    "url": "https://transport.data.gouv.fr/datasets/horaires-sncf"
+   }
   }
  ],
  "autres": [
@@ -4698,7 +4706,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859252",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "06h28",
@@ -4714,7 +4723,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859254",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h16",
@@ -4729,7 +4739,8 @@
      "arr": "08h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859284/859134"
+     "train": "859284/859134",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h25",
@@ -4745,84 +4756,96 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859256",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h09",
      "arr": "10h20",
      "jours": "0",
      "periode": "toujours",
-     "train": "859286/859136"
+     "train": "859286/859136",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h50",
      "arr": "11h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859288"
+     "train": "859288",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h50",
      "arr": "12h50",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859262"
+     "train": "859262",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h50",
      "arr": "14h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859290"
+     "train": "859290",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h51",
      "arr": "14h51",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859266"
+     "train": "859266",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h50",
      "arr": "15h50",
      "jours": "0",
      "periode": "toujours",
-     "train": "859292"
+     "train": "859292",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h09",
      "arr": "17h15",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859272"
+     "train": "859272",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h50",
      "arr": "17h50",
      "jours": "0",
      "periode": "toujours",
-     "train": "859294"
+     "train": "859294",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h40",
      "arr": "18h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859282/859148"
+     "train": "859282/859148",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h54",
      "arr": "19h03",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859274"
+     "train": "859274",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h40",
      "arr": "19h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859296/859144"
+     "train": "859296/859144",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h45",
@@ -4833,7 +4856,8 @@
      "aussi": [
       "2026-11-01"
      ],
-     "seulement": true
+     "seulement": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "19h40",
@@ -4844,7 +4868,8 @@
      "aussi": [
       "2026-11-01"
      ],
-     "seulement": true
+     "seulement": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "19h40",
@@ -4854,6 +4879,300 @@
      "train": "859240/859192",
      "sauf": [
       "2026-11-01"
+     ],
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "06h28",
+     "arr": "07h29",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859252",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h13",
+     "arr": "08h16",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859254",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h40",
+     "arr": "08h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859284",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "08h25",
+     "arr": "09h24",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859256",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "09h06",
+     "arr": "10h17",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859286",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "10h30",
+     "arr": "11h35",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31904",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-04"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h50",
+     "arr": "11h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859288",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "11h50",
+     "arr": "12h50",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859262",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "13h50",
+     "arr": "14h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859290",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "13h51",
+     "arr": "14h51",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859266",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h50",
+     "arr": "15h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859292",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "16h09",
+     "arr": "17h15",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859272",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "16h40",
+     "arr": "17h40",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31902",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-03"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "16h50",
+     "arr": "17h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859294",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h40",
+     "arr": "18h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859282",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h54",
+     "arr": "19h02",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859274",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h40",
+     "arr": "19h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859296",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "18h45",
+     "arr": "19h45",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31906",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-02",
+      "2027-05-09",
+      "2027-05-17"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h40",
+     "arr": "20h39",
+     "jours": "",
+     "periode": "toujours",
+     "train": "859240",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-02",
+      "2027-05-09",
+      "2027-05-17"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h40",
+     "arr": "20h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859240",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-01",
+      "2027-05-02",
+      "2027-05-06",
+      "2027-05-08",
+      "2027-05-09",
+      "2027-05-17"
      ]
     }
    ]
@@ -4873,7 +5192,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859255/859105",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h07",
@@ -4888,112 +5208,323 @@
      "arr": "10h13",
      "jours": "0",
      "periode": "toujours",
-     "train": "859243/859191"
+     "train": "859243/859191",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h09",
      "arr": "10h13",
      "jours": "6",
      "periode": "toujours",
-     "train": "859243/859191"
+     "train": "859243/859191",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h09",
      "arr": "12h10",
      "jours": "6",
      "periode": "toujours",
-     "train": "859285"
+     "train": "859285",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h09",
      "arr": "13h08",
      "jours": "0",
      "periode": "toujours",
-     "train": "859287"
+     "train": "859287",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h09",
      "arr": "13h08",
      "jours": "6",
      "periode": "toujours",
-     "train": "859287"
+     "train": "859287",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h29",
      "arr": "13h30",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859265"
+     "train": "859265",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h30",
      "arr": "15h31",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859269"
+     "train": "859269",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h09",
      "arr": "16h10",
      "jours": "0",
      "periode": "toujours",
-     "train": "859289"
+     "train": "859289",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h09",
      "arr": "16h10",
      "jours": "6",
      "periode": "toujours",
-     "train": "859289"
+     "train": "859289",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h32",
      "arr": "17h40",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859273/859123"
+     "train": "859273/859123",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h09",
      "arr": "18h10",
      "jours": "0",
      "periode": "toujours",
-     "train": "859291"
+     "train": "859291",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h48",
      "arr": "18h52",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859275"
+     "train": "859275",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h41",
      "arr": "19h44",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859277"
+     "train": "859277",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h09",
      "arr": "20h15",
      "jours": "6",
      "periode": "toujours",
-     "train": "859293/859145"
+     "train": "859293/859145",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h15",
      "arr": "21h14",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859281"
+     "train": "859281",
+     "au": "2026-12-12"
     },
     {
      "dep": "21h13",
      "arr": "22h14",
      "jours": "0",
      "periode": "toujours",
-     "train": "859295"
+     "train": "859295",
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "07h07",
+     "arr": "08h15",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859255",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "09h09",
+     "arr": "10h13",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859243",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "10h11",
+     "arr": "11h12",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31911",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h30",
+     "arr": "11h30",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31903",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-04"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "11h09",
+     "arr": "12h10",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859285",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "12h09",
+     "arr": "13h08",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859287",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "12h29",
+     "arr": "13h30",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859265",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h30",
+     "arr": "15h31",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859269",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "15h09",
+     "arr": "16h10",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859289",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "16h32",
+     "arr": "17h40",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859273",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "17h09",
+     "arr": "18h10",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859291",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h48",
+     "arr": "18h52",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859275",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h41",
+     "arr": "19h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859277",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "19h09",
+     "arr": "20h15",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859293",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "20h15",
+     "arr": "21h14",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859281",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "21h13",
+     "arr": "22h13",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859295",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
     }
    ]
   },
@@ -5012,7 +5543,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859252",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "06h35",
@@ -5028,7 +5560,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859254",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h23",
@@ -5043,7 +5576,8 @@
      "arr": "08h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859284/859134"
+     "train": "859284/859134",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h32",
@@ -5059,84 +5593,96 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859256",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h16",
      "arr": "10h20",
      "jours": "0",
      "periode": "toujours",
-     "train": "859286/859136"
+     "train": "859286/859136",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h57",
      "arr": "11h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859288"
+     "train": "859288",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h57",
      "arr": "12h50",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859262"
+     "train": "859262",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h57",
      "arr": "14h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859290"
+     "train": "859290",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h58",
      "arr": "14h51",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859266"
+     "train": "859266",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h57",
      "arr": "15h50",
      "jours": "0",
      "periode": "toujours",
-     "train": "859292"
+     "train": "859292",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h16",
      "arr": "17h15",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859272"
+     "train": "859272",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h57",
      "arr": "17h50",
      "jours": "0",
      "periode": "toujours",
-     "train": "859294"
+     "train": "859294",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h47",
      "arr": "18h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859282/859148"
+     "train": "859282/859148",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h01",
      "arr": "19h03",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859274"
+     "train": "859274",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h47",
      "arr": "19h50",
      "jours": "6",
      "periode": "toujours",
-     "train": "859296/859144"
+     "train": "859296/859144",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h52",
@@ -5147,7 +5693,8 @@
      "aussi": [
       "2026-11-01"
      ],
-     "seulement": true
+     "seulement": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "19h47",
@@ -5158,7 +5705,8 @@
      "aussi": [
       "2026-11-01"
      ],
-     "seulement": true
+     "seulement": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "19h47",
@@ -5168,6 +5716,300 @@
      "train": "859240/859192",
      "sauf": [
       "2026-11-01"
+     ],
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "06h35",
+     "arr": "07h29",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859252",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h21",
+     "arr": "08h16",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859254",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h47",
+     "arr": "08h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859284",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "08h32",
+     "arr": "09h24",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859256",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "09h13",
+     "arr": "10h17",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859286",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "10h37",
+     "arr": "11h35",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31904",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-04"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h57",
+     "arr": "11h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859288",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "11h57",
+     "arr": "12h50",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859262",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "13h57",
+     "arr": "14h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859290",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "13h58",
+     "arr": "14h51",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859266",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h57",
+     "arr": "15h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859292",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "16h16",
+     "arr": "17h15",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859272",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "16h47",
+     "arr": "17h40",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31902",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-03"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "16h57",
+     "arr": "17h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859294",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h47",
+     "arr": "18h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859282",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "18h01",
+     "arr": "19h02",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859274",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h47",
+     "arr": "19h50",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859296",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "18h52",
+     "arr": "19h45",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31906",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-02",
+      "2027-05-09",
+      "2027-05-17"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h47",
+     "arr": "20h39",
+     "jours": "",
+     "periode": "toujours",
+     "train": "859240",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-02",
+      "2027-05-09",
+      "2027-05-17"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h47",
+     "arr": "20h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859240",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-01",
+      "2027-05-02",
+      "2027-05-06",
+      "2027-05-08",
+      "2027-05-09",
+      "2027-05-17"
      ]
     }
    ]
@@ -5187,7 +6029,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859255/859105",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h07",
@@ -5202,112 +6045,323 @@
      "arr": "10h05",
      "jours": "0",
      "periode": "toujours",
-     "train": "859243/859191"
+     "train": "859243/859191",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h09",
      "arr": "10h05",
      "jours": "6",
      "periode": "toujours",
-     "train": "859243/859191"
+     "train": "859243/859191",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h09",
      "arr": "12h02",
      "jours": "6",
      "periode": "toujours",
-     "train": "859285"
+     "train": "859285",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h09",
      "arr": "13h00",
      "jours": "0",
      "periode": "toujours",
-     "train": "859287"
+     "train": "859287",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h09",
      "arr": "13h00",
      "jours": "6",
      "periode": "toujours",
-     "train": "859287"
+     "train": "859287",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h29",
      "arr": "13h22",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859265"
+     "train": "859265",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h30",
      "arr": "15h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859269"
+     "train": "859269",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h09",
      "arr": "16h03",
      "jours": "0",
      "periode": "toujours",
-     "train": "859289"
+     "train": "859289",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h09",
      "arr": "16h03",
      "jours": "6",
      "periode": "toujours",
-     "train": "859289"
+     "train": "859289",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h32",
      "arr": "17h32",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859273/859123"
+     "train": "859273/859123",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h09",
      "arr": "18h03",
      "jours": "0",
      "periode": "toujours",
-     "train": "859291"
+     "train": "859291",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h48",
      "arr": "18h44",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859275"
+     "train": "859275",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h41",
      "arr": "19h36",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859277"
+     "train": "859277",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h09",
      "arr": "20h07",
      "jours": "6",
      "periode": "toujours",
-     "train": "859293/859145"
+     "train": "859293/859145",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h15",
      "arr": "21h06",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859281"
+     "train": "859281",
+     "au": "2026-12-12"
     },
     {
      "dep": "21h13",
      "arr": "22h06",
      "jours": "0",
      "periode": "toujours",
-     "train": "859295"
+     "train": "859295",
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "07h07",
+     "arr": "08h07",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859255",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "09h09",
+     "arr": "10h05",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859243",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "10h11",
+     "arr": "11h04",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31911",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h30",
+     "arr": "11h22",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31903",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-04"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "11h09",
+     "arr": "12h02",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859285",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "12h09",
+     "arr": "13h00",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859287",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "12h29",
+     "arr": "13h21",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859265",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h30",
+     "arr": "15h22",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859269",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "15h09",
+     "arr": "16h02",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859289",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "16h32",
+     "arr": "17h31",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859273",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "17h09",
+     "arr": "18h03",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859291",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h48",
+     "arr": "18h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859275",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h41",
+     "arr": "19h35",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859277",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "19h09",
+     "arr": "20h07",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859293",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "20h15",
+     "arr": "21h05",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859281",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "21h13",
+     "arr": "22h05",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859295",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
     }
    ]
   },
@@ -5334,119 +6388,331 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859255/859105",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h05",
      "arr": "10h13",
      "jours": "0",
      "periode": "toujours",
-     "train": "859243/859191"
+     "train": "859243/859191",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h05",
      "arr": "10h13",
      "jours": "6",
      "periode": "toujours",
-     "train": "859243/859191"
+     "train": "859243/859191",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h02",
      "arr": "12h10",
      "jours": "6",
      "periode": "toujours",
-     "train": "859285"
+     "train": "859285",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h00",
      "arr": "13h08",
      "jours": "0",
      "periode": "toujours",
-     "train": "859287"
+     "train": "859287",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h00",
      "arr": "13h08",
      "jours": "6",
      "periode": "toujours",
-     "train": "859287"
+     "train": "859287",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h22",
      "arr": "13h30",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859265"
+     "train": "859265",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h23",
      "arr": "15h31",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859269"
+     "train": "859269",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h03",
      "arr": "16h10",
      "jours": "0",
      "periode": "toujours",
-     "train": "859289"
+     "train": "859289",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h03",
      "arr": "16h10",
      "jours": "6",
      "periode": "toujours",
-     "train": "859289"
+     "train": "859289",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h32",
      "arr": "17h40",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859273/859123"
+     "train": "859273/859123",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h03",
      "arr": "18h10",
      "jours": "0",
      "periode": "toujours",
-     "train": "859291"
+     "train": "859291",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h44",
      "arr": "18h52",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859275"
+     "train": "859275",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h36",
      "arr": "19h44",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859277"
+     "train": "859277",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h07",
      "arr": "20h15",
      "jours": "6",
      "periode": "toujours",
-     "train": "859293/859145"
+     "train": "859293/859145",
+     "au": "2026-12-12"
     },
     {
      "dep": "21h06",
      "arr": "21h14",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859281"
+     "train": "859281",
+     "au": "2026-12-12"
     },
     {
      "dep": "22h06",
      "arr": "22h14",
      "jours": "0",
      "periode": "toujours",
-     "train": "859295"
+     "train": "859295",
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "08h07",
+     "arr": "08h15",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859255",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "10h05",
+     "arr": "10h13",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859243",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "11h04",
+     "arr": "11h12",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31911",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "11h22",
+     "arr": "11h30",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31903",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-04"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "12h02",
+     "arr": "12h10",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859285",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "13h00",
+     "arr": "13h08",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859287",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "13h22",
+     "arr": "13h30",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859265",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "15h23",
+     "arr": "15h31",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859269",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "16h03",
+     "arr": "16h10",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "859289",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ]
+    },
+    {
+     "dep": "17h32",
+     "arr": "17h40",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859273",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h03",
+     "arr": "18h10",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859291",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "18h44",
+     "arr": "18h52",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859275",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "19h36",
+     "arr": "19h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859277",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "20h07",
+     "arr": "20h15",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859293",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "21h06",
+     "arr": "21h14",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859281",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "22h06",
+     "arr": "22h13",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859295",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
     }
    ]
   },
@@ -5465,7 +6731,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859252",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "06h28",
@@ -5481,7 +6748,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859254",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h16",
@@ -5496,7 +6764,8 @@
      "arr": "07h47",
      "jours": "6",
      "periode": "toujours",
-     "train": "859284/859134"
+     "train": "859284/859134",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h25",
@@ -5512,84 +6781,96 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "859256",
-     "du": "2026-10-05"
+     "du": "2026-10-05",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h09",
      "arr": "09h16",
      "jours": "0",
      "periode": "toujours",
-     "train": "859286/859136"
+     "train": "859286/859136",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h50",
      "arr": "10h57",
      "jours": "6",
      "periode": "toujours",
-     "train": "859288"
+     "train": "859288",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h50",
      "arr": "11h57",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859262"
+     "train": "859262",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h50",
      "arr": "13h57",
      "jours": "6",
      "periode": "toujours",
-     "train": "859290"
+     "train": "859290",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h51",
      "arr": "13h58",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859266"
+     "train": "859266",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h50",
      "arr": "14h57",
      "jours": "0",
      "periode": "toujours",
-     "train": "859292"
+     "train": "859292",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h09",
      "arr": "16h16",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859272"
+     "train": "859272",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h50",
      "arr": "16h57",
      "jours": "0",
      "periode": "toujours",
-     "train": "859294"
+     "train": "859294",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h40",
      "arr": "17h47",
      "jours": "6",
      "periode": "toujours",
-     "train": "859282/859148"
+     "train": "859282/859148",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h54",
      "arr": "18h01",
      "jours": "12345",
      "periode": "toujours",
-     "train": "859274"
+     "train": "859274",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h40",
      "arr": "18h47",
      "jours": "6",
      "periode": "toujours",
-     "train": "859296/859144"
+     "train": "859296/859144",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h45",
@@ -5600,7 +6881,8 @@
      "aussi": [
       "2026-11-01"
      ],
-     "seulement": true
+     "seulement": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "19h40",
@@ -5611,7 +6893,8 @@
      "aussi": [
       "2026-11-01"
      ],
-     "seulement": true
+     "seulement": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "19h40",
@@ -5621,6 +6904,274 @@
      "train": "859240/859192",
      "sauf": [
       "2026-11-01"
+     ],
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "06h28",
+     "arr": "06h35",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859252",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h13",
+     "arr": "07h20",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859254",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h40",
+     "arr": "07h47",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859284",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "08h25",
+     "arr": "08h32",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859256",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "09h06",
+     "arr": "09h13",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859286",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "10h30",
+     "arr": "10h37",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31904",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-04"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h50",
+     "arr": "10h57",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859288",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "11h50",
+     "arr": "11h57",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859262",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "13h50",
+     "arr": "13h57",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859290",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "13h51",
+     "arr": "13h58",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859266",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h50",
+     "arr": "14h57",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859292",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "16h09",
+     "arr": "16h16",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859272",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "16h40",
+     "arr": "16h46",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31902",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-04-03"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "16h50",
+     "arr": "16h57",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859294",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h40",
+     "arr": "17h47",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859282",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h54",
+     "arr": "18h01",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "859274",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h40",
+     "arr": "18h47",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "859296",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-02-27"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "18h45",
+     "arr": "18h51",
+     "jours": "",
+     "periode": "toujours",
+     "train": "31906",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-01-03",
+      "2027-03-29",
+      "2027-04-04",
+      "2027-04-25",
+      "2027-05-02",
+      "2027-05-09",
+      "2027-05-17"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h40",
+     "arr": "19h47",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "859240",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
      ]
     }
    ]
@@ -9652,7 +11203,8 @@
      "arr": "05h54",
      "jours": "1",
      "periode": "toujours",
-     "train": "858050"
+     "train": "858050",
+     "au": "2026-12-12"
     },
     {
      "dep": "05h23",
@@ -9660,70 +11212,80 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8900",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "06h08",
      "arr": "06h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858052"
+     "train": "858052",
+     "au": "2026-12-12"
     },
     {
      "dep": "06h08",
      "arr": "06h46",
      "jours": "6",
      "periode": "toujours",
-     "train": "858052"
+     "train": "858052",
+     "au": "2026-12-12"
     },
     {
      "dep": "06h34",
      "arr": "07h24",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858004"
+     "train": "858004",
+     "au": "2026-12-12"
     },
     {
      "dep": "06h48",
      "arr": "07h42",
      "jours": "6",
      "periode": "toujours",
-     "train": "858048"
+     "train": "858048",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h04",
      "arr": "07h44",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858054"
+     "train": "858054",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h34",
      "arr": "08h24",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858006"
+     "train": "858006",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h10",
      "arr": "08h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858056"
+     "train": "858056",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h11",
      "arr": "08h48",
      "jours": "0",
      "periode": "toujours",
-     "train": "860004"
+     "train": "860004",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h11",
      "arr": "08h48",
      "jours": "6",
      "periode": "toujours",
-     "train": "860004"
+     "train": "860004",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h23",
@@ -9731,7 +11293,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8912",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "08h23",
@@ -9739,7 +11302,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8912",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "08h23",
@@ -9747,49 +11311,56 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8912",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "08h36",
      "arr": "09h26",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858008"
+     "train": "858008",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h10",
      "arr": "09h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858058"
+     "train": "858058",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h01",
      "arr": "10h43",
      "jours": "0",
      "periode": "toujours",
-     "train": "858060"
+     "train": "858060",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h05",
      "arr": "10h43",
      "jours": "6",
      "periode": "toujours",
-     "train": "858060"
+     "train": "858060",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h15",
      "arr": "10h52",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858012"
+     "train": "858012",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h15",
      "arr": "11h52",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858062"
+     "train": "858062",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h24",
@@ -9797,7 +11368,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8916",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "11h24",
@@ -9805,7 +11377,8 @@
      "jours": "1",
      "periode": "toujours",
      "train": "8904",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "11h24",
@@ -9813,63 +11386,72 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8916",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "12h10",
      "arr": "12h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858064"
+     "train": "858064",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h15",
      "arr": "13h12",
      "jours": "6",
      "periode": "toujours",
-     "train": "858042"
+     "train": "858042",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h30",
      "arr": "13h28",
      "jours": "0",
      "periode": "toujours",
-     "train": "858098"
+     "train": "858098",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h36",
      "arr": "13h26",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858016"
+     "train": "858016",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h10",
      "arr": "13h48",
      "jours": "1234",
      "periode": "toujours",
-     "train": "858066"
+     "train": "858066",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h10",
      "arr": "13h48",
      "jours": "5",
      "periode": "toujours",
-     "train": "858066"
+     "train": "858066",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h10",
      "arr": "13h48",
      "jours": "6",
      "periode": "toujours",
-     "train": "858066"
+     "train": "858066",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h34",
      "arr": "14h24",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858018"
+     "train": "858018",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h23",
@@ -9877,7 +11459,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8922",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "14h23",
@@ -9885,7 +11468,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8922",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "14h23",
@@ -9893,70 +11477,80 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8922",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "14h51",
      "arr": "15h48",
      "jours": "6",
      "periode": "toujours",
-     "train": "858044"
+     "train": "858044",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h10",
      "arr": "15h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858070"
+     "train": "858070",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h36",
      "arr": "16h26",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858020"
+     "train": "858020",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h10",
      "arr": "16h48",
      "jours": "0",
      "periode": "toujours",
-     "train": "858072"
+     "train": "858072",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h10",
      "arr": "16h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858072"
+     "train": "858072",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h10",
      "arr": "16h48",
      "jours": "6",
      "periode": "toujours",
-     "train": "858072"
+     "train": "858072",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h34",
      "arr": "17h24",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858024"
+     "train": "858024",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h10",
      "arr": "17h48",
      "jours": "0",
      "periode": "toujours",
-     "train": "858074"
+     "train": "858074",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h10",
      "arr": "17h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858074"
+     "train": "858074",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h23",
@@ -9964,7 +11558,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8926",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "17h23",
@@ -9972,7 +11567,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8926",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "17h23",
@@ -9980,77 +11576,88 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8926",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "17h30",
      "arr": "18h27",
      "jours": "0",
      "periode": "toujours",
-     "train": "858046"
+     "train": "858046",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h30",
      "arr": "18h27",
      "jours": "6",
      "periode": "toujours",
-     "train": "858046"
+     "train": "858046",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h36",
      "arr": "18h28",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858026"
+     "train": "858026",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h10",
      "arr": "18h48",
      "jours": "0",
      "periode": "toujours",
-     "train": "858076"
+     "train": "858076",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h10",
      "arr": "18h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858076"
+     "train": "858076",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h10",
      "arr": "18h48",
      "jours": "6",
      "periode": "toujours",
-     "train": "858076"
+     "train": "858076",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h36",
      "arr": "19h30",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858028"
+     "train": "858028",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h07",
      "arr": "19h49",
      "jours": "0",
      "periode": "toujours",
-     "train": "860018"
+     "train": "860018",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h10",
      "arr": "19h50",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858078"
+     "train": "858078",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h12",
      "arr": "19h49",
      "jours": "6",
      "periode": "toujours",
-     "train": "860014"
+     "train": "860014",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h24",
@@ -10061,28 +11668,32 @@
      "tgv": true,
      "sauf": [
       "2026-11-11"
-     ]
+     ],
+     "au": "2026-12-12"
     },
     {
      "dep": "20h10",
      "arr": "20h48",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858080"
+     "train": "858080",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h27",
      "arr": "21h07",
      "jours": "0",
      "periode": "toujours",
-     "train": "857394"
+     "train": "857394",
+     "au": "2026-12-12"
     },
     {
      "dep": "21h09",
      "arr": "21h58",
      "jours": "5",
      "periode": "toujours",
-     "train": "858040"
+     "train": "858040",
+     "au": "2026-12-12"
     },
     {
      "dep": "21h26",
@@ -10093,6 +11704,783 @@
      "tgv": true,
      "sauf": [
       "2026-11-11"
+     ],
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "05h13",
+     "arr": "05h54",
+     "jours": "1",
+     "periode": "toujours",
+     "train": "858050",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-03-30",
+      "2027-05-18"
+     ]
+    },
+    {
+     "dep": "05h23",
+     "arr": "05h58",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "8900",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "06h08",
+     "arr": "06h46",
+     "jours": "123456",
+     "periode": "toujours",
+     "train": "858052",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "06h26",
+     "arr": "07h24",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858004",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "06h34",
+     "arr": "07h24",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858004",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "06h48",
+     "arr": "07h42",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858048",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "07h04",
+     "arr": "07h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858054",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h34",
+     "arr": "08h24",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858006",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "07h34",
+     "arr": "08h32",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858006",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "08h10",
+     "arr": "08h48",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858056",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "08h11",
+     "arr": "08h48",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "860004",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-03-29",
+      "2027-05-15",
+      "2027-05-16",
+      "2027-05-17"
+     ]
+    },
+    {
+     "dep": "08h23",
+     "arr": "08h58",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "8912",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true
+    },
+    {
+     "dep": "08h36",
+     "arr": "09h26",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858008",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "08h42",
+     "arr": "09h40",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858008",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "09h10",
+     "arr": "09h48",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858058",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-14",
+      "2027-01-11",
+      "2027-02-08",
+      "2027-03-08",
+      "2027-04-05",
+      "2027-05-03",
+      "2027-05-31"
+     ]
+    },
+    {
+     "dep": "09h10",
+     "arr": "09h49",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858058",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-14",
+      "2027-01-11",
+      "2027-02-08",
+      "2027-03-08",
+      "2027-04-05",
+      "2027-05-03",
+      "2027-05-31"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h01",
+     "arr": "10h43",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "858060",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "10h05",
+     "arr": "10h43",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858060",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "10h10",
+     "arr": "10h52",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858012",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h15",
+     "arr": "10h52",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858012",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "11h10",
+     "arr": "11h48",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858062",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "11h23",
+     "arr": "11h59",
+     "jours": "1",
+     "periode": "toujours",
+     "train": "8904",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-03-30",
+      "2027-05-18"
+     ]
+    },
+    {
+     "dep": "11h24",
+     "arr": "11h59",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "8916",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true
+    },
+    {
+     "dep": "11h25",
+     "arr": "11h59",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8916",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "12h10",
+     "arr": "12h48",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858064",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "12h15",
+     "arr": "13h12",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858042",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "12h30",
+     "arr": "13h27",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858016",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "12h30",
+     "arr": "13h28",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "858098",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "12h36",
+     "arr": "13h26",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858016",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "13h10",
+     "arr": "13h48",
+     "jours": "123456",
+     "periode": "toujours",
+     "train": "858066",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "13h11",
+     "arr": "13h52",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858066",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-09"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "13h34",
+     "arr": "14h24",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858018",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h23",
+     "arr": "14h58",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "8922",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true
+    },
+    {
+     "dep": "14h47",
+     "arr": "15h25",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858070",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-09",
+      "2027-05-17"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "14h51",
+     "arr": "15h48",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858044",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "15h10",
+     "arr": "15h48",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858070",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "15h33",
+     "arr": "16h20",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858020",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "15h36",
+     "arr": "16h26",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858020",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "16h10",
+     "arr": "16h48",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "858072",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "16h28",
+     "arr": "17h25",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858024",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "16h34",
+     "arr": "17h24",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858024",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "16h46",
+     "arr": "17h46",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858030",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-01-02",
+      "2027-03-27",
+      "2027-05-01",
+      "2027-05-08",
+      "2027-05-15"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "17h10",
+     "arr": "17h48",
+     "jours": "123450",
+     "periode": "toujours",
+     "train": "858074",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h23",
+     "arr": "17h58",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "8926",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true
+    },
+    {
+     "dep": "17h30",
+     "arr": "18h27",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "858046",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "17h36",
+     "arr": "18h28",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858026",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "17h43",
+     "arr": "18h40",
+     "jours": "",
+     "periode": "toujours",
+     "train": "859950",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "18h10",
+     "arr": "18h48",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "858076",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h36",
+     "arr": "19h30",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858028",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "18h43",
+     "arr": "19h41",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858028",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h07",
+     "arr": "19h49",
+     "jours": "",
+     "periode": "toujours",
+     "train": "860018",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-03-28"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "19h07",
+     "arr": "19h50",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "860018",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-03-28",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08",
+      "2027-05-16"
+     ]
+    },
+    {
+     "dep": "19h10",
+     "arr": "19h50",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858078",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "19h12",
+     "arr": "19h49",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "860014",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-15"
+     ],
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "19h24",
+     "arr": "19h58",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "8930",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "20h10",
+     "arr": "20h48",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858080",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "20h27",
+     "arr": "21h07",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "857394",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "21h09",
+     "arr": "21h58",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "858040",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-05-05"
+     ]
+    },
+    {
+     "dep": "21h26",
+     "arr": "22h01",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "8934",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-03-14",
+      "2027-03-21",
+      "2027-03-28",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08",
+      "2027-05-16"
      ]
     }
    ]
@@ -10111,63 +12499,72 @@
      "arr": "07h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858003"
+     "train": "858003",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h09",
      "arr": "07h47",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858055"
+     "train": "858055",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h34",
      "arr": "08h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858005"
+     "train": "858005",
+     "au": "2026-12-12"
     },
     {
      "dep": "07h46",
      "arr": "08h43",
      "jours": "6",
      "periode": "toujours",
-     "train": "858099"
+     "train": "858099",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h09",
      "arr": "08h47",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858057"
+     "train": "858057",
+     "au": "2026-12-12"
     },
     {
      "dep": "08h34",
      "arr": "09h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858007"
+     "train": "858007",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h00",
      "arr": "09h37",
      "jours": "0",
      "periode": "toujours",
-     "train": "857385"
+     "train": "857385",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h04",
      "arr": "09h41",
      "jours": "6",
      "periode": "toujours",
-     "train": "857387"
+     "train": "857387",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h09",
      "arr": "09h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858059"
+     "train": "858059",
+     "au": "2026-12-12"
     },
     {
      "dep": "09h26",
@@ -10175,63 +12572,72 @@
      "jours": "1",
      "periode": "toujours",
      "train": "8901",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "10h13",
      "arr": "10h52",
      "jours": "0",
      "periode": "toujours",
-     "train": "860003"
+     "train": "860003",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h13",
      "arr": "10h52",
      "jours": "6",
      "periode": "toujours",
-     "train": "860003"
+     "train": "860003",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h15",
      "arr": "10h52",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858061"
+     "train": "858061",
+     "au": "2026-12-12"
     },
     {
      "dep": "10h34",
      "arr": "11h29",
      "jours": "6",
      "periode": "toujours",
-     "train": "858049"
+     "train": "858049",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h09",
      "arr": "11h46",
      "jours": "0",
      "periode": "toujours",
-     "train": "858063"
+     "train": "858063",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h09",
      "arr": "11h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858063"
+     "train": "858063",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h09",
      "arr": "11h46",
      "jours": "6",
      "periode": "toujours",
-     "train": "858063"
+     "train": "858063",
+     "au": "2026-12-12"
     },
     {
      "dep": "11h34",
      "arr": "12h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858009"
+     "train": "858009",
+     "au": "2026-12-12"
     },
     {
      "dep": "12h00",
@@ -10239,7 +12645,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8913",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "12h00",
@@ -10247,7 +12654,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8913",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "12h00",
@@ -10255,14 +12663,16 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8913",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "12h34",
      "arr": "13h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858015"
+     "train": "858015",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h00",
@@ -10270,49 +12680,56 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8917",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "13h09",
      "arr": "13h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858067"
+     "train": "858067",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h22",
      "arr": "14h19",
      "jours": "6",
      "periode": "toujours",
-     "train": "858043"
+     "train": "858043",
+     "au": "2026-12-12"
     },
     {
      "dep": "13h34",
      "arr": "14h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858017"
+     "train": "858017",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h09",
      "arr": "14h48",
      "jours": "0",
      "periode": "toujours",
-     "train": "858069"
+     "train": "858069",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h09",
      "arr": "14h48",
      "jours": "6",
      "periode": "toujours",
-     "train": "858069"
+     "train": "858069",
+     "au": "2026-12-12"
     },
     {
      "dep": "14h34",
      "arr": "15h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858011"
+     "train": "858011",
+     "au": "2026-12-12"
     },
     {
      "dep": "15h00",
@@ -10320,7 +12737,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8921",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "15h00",
@@ -10328,7 +12746,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8921",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "15h00",
@@ -10336,126 +12755,144 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8921",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "16h09",
      "arr": "16h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858073"
+     "train": "858073",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h09",
      "arr": "16h46",
      "jours": "6",
      "periode": "toujours",
-     "train": "858073"
+     "train": "858073",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h20",
      "arr": "17h17",
      "jours": "6",
      "periode": "toujours",
-     "train": "858045"
+     "train": "858045",
+     "au": "2026-12-12"
     },
     {
      "dep": "16h36",
      "arr": "17h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858023"
+     "train": "858023",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h09",
      "arr": "17h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858075"
+     "train": "858075",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h21",
      "arr": "18h17",
      "jours": "0",
      "periode": "toujours",
-     "train": "858041"
+     "train": "858041",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h34",
      "arr": "18h23",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858025"
+     "train": "858025",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h51",
      "arr": "18h29",
      "jours": "0",
      "periode": "toujours",
-     "train": "860123"
+     "train": "860123",
+     "au": "2026-12-12"
     },
     {
      "dep": "17h51",
      "arr": "18h29",
      "jours": "6",
      "periode": "toujours",
-     "train": "860123"
+     "train": "860123",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h06",
      "arr": "18h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858077"
+     "train": "858077",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h38",
      "arr": "19h27",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858027"
+     "train": "858027",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h46",
      "arr": "19h45",
      "jours": "0",
      "periode": "toujours",
-     "train": "858097"
+     "train": "858097",
+     "au": "2026-12-12"
     },
     {
      "dep": "18h46",
      "arr": "19h45",
      "jours": "6",
      "periode": "toujours",
-     "train": "858097"
+     "train": "858097",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h09",
      "arr": "19h46",
      "jours": "12345",
      "periode": "toujours",
-     "train": "858079"
+     "train": "858079",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h22",
      "arr": "20h11",
      "jours": "5",
      "periode": "toujours",
-     "train": "858039"
+     "train": "858039",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h40",
      "arr": "20h29",
      "jours": "1234",
      "periode": "toujours",
-     "train": "858029"
+     "train": "858029",
+     "au": "2026-12-12"
     },
     {
      "dep": "19h40",
      "arr": "20h27",
      "jours": "5",
      "periode": "toujours",
-     "train": "858051"
+     "train": "858051",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h00",
@@ -10463,7 +12900,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8905",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "20h00",
@@ -10471,7 +12909,8 @@
      "jours": "14",
      "periode": "toujours",
      "train": "8905",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "20h00",
@@ -10479,28 +12918,32 @@
      "jours": "5",
      "periode": "toujours",
      "train": "8927",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "20h09",
      "arr": "20h48",
      "jours": "0",
      "periode": "toujours",
-     "train": "858095"
+     "train": "858095",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h09",
      "arr": "20h53",
      "jours": "12345",
      "periode": "toujours",
-     "train": "860007"
+     "train": "860007",
+     "au": "2026-12-12"
     },
     {
      "dep": "20h09",
      "arr": "20h47",
      "jours": "6",
      "periode": "toujours",
-     "train": "860007"
+     "train": "860007",
+     "au": "2026-12-12"
     },
     {
      "dep": "21h00",
@@ -10508,7 +12951,8 @@
      "jours": "0",
      "periode": "toujours",
      "train": "8931",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "21h00",
@@ -10516,7 +12960,8 @@
      "jours": "12345",
      "periode": "toujours",
      "train": "8931",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "21h00",
@@ -10524,14 +12969,16 @@
      "jours": "6",
      "periode": "toujours",
      "train": "8931",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "21h34",
      "arr": "22h19",
      "jours": "5",
      "periode": "toujours",
-     "train": "858089"
+     "train": "858089",
+     "au": "2026-12-12"
     },
     {
      "dep": "22h05",
@@ -10539,28 +12986,32 @@
      "jours": "5",
      "periode": "toujours",
      "train": "8935",
-     "tgv": true
+     "tgv": true,
+     "au": "2026-12-12"
     },
     {
      "dep": "22h13",
      "arr": "22h55",
      "jours": "0",
      "periode": "toujours",
-     "train": "858091"
+     "train": "858091",
+     "au": "2026-12-12"
     },
     {
      "dep": "22h13",
      "arr": "22h55",
      "jours": "1234",
      "periode": "toujours",
-     "train": "858091"
+     "train": "858091",
+     "au": "2026-12-12"
     },
     {
      "dep": "22h13",
      "arr": "22h55",
      "jours": "6",
      "periode": "toujours",
-     "train": "858091"
+     "train": "858091",
+     "au": "2026-12-12"
     },
     {
      "dep": "23h00",
@@ -10568,7 +13019,1016 @@
      "jours": "5",
      "periode": "toujours",
      "train": "8937",
+     "tgv": true,
+     "au": "2026-12-12"
+    },
+    {
+     "dep": "06h26",
+     "arr": "07h23",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858003",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "06h31",
+     "arr": "07h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858003",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "07h09",
+     "arr": "07h45",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858055",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "07h34",
+     "arr": "08h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858005",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "07h34",
+     "arr": "08h32",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858005",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "07h46",
+     "arr": "08h42",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858099",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "08h09",
+     "arr": "08h45",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858057",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "08h34",
+     "arr": "09h26",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858007",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "08h34",
+     "arr": "09h32",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858007",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "09h00",
+     "arr": "09h35",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "857385",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "09h04",
+     "arr": "09h40",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "857387",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "09h09",
+     "arr": "09h45",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858059",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "09h09",
+     "arr": "09h46",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858059",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "09h27",
+     "arr": "10h01",
+     "jours": "1",
+     "periode": "toujours",
+     "train": "8901",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2026-12-28"
+     ],
+     "aussi": [
+      "2027-03-30",
+      "2027-05-18"
+     ]
+    },
+    {
+     "dep": "10h09",
+     "arr": "10h45",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858061",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-28",
+      "2027-01-25",
+      "2027-02-22",
+      "2027-03-22",
+      "2027-04-19",
+      "2027-05-18"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "10h10",
+     "arr": "10h45",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858061",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-28",
+      "2027-01-25",
+      "2027-02-22",
+      "2027-03-22",
+      "2027-04-19",
+      "2027-05-18"
+     ]
+    },
+    {
+     "dep": "10h13",
+     "arr": "10h50",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "860003",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "10h33",
+     "arr": "11h29",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858049",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "11h08",
+     "arr": "11h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858063",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "11h09",
+     "arr": "11h44",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "858063",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "11h29",
+     "arr": "12h18",
+     "jours": "1",
+     "periode": "toujours",
+     "train": "858009",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-03-30",
+      "2027-05-18"
+     ]
+    },
+    {
+     "dep": "11h33",
+     "arr": "12h20",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858009",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "11h34",
+     "arr": "12h23",
+     "jours": "2345",
+     "periode": "toujours",
+     "train": "858009",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-03-30",
+      "2027-05-07",
+      "2027-05-18"
+     ]
+    },
+    {
+     "dep": "12h00",
+     "arr": "12h33",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "8913",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
      "tgv": true
+    },
+    {
+     "dep": "12h26",
+     "arr": "13h23",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858015",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "12h34",
+     "arr": "13h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858015",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "12h55",
+     "arr": "13h28",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8917",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "13h00",
+     "arr": "13h40",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "8917",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06"
+     ]
+    },
+    {
+     "dep": "13h07",
+     "arr": "13h40",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8917",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-05-08"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "13h09",
+     "arr": "13h45",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858067",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "13h22",
+     "arr": "14h18",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858043",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "13h34",
+     "arr": "14h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858017",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h09",
+     "arr": "14h46",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "858069",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "14h34",
+     "arr": "15h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858011",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "15h00",
+     "arr": "15h33",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "8921",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true
+    },
+    {
+     "dep": "16h09",
+     "arr": "16h45",
+     "jours": "123456",
+     "periode": "toujours",
+     "train": "858073",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "16h20",
+     "arr": "17h17",
+     "jours": "6",
+     "periode": "toujours",
+     "train": "858045",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "16h30",
+     "arr": "17h26",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858023",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "16h36",
+     "arr": "17h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858023",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "17h09",
+     "arr": "17h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858075",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "17h21",
+     "arr": "18h17",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "858041",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "17h34",
+     "arr": "18h23",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858025",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "17h35",
+     "arr": "18h33",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858025",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "17h51",
+     "arr": "18h27",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "860123",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h09",
+     "arr": "18h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858077",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "18h38",
+     "arr": "19h27",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858027",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ]
+    },
+    {
+     "dep": "18h42",
+     "arr": "19h40",
+     "jours": "",
+     "periode": "toujours",
+     "train": "859951",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "18h46",
+     "arr": "19h43",
+     "jours": "60",
+     "periode": "toujours",
+     "train": "858097",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "19h09",
+     "arr": "19h44",
+     "jours": "12345",
+     "periode": "toujours",
+     "train": "858079",
+     "du": "2026-12-13",
+     "au": "2027-05-31"
+    },
+    {
+     "dep": "19h22",
+     "arr": "20h11",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "858039",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-05-05"
+     ]
+    },
+    {
+     "dep": "19h39",
+     "arr": "20h25",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "858051",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2027-05-07"
+     ],
+     "aussi": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-05-05"
+     ]
+    },
+    {
+     "dep": "19h40",
+     "arr": "20h29",
+     "jours": "1234",
+     "periode": "toujours",
+     "train": "858029",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-05-05"
+     ]
+    },
+    {
+     "dep": "19h52",
+     "arr": "20h38",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858051",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-07"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "20h00",
+     "arr": "20h34",
+     "jours": "12340",
+     "periode": "toujours",
+     "train": "8905",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-03-28",
+      "2027-04-19",
+      "2027-04-20",
+      "2027-04-21",
+      "2027-04-22",
+      "2027-04-25",
+      "2027-04-26",
+      "2027-04-27",
+      "2027-04-28",
+      "2027-04-29",
+      "2027-05-01",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-06",
+      "2027-05-08",
+      "2027-05-09",
+      "2027-05-10",
+      "2027-05-11",
+      "2027-05-12",
+      "2027-05-13",
+      "2027-05-16",
+      "2027-05-17",
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-23"
+     ]
+    },
+    {
+     "dep": "20h00",
+     "arr": "20h34",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "8927",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2027-04-30",
+      "2027-05-07",
+      "2027-05-14",
+      "2027-05-21"
+     ],
+     "aussi": [
+      "2026-12-24",
+      "2026-12-31"
+     ]
+    },
+    {
+     "dep": "20h01",
+     "arr": "20h34",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8927",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-04-30",
+      "2027-05-05",
+      "2027-05-14",
+      "2027-05-21"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "20h01",
+     "arr": "20h36",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8905",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-04-19",
+      "2027-04-20",
+      "2027-04-21",
+      "2027-04-22",
+      "2027-04-25",
+      "2027-04-26",
+      "2027-04-27",
+      "2027-04-28",
+      "2027-04-29",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-09",
+      "2027-05-10",
+      "2027-05-11",
+      "2027-05-12",
+      "2027-05-13",
+      "2027-05-17",
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-23"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "20h09",
+     "arr": "20h44",
+     "jours": "0",
+     "periode": "toujours",
+     "train": "858095",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "20h09",
+     "arr": "20h52",
+     "jours": "56",
+     "periode": "toujours",
+     "train": "860007",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-05-01",
+      "2027-05-05",
+      "2027-05-06",
+      "2027-05-08"
+     ]
+    },
+    {
+     "dep": "21h00",
+     "arr": "21h34",
+     "jours": "1234560",
+     "periode": "toujours",
+     "train": "8931",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31",
+      "2027-02-01",
+      "2027-02-02",
+      "2027-02-03",
+      "2027-02-04",
+      "2027-02-05",
+      "2027-03-29",
+      "2027-05-09",
+      "2027-05-17"
+     ]
+    },
+    {
+     "dep": "21h02",
+     "arr": "21h35",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8931",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31",
+      "2027-02-01",
+      "2027-02-02",
+      "2027-02-03",
+      "2027-02-04",
+      "2027-02-05"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "21h40",
+     "arr": "22h23",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "858089",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-05-05"
+     ]
+    },
+    {
+     "dep": "22h05",
+     "arr": "22h39",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "8935",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2027-04-23",
+      "2027-04-30",
+      "2027-05-07",
+      "2027-05-14",
+      "2027-05-21"
+     ],
+     "aussi": [
+      "2026-12-24",
+      "2026-12-31"
+     ]
+    },
+    {
+     "dep": "22h06",
+     "arr": "22h39",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8935",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2027-04-23",
+      "2027-04-30",
+      "2027-05-05",
+      "2027-05-14",
+      "2027-05-21"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "22h13",
+     "arr": "22h53",
+     "jours": "123460",
+     "periode": "toujours",
+     "train": "858091",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "sauf": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-05-05",
+      "2027-05-31"
+     ]
+    },
+    {
+     "dep": "22h13",
+     "arr": "22h54",
+     "jours": "",
+     "periode": "toujours",
+     "train": "858091",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "aussi": [
+      "2027-05-31"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "22h55",
+     "arr": "23h29",
+     "jours": "",
+     "periode": "toujours",
+     "train": "8937",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "aussi": [
+      "2026-12-24",
+      "2027-05-05"
+     ],
+     "seulement": true
+    },
+    {
+     "dep": "23h00",
+     "arr": "23h34",
+     "jours": "5",
+     "periode": "toujours",
+     "train": "8937",
+     "du": "2026-12-13",
+     "au": "2027-05-31",
+     "tgv": true,
+     "sauf": [
+      "2027-05-07"
+     ]
     }
    ]
   }

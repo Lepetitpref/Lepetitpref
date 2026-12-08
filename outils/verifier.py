@@ -53,7 +53,7 @@ try:
     HM=re.compile(r"^\d\d[h]\d\d$")
     for L in TR.get("legs",[]):
         for x in L.get("departs",[]):
-            if not HM.match(x.get("dep","")) or not HM.match(x.get("arr","")) or not re.fullmatch(r"[0-6]+",str(x.get("jours",""))):err.append(f"transports {L.get('id')} : départ mal formé {x}");break
+            if not HM.match(x.get("dep","")) or not HM.match(x.get("arr","")) or not re.fullmatch(r"[0-6]*" if x.get("seulement") and x.get("aussi") else r"[0-6]+",str(x.get("jours",""))):err.append(f"transports {L.get('id')} : départ mal formé {x}");break
             if x["arr"]<x["dep"] and not x["arr"].startswith("00"):err.append(f"transports {L.get('id')} : arrivée avant départ {x['dep']}→{x['arr']}");break
 except Exception as e:err.append(f"transports.json illisible : {e}")
 if err:
