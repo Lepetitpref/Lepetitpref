@@ -1,30 +1,20 @@
 {
- "maj": "2026-12-07T13:50:53.187Z",
+ "maj": "2026-12-08T04:29:32.802Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du lundi 7 décembre 2026 à 12H30 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du lundi 7 décembre 2026 à 18H15 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le lundi 7 décembre 2026 à 06H00 UTC, et évolution",
+    "t": "Situation générale le lundi 7 décembre 2026 à 12H00 UTC, et évolution",
     "l": [
-     "Anticyclone 1041 hPa sur la Belgique, prévu 1040 hPa en soirée sur le nord-ouest de la France, puis 1038 hPa demain après-midi sur le golfe de Gascogne. Dorsale associée s'étendant jusqu'à Madère."
+     "Anticyclone 1041 hPa sur le nord de la France, s'affaisse lentement en se décalant vers l'ouest, prévu 1039 hPa demain à la mi-journée sur le nord du golfe de Gascogne."
     ]
    },
    {
-    "t": "Observations le lundi 7 décembre 2026 à 09H00 UTC",
+    "t": "Observations le lundi 7 décembre 2026 à 15H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Est 8 nœuds, très nuageux à couvert, visibilité 5 milles. Belle Ile : vent Nord-Est 6 nœuds, brume, visibilité 1 mille. Ile d'Yeu : vent Nord-Est 6 nœuds. Groix : vent Nord-Est 8 nœuds, mer belle, très nuageux à couvert, visibilité 3 milles. Pointe de Chemoulin : vent Nord-Est 4 nœuds, mer belle, brouillard, visibilité 800 mètres."
-    ]
-   },
-   {
-    "t": "Prévisions pour l'après-midi du lundi 7 décembre",
-    "l": [
-     "VENT : Nord-Est 2 à 3, parfois 4 vers le large.",
-     "MER : peu agitée, localement belle sur le rivage.",
-     "HOULE : Ouest 0.5 à 1 m.",
-     "TEMPS : ciel très nuageux.",
-     "VISIBILITE : moyenne à bonne."
+     "Pointe de Penmarc'h : vent Est-Sud-Est 6 nœuds, très nuageux à couvert, visibilité 4 milles. Belle Ile : vent Nord-Est 6 nœuds, brume, visibilité 1 mille. Ile d'Yeu : vent Nord-Est 6 nœuds. Groix : vent Nord-Est 4 nœuds, mer belle, brume, visibilité 2 milles. Pointe de Chemoulin : vent Nord-Est 2 nœuds, mer belle, brume, visibilité 1 mille."
     ]
    },
    {
@@ -33,7 +23,7 @@
      "VENT : Nord à Nord-Est 2 à 4, devenant localement Variable 1 à 3 à l'ouest de Groix.",
      "MER : peu agitée, localement belle sur le rivage.",
      "HOULE : Ouest 0.5 à 1 m.",
-     "TEMPS : ciel très nuageux à couvert.",
+     "TEMPS : ciel très nuageux à couvert, quelques bancs de brume en fin de nuit vers la côte vendéenne.",
      "VISIBILITE : moyenne à bonne."
     ]
    },
@@ -50,24 +40,24 @@
    {
     "t": "Tendance pour la nuit du 8 au 9, et la journée du mercredi 9 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 3 à 4, localement 5 au sud de Noirmoutier en journée.",
+     "VENT : Ouest à Nord-Ouest 3 à 4, fraîchissant 4 à 5 en journée.",
      "MER : peu agitée à agitée.",
-     "HOULE : Ouest 0.5 à 1 m, localement 1.5 m de Penmarc'h à Belle-Ile.",
-     "TEMPS : ciel très nuageux, quelques pluies. Éclaircies par l 'ouest en journée.",
+     "HOULE : Ouest 0.5 à 1 m, localement 1.5 m de Penmarc'h à Belle-Ile l'après-midi.",
+     "TEMPS : ciel très nuageux, quelques pluies.",
      "VISIBILITE : bonne, parfois moyenne sous pluie."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le lundi 7 décembre 2026, vers 18H15 légales",
+  "prochain": "Prochain bulletin le mardi 8 décembre 2026, vers 06H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-07T13:51:06.767Z"
+  "lu": "2026-12-08T04:29:48.922Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-07 14:00",
+  "heure": "2026-12-08 04:30",
   "h13": 0.3,
-  "hmax": 0.8,
-  "t13": 6.4,
+  "hmax": 0.5,
+  "t13": 7.6,
   "dir": null,
   "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
