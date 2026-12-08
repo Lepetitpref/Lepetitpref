@@ -1,36 +1,26 @@
 {
- "maj": "2026-12-08T05:42:42.435Z",
+ "maj": "2026-12-08T18:48:15.980Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mardi 8 décembre 2026 à 06H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mardi 8 décembre 2026 à 18H15 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le mardi 8 décembre 2026 à 00H00 UTC, et évolution",
+    "t": "Situation générale le mardi 8 décembre 2026 à 12H00 UTC, et évolution",
     "l": [
-     "Anticyclone 1041 hPa sur le nord de la France, s'affaissant lentement en se décalant vers l'ouest, prévu 1034 hPa demain soir sur le proche Atlantique. Nouvelle dépression se creusant 998 hPa sur Danemark demain soir."
+     "Dépression 1004 hPa au sud-est immédiat de l'Islande, se décalant vers l'est en se creusant rapidement , prévue 966 hPa au nord de la mer de Norvège demain soir. Anticyclone 1040 hPa s'étendant du Golfe de Gascogne à la France, se décalant lentement vers le sud-ouest et prévu 1035 hPa à l'ouest de la Corogne demain soir."
     ]
    },
    {
-    "t": "Observations le mardi 8 décembre 2026 à 03H00 UTC",
+    "t": "Observations le mardi 8 décembre 2026 à 15H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Est 2 nœuds. Belle Ile : vent Est 4 nœuds, très nuageux à couvert, visibilité 8 milles. Ile d'Yeu : vent Nord-Est 8 nœuds, mer belle, très nuageux à couvert, visibilité 4 milles. Groix : vent Est-Sud-Est 4 nœuds, mer belle, très nuageux à couvert, visibilité 6 milles. Pointe de Chemoulin : vent Est 4 nœuds, mer belle, brouillard, visibilité 1 mille."
-    ]
-   },
-   {
-    "t": "Prévisions pour la journée du mardi 8 décembre",
-    "l": [
-     "VENT : Variable 1 à 3 le matin, s'orientant progressivement Ouest à Nord-Ouest 2 à 4 l'après-midi.",
-     "MER : peu agitée, localement belle sur le rivage.",
-     "HOULE : Ouest 0.5 à 1 m.",
-     "TEMPS : ciel très nuageux à couvert, bancs de brume le matin sur côte Vendéenne.",
-     "VISIBILITE : bonne, mais localement mauvaise par brume."
+     "Pointe de Penmarc'h : vent Nord 2 nœuds, très nuageux à couvert, visibilité 9 milles. Belle Ile : vent Ouest-Sud-Ouest 6 nœuds, très nuageux à couvert, visibilité 10 milles. Ile d'Yeu : vent Ouest-Nord-Ouest 4 nœuds, mer belle, nuageux avec éclaircies, visibilité 8 milles. Groix : vent Nord-Nord-Ouest 8 nœuds, mer belle, très nuageux à couvert, visibilité 6 milles. Pointe de Chemoulin : vent Ouest 8 nœuds, mer belle, très nuageux à couvert, visibilité 8 milles."
     ]
    },
    {
     "t": "Prévisions pour la nuit du mardi 8 décembre au mercredi 9 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 3 à 4.",
+     "VENT : secteur Nord-Ouest 2 à 4, fraîchissant Ouest à Nord-Ouest 3 à 4 en fin de nuit.",
      "MER : peu agitée.",
      "HOULE : Ouest 0.5 à 1 m.",
      "TEMPS : ciel très nuageux.",
@@ -38,26 +28,36 @@
     ]
    },
    {
-    "t": "Tendance pour la journée du mercredi 9 décembre",
+    "t": "Prévisions pour la journée du mercredi 9 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 3 à 4, fraîchissant 4 à 5 l'après-midi.",
-     "MER : devenant progressivement peu agitée à agitée le matin.",
-     "HOULE : longue d'Ouest 0.5 à 1 m, localement 1.5 m de Penmarc'h à Belle-Ile l'après-midi.",
-     "TEMPS : ciel très nuageux, quelques pluies l'après-midi.",
+     "VENT : Ouest à Nord-Ouest 3 à 4, fraîchissant parfois 5 l'après-midi.",
+     "MER : devenant progressivement peu agitée à agitée.",
+     "HOULE : longue d'Ouest 0.5 à 1 m, s'amplifiant localement 1.5 m de Penmarc'h à Belle-Ile l'après-midi.",
+     "TEMPS : ciel très nuageux, quelques pluies éparses.",
      "VISIBILITE : bonne, parfois moyenne sous pluie."
+    ]
+   },
+   {
+    "t": "Tendance pour la nuit du 9 au 10, et la journée du jeudi 10 décembre",
+    "l": [
+     "VENT : Nord-Ouest 3 à 4, parfois 5, fraîchissant 5 à 6 en journée.",
+     "MER : peu agitée à agitée, devenant agitée à forte l'après-midi.",
+     "HOULE : Ouest 0.5 à 1 m, jusqu'à 1.5 m vers Penmarc'h, s'amplifiant longue 1 à 2 m en journée.",
+     "TEMPS : ciel très nuageux à couvert, quelques pluies, devenant plus fortes en journée.",
+     "VISIBILITE : moyenne sous précipitations."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le mardi 8 décembre 2026, vers 12H30 légales",
+  "prochain": "Prochain bulletin le mercredi 9 décembre 2026, vers 06H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-08T05:43:00.245Z"
+  "lu": "2026-12-08T18:48:34.194Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-08 06:00",
-  "h13": 0.3,
-  "hmax": 0.5,
-  "t13": 6.9,
+  "heure": "2026-12-08 19:00",
+  "h13": 0.4,
+  "hmax": 0.8,
+  "t13": 7.8,
   "dir": null,
   "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
