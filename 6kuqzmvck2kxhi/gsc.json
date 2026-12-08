@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-07T16:14:10+00:00",
+ "maj": "2026-12-08T06:12:53+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 22,
-  "aff": 350,
-  "ctr": 0.063,
-  "pos": 24.5
+  "clics": 26,
+  "aff": 456,
+  "ctr": 0.057,
+  "pos": 25.3
  },
  "jours": [
   {
@@ -110,6 +110,12 @@
    "clics": 5,
    "aff": 82,
    "pos": 19.2
+  },
+  {
+   "d": "2026-12-07",
+   "clics": 5,
+   "aff": 125,
+   "pos": 26.8
   }
  ],
  "pages_28j": [
@@ -122,32 +128,50 @@
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 92,
-   "pos": 15.6
+   "aff": 93,
+   "pos": 15.5
   },
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
+   "clics": 3,
+   "aff": 56,
+   "pos": 4.1
+  },
+  {
+   "page": "/evenement/2026-12-12-magie-noel-vue/",
    "clics": 2,
-   "aff": 27,
-   "pos": 3.9
+   "aff": 14,
+   "pos": 4.1
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 84,
-   "pos": 21.3
+   "aff": 85,
+   "pos": 21.2
   },
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 1,
-   "aff": 6,
-   "pos": 5.5
+   "aff": 12,
+   "pos": 4.5
+  },
+  {
+   "page": "/evenement/2026-12-22-apres-midi-dansant-clion/",
+   "clics": 1,
+   "aff": 1,
+   "pos": 2
   },
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 8,
-   "pos": 21.8
+   "aff": 15,
+   "pos": 34.1
+  },
+  {
+   "page": "/evenement/2026-12-05-arretez-tout-ca-cle-dor-chaumes/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 4
   },
   {
    "page": "/evenement/2026-12-05-marche-telethon-st-michel/",
@@ -164,8 +188,8 @@
   {
    "page": "/evenement/2026-12-06-marche-noel-adca-villeneuve/",
    "clics": 0,
-   "aff": 2,
-   "pos": 7.5
+   "aff": 4,
+   "pos": 7.8
   },
   {
    "page": "/evenement/2026-12-06-marche-noel-jumelage-pornic/",
@@ -174,16 +198,46 @@
    "pos": 7.4
   },
   {
+   "page": "/evenement/2026-12-06-vide-grenier-mi-careme-pornic/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 6
+  },
+  {
    "page": "/evenement/2026-12-08-spectacle-noel-prefailles/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 7
+  },
+  {
+   "page": "/evenement/2026-12-09-concert-ecole-musique-ste-pazanne/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 9
+  },
+  {
+   "page": "/evenement/2026-12-09-contes-musiques-gourmandes-pornic/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 5
+  },
+  {
+   "page": "/evenement/2026-12-12-matinee-motricite-afr-chemere/",
    "clics": 0,
    "aff": 1,
    "pos": 4
   },
   {
-   "page": "/evenement/2026-12-12-magie-noel-vue/",
+   "page": "/evenement/2026-12-13-blind-test-villa-cosare-bernerie/",
    "clics": 0,
-   "aff": 3,
-   "pos": 4.3
+   "aff": 1,
+   "pos": 9
+  },
+  {
+   "page": "/evenement/2026-12-13-impro-retzplicants-st-michel/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 9
   },
   {
    "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
@@ -192,10 +246,16 @@
    "pos": 9
   },
   {
+   "page": "/evenement/2026-12-20-noel-lamas-st-michel/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 6
+  },
+  {
    "page": "/evenement/2026-12-20-solstice-hiver-paimboeuf/",
    "clics": 0,
-   "aff": 4,
-   "pos": 6.2
+   "aff": 5,
+   "pos": 6.4
   },
   {
    "page": "/evenement/2026-12-30-visite-heures-sombres-pornic/",
@@ -212,38 +272,38 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 58,
-   "pos": 62.1
+   "aff": 67,
+   "pos": 64.5
   },
   {
    "page": "/marees/la-bernerie/",
    "clics": 0,
-   "aff": 4,
-   "pos": 42.2
+   "aff": 7,
+   "pos": 48.1
   },
   {
    "page": "/marees/la-plaine-sur-mer/",
    "clics": 0,
-   "aff": 1,
-   "pos": 29
+   "aff": 7,
+   "pos": 52
   },
   {
    "page": "/marees/pornic/",
    "clics": 0,
-   "aff": 5,
-   "pos": 73
+   "aff": 18,
+   "pos": 65
   },
   {
    "page": "/pornic/",
    "clics": 0,
-   "aff": 3,
-   "pos": 33
+   "aff": 8,
+   "pos": 46
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 31,
-   "pos": 22.8
+   "aff": 32,
+   "pos": 22.9
   }
  ],
  "recherches_28j": [
@@ -272,6 +332,12 @@
    "pos": 49
   },
   {
+   "q": "heure des marées pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 74.5
+  },
+  {
    "q": "horaire maree pornic",
    "clics": 0,
    "aff": 4,
@@ -282,6 +348,12 @@
    "clics": 0,
    "aff": 4,
    "pos": 82.5
+  },
+  {
+   "q": "horaires des marées à pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 73
   },
   {
    "q": "horaires marees prefailles",
@@ -322,8 +394,20 @@
   {
    "q": "maree saint nic",
    "clics": 0,
+   "aff": 6,
+   "pos": 75.8
+  },
+  {
+   "q": "marée préfailles",
+   "clics": 0,
    "aff": 2,
-   "pos": 81.5
+   "pos": 57
+  },
+  {
+   "q": "marées pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 76.5
   },
   {
    "q": "prefailles",
@@ -338,10 +422,22 @@
    "pos": 61.2
   },
   {
+   "q": "que faire a pornic",
+   "clics": 0,
+   "aff": 3,
+   "pos": 55.7
+  },
+  {
+   "q": "que faire à pornic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 43
+  },
+  {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 13,
-   "pos": 27.2
+   "aff": 14,
+   "pos": 27.1
   },
   {
    "q": "événements pornic",
