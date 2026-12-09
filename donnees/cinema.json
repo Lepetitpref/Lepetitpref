@@ -1,246 +1,5 @@
 [
  {
-  "id": "2026-12-08-toiles-de-retz-coup-de-coeur-surprise-afcae",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Coup de cœur surprise AFCAE",
-  "date": "2026-12-08",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Divers · avant-première",
-  "kids": false
- },
- {
-  "id": "2026-12-08-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-08",
-  "times": [
-   "17h30"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-08-toiles-de-retz-il-faut-bruler-maman",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-08",
-  "times": [
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-08-toiles-de-retz-les-braves-coward",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Les Braves (Coward)",
-  "date": "2026-12-08",
-  "times": [
-   "14h40"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique, Romance",
-  "kids": false
- },
- {
-  "id": "2026-12-08-toiles-de-retz-paper-tiger",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-12-08",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-08-toiles-de-retz-paper-tiger-vost",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-12-08",
-  "times": [
-   "17h45"
-  ],
-  "version": "VOST",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-08",
-  "times": [
-   "17h15"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-08-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-08",
-  "times": [
-   "17h50"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-08-cinejade-camembert",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Camembert",
-  "date": "2026-12-08",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-carmen-the-royal-opera",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Carmen (The Royal Opera)",
-  "date": "2026-12-08",
-  "times": [
-   "19h15"
-  ],
-  "version": "VF",
-  "genre": "Opéra",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-08",
-  "times": [
-   "20h20"
-  ],
-  "version": "VF",
-  "genre": "Drame · avant-première",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-08",
-  "times": [
-   "15h55",
-   "18h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-08",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-jupiter",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jupiter",
-  "date": "2026-12-08",
-  "times": [
-   "16h35"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-mektoub-my-love-canto-due",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Mektoub my Love : Canto Due",
-  "date": "2026-12-08",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Drame, Romance",
-  "kids": false
- },
- {
-  "id": "2026-12-08-cinejade-scrooge",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Scrooge",
-  "date": "2026-12-08",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Fantastique, Drame, Aventure",
-  "kids": false
- },
- {
-  "id": "2026-12-08-jeanne-darc-hope",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Hope",
-  "date": "2026-12-08",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Thriller, Science-fiction, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-08-saint-joseph-ce-qui-nous-mene-a-toi",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Ce qui nous mène à toi",
-  "date": "2026-12-08",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-08-saint-joseph-ni-vue-ni-connue",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Ni vue, ni connue",
-  "date": "2026-12-08",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-08-saint-joseph-papa-ou-t-es",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Papa où t'es ?",
-  "date": "2026-12-08",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
   "id": "2026-12-09-cinejade-asterix-le-royaume-de-nubie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -1479,7 +1238,7 @@
    "15h30"
   ],
   "version": "VF",
-  "genre": "Drame, Animation, Romance",
+  "genre": "Drame, Animation, Romance · dès 8 ans",
   "kids": false
  },
  {
@@ -1615,6 +1374,18 @@
   "kids": false
  },
  {
+  "id": "2026-12-19-saint-joseph-senegal-du-sol-au-ciel",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Sénégal du sol au ciel",
+  "date": "2026-12-19",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Documentaire · en présence du réalisateur",
+  "kids": false
+ },
+ {
   "id": "2026-12-19-saint-michel-camembert",
   "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
   "film": "Camembert",
@@ -1731,7 +1502,7 @@
    "16h"
   ],
   "version": "VF",
-  "genre": "Animation, Aventure, Famille",
+  "genre": "Animation, Aventure, Famille · dès 6 ans · ciné-goûter",
   "kids": true
  },
  {
@@ -1887,7 +1658,7 @@
    "15h"
   ],
   "version": "VF",
-  "genre": "Documentaire",
+  "genre": "Documentaire · dès 6 ans · en présence du réalisateur",
   "kids": false
  },
  {
@@ -1899,7 +1670,7 @@
    "18h"
   ],
   "version": "VF",
-  "genre": "Documentaire",
+  "genre": "Documentaire · dès 6 ans · en présence du réalisateur",
   "kids": false
  },
  {
