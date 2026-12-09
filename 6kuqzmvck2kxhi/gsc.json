@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-09T06:12:44+00:00",
+ "maj": "2026-12-09T18:24:14+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 32,
-  "aff": 641,
-  "ctr": 0.05,
-  "pos": 22.0
+  "aff": 670,
+  "ctr": 0.048,
+  "pos": 21.8
  },
  "jours": [
   {
@@ -120,8 +120,8 @@
   {
    "d": "2026-12-08",
    "clics": 6,
-   "aff": 152,
-   "pos": 6.4
+   "aff": 155,
+   "pos": 6.8
   }
  ],
  "pages_28j": [
@@ -134,20 +134,20 @@
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
    "clics": 7,
-   "aff": 171,
-   "pos": 4.5
+   "aff": 178,
+   "pos": 4.6
   },
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 94,
-   "pos": 15.4
+   "aff": 100,
+   "pos": 14.7
   },
   {
    "page": "/evenement/2026-12-12-magie-noel-vue/",
    "clics": 3,
-   "aff": 22,
-   "pos": 3.5
+   "aff": 26,
+   "pos": 3.8
   },
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
@@ -218,20 +218,20 @@
   {
    "page": "/evenement/2026-12-09-concert-ecole-musique-ste-pazanne/",
    "clics": 0,
-   "aff": 5,
-   "pos": 8.6
+   "aff": 6,
+   "pos": 8.7
   },
   {
    "page": "/evenement/2026-12-09-contes-musiques-gourmandes-pornic/",
    "clics": 0,
-   "aff": 3,
-   "pos": 5
+   "aff": 4,
+   "pos": 5.5
   },
   {
    "page": "/evenement/2026-12-12-matinee-motricite-afr-chemere/",
    "clics": 0,
-   "aff": 1,
-   "pos": 4
+   "aff": 2,
+   "pos": 6
   },
   {
    "page": "/evenement/2026-12-13-blind-test-villa-cosare-bernerie/",
@@ -248,8 +248,8 @@
   {
    "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
    "clics": 0,
-   "aff": 3,
-   "pos": 4.7
+   "aff": 4,
+   "pos": 6.5
   },
   {
    "page": "/evenement/2026-12-16-atelier-noel-bibliotheque-st-hilaire/",
@@ -262,6 +262,12 @@
    "clics": 0,
    "aff": 1,
    "pos": 6
+  },
+  {
+   "page": "/evenement/2026-12-19-chalets-gourmands-st-viaud/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 11
   },
   {
    "page": "/evenement/2026-12-20-noel-lamas-st-michel/",
@@ -308,14 +314,14 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 76,
-   "pos": 66.0
+   "aff": 78,
+   "pos": 65.5
   },
   {
    "page": "/marees/la-bernerie/",
    "clics": 0,
-   "aff": 9,
-   "pos": 48.4
+   "aff": 10,
+   "pos": 48.5
   },
   {
    "page": "/marees/la-plaine-sur-mer/",
@@ -326,20 +332,20 @@
   {
    "page": "/marees/pornic/",
    "clics": 0,
-   "aff": 23,
-   "pos": 63.6
+   "aff": 24,
+   "pos": 63.9
   },
   {
    "page": "/pornic/",
    "clics": 0,
-   "aff": 9,
-   "pos": 41.9
+   "aff": 11,
+   "pos": 46.7
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 35,
-   "pos": 22.1
+   "aff": 36,
+   "pos": 22.0
   }
  ],
  "recherches_28j": [
@@ -436,7 +442,7 @@
   {
    "q": "maree haute pornic",
    "clics": 0,
-   "aff": 2,
+   "aff": 4,
    "pos": 77.5
   },
   {
@@ -502,20 +508,20 @@
   {
    "q": "que faire a pornic",
    "clics": 0,
-   "aff": 3,
-   "pos": 55.7
+   "aff": 4,
+   "pos": 60
   },
   {
    "q": "que faire à pornic",
    "clics": 0,
-   "aff": 2,
-   "pos": 43
+   "aff": 3,
+   "pos": 50
   },
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 15,
-   "pos": 27
+   "aff": 16,
+   "pos": 26.5
   },
   {
    "q": "événements pornic",
