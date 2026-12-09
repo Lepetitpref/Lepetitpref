@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-08T15:54:20+00:00",
+ "maj": "2026-12-09T06:12:44+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 28,
-  "aff": 510,
-  "ctr": 0.055,
-  "pos": 26.1
+  "clics": 32,
+  "aff": 641,
+  "ctr": 0.05,
+  "pos": 22.0
  },
  "jours": [
   {
@@ -116,50 +116,56 @@
    "clics": 5,
    "aff": 158,
    "pos": 31.3
+  },
+  {
+   "d": "2026-12-08",
+   "clics": 6,
+   "aff": 152,
+   "pos": 6.4
   }
  ],
  "pages_28j": [
   {
    "page": "/",
    "clics": 11,
-   "aff": 22,
-   "pos": 3.4
+   "aff": 23,
+   "pos": 5.5
+  },
+  {
+   "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
+   "clics": 7,
+   "aff": 171,
+   "pos": 4.5
   },
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 93,
-   "pos": 15.5
-  },
-  {
-   "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
-   "clics": 5,
-   "aff": 78,
-   "pos": 4.3
+   "aff": 94,
+   "pos": 15.4
   },
   {
    "page": "/evenement/2026-12-12-magie-noel-vue/",
+   "clics": 3,
+   "aff": 22,
+   "pos": 3.5
+  },
+  {
+   "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 2,
-   "aff": 17,
-   "pos": 3.6
+   "aff": 20,
+   "pos": 4.8
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 85,
-   "pos": 21.2
-  },
-  {
-   "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
-   "clics": 1,
-   "aff": 15,
-   "pos": 5
+   "aff": 89,
+   "pos": 20.6
   },
   {
    "page": "/evenement/2026-12-22-apres-midi-dansant-clion/",
    "clics": 1,
-   "aff": 1,
-   "pos": 2
+   "aff": 2,
+   "pos": 5
   },
   {
    "page": "/plages/",
@@ -182,8 +188,8 @@
   {
    "page": "/evenement/2026-12-05-telethon-bernerie/",
    "clics": 0,
-   "aff": 1,
-   "pos": 7
+   "aff": 3,
+   "pos": 5
   },
   {
    "page": "/evenement/2026-12-06-marche-noel-adca-villeneuve/",
@@ -212,8 +218,8 @@
   {
    "page": "/evenement/2026-12-09-concert-ecole-musique-ste-pazanne/",
    "clics": 0,
-   "aff": 1,
-   "pos": 9
+   "aff": 5,
+   "pos": 8.6
   },
   {
    "page": "/evenement/2026-12-09-contes-musiques-gourmandes-pornic/",
@@ -242,7 +248,19 @@
   {
    "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
    "clics": 0,
-   "aff": 2,
+   "aff": 3,
+   "pos": 4.7
+  },
+  {
+   "page": "/evenement/2026-12-16-atelier-noel-bibliotheque-st-hilaire/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 10
+  },
+  {
+   "page": "/evenement/2026-12-16-semaine-musicale-noel-pornic/",
+   "clics": 0,
+   "aff": 1,
    "pos": 6
   },
   {
@@ -254,8 +272,20 @@
   {
    "page": "/evenement/2026-12-20-solstice-hiver-paimboeuf/",
    "clics": 0,
-   "aff": 5,
-   "pos": 6.4
+   "aff": 8,
+   "pos": 7.2
+  },
+  {
+   "page": "/evenement/2026-12-22-stage-pole-dance-plaine/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 11
+  },
+  {
+   "page": "/evenement/2026-12-22-visite-meme-pas-peur-pornic/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 10
   },
   {
    "page": "/evenement/2026-12-30-visite-heures-sombres-pornic/",
@@ -264,10 +294,16 @@
    "pos": 3
   },
   {
-   "page": "/evenement/2027-01-24-cinefilou-petite-casbah-brevin/",
+   "page": "/evenement/2027-01-01-nouvel-an-regal-prefailles/",
    "clics": 0,
    "aff": 1,
-   "pos": 6
+   "pos": 1
+  },
+  {
+   "page": "/evenement/2027-01-24-cinefilou-petite-casbah-brevin/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 7
   },
   {
    "page": "/marees/",
@@ -284,8 +320,8 @@
   {
    "page": "/marees/la-plaine-sur-mer/",
    "clics": 0,
-   "aff": 13,
-   "pos": 55.9
+   "aff": 14,
+   "pos": 56.1
   },
   {
    "page": "/marees/pornic/",
@@ -296,14 +332,14 @@
   {
    "page": "/pornic/",
    "clics": 0,
-   "aff": 8,
-   "pos": 46
+   "aff": 9,
+   "pos": 41.9
   },
   {
    "page": "/que-faire/",
    "clics": 0,
-   "aff": 32,
-   "pos": 22.9
+   "aff": 35,
+   "pos": 22.1
   }
  ],
  "recherches_28j": [
@@ -404,6 +440,12 @@
    "pos": 77.5
   },
   {
+   "q": "maree plérin",
+   "clics": 0,
+   "aff": 2,
+   "pos": 63
+  },
+  {
    "q": "maree por.ic",
    "clics": 0,
    "aff": 2,
@@ -432,6 +474,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 76.5
+  },
+  {
+   "q": "plage des roches dorées",
+   "clics": 0,
+   "aff": 4,
+   "pos": 29.8
   },
   {
    "q": "plage prefailles",
@@ -466,8 +514,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 14,
-   "pos": 27.1
+   "aff": 15,
+   "pos": 27
   },
   {
    "q": "événements pornic",
