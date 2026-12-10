@@ -235,6 +235,22 @@
   "url": "https://www.jds.fr/saint-nazaire/activite-experience/ateliers/atelier-creatif-3-10-ans-1421154_A"
  },
  {
+  "id": "2026-11-30-lumieres-du-monde-st-viaud",
+  "title": "Lumières du monde : balade autour du lac",
+  "date": "2026-11-30",
+  "end": "2027-01-10",
+  "time": "",
+  "place": "Lac de Saint-Viaud",
+  "town": "Saint-Viaud",
+  "type": "fete",
+  "category": "Noël",
+  "org": "Mairie de Saint-Viaud",
+  "desc": "Autour de la crèche flottante, une déambulation autour du lac avec des panneaux sur les traditions de Noël de différents pays (QR code et musique sur le téléphone) ; entrée libre, tous les jours.",
+  "url": "https://www.saint-brevin.com/lumieres-du-monde.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-01-concours-illuminations-noel-bernerie",
   "category": "Concours de Noël",
   "date": "2026-12-01",
@@ -347,6 +363,22 @@
   "kids": true
  },
  {
+  "id": "2026-12-06-expo-enfance-art-paimboeuf",
+  "title": "Exposition : L'enfance de l'art (SMERF)",
+  "date": "2026-12-06",
+  "end": "2027-01-03",
+  "time": "14h–16h",
+  "place": "13ARTS, 13 rue Pierre Jubau",
+  "town": "Paimbœuf",
+  "type": "expo",
+  "category": "Exposition",
+  "org": "Association 13ARTS",
+  "desc": "Le graffeur SMERF montre vingt ans d'œuvres (graffiti, toiles autour de l'enfance, de la nature et des figures féminines), avec visite du lieu et atelier d'œuvre collective pour petits et grands ; gratuit, tous les jours de 14h à 16h sauf les 9, 17 et 25 décembre et le 1er janvier, artiste présent les 12 et 19 décembre.",
+  "url": "https://www.saint-brevin.com/exposition-l-enfance-de-l-art.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-07-expo-art-moutiers",
   "category": "Exposition art",
   "date": "2026-12-07",
@@ -361,67 +393,6 @@
   "town": "Les Moutiers-en-Retz",
   "type": "expo",
   "url": "https://www.pornic.com/exposition-d-art-de-sophie-laurent-et-ingrid-meillerais.html"
- },
- {
-  "town": "Saint-Brevin-les-Pins",
-  "type": "atelier",
-  "org": "L'Aiguille des Pins",
-  "place": "272 avenue de Mindin",
-  "free": false,
-  "kids": false,
-  "id": "2026-12-07-atelier-crochet-brevin",
-  "title": "Atelier crochet : bonnet et chapeau",
-  "date": "2026-12-07",
-  "time": "14h30–16h",
-  "category": "Atelier crochet",
-  "desc": "Préparation des cadeaux de Noël : bonnet et chapeau au crochet ; programme sur le site de L'Aiguille des Pins.",
-  "url": "https://www.jds.fr/saint-nazaire/activite-experience/ateliers/atelier-crochet-1835010_A"
- },
- {
-  "id": "2026-12-07-conseil-municipal-prefailles",
-  "title": "Conseil municipal",
-  "date": "2026-12-07",
-  "time": "19h",
-  "place": "Salle du Conseil municipal, mairie, 17 Grande Rue",
-  "town": "Préfailles",
-  "type": "vielocale",
-  "category": "Vie municipale",
-  "org": "Mairie de Préfailles",
-  "desc": "Séance publique du conseil municipal.",
-  "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-07-seance-surprise-cinejade-brevin",
-  "title": "Séance surprise à Cinéjade",
-  "date": "2026-12-07",
-  "time": "20h30",
-  "place": "Cinéjade, 2 avenue des Frères Lumière",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "category": "Cinéma",
-  "org": "Cinéjade",
-  "desc": "Avant-première surprise de l'Association française des cinémas d'art et d'essai : le titre du film n'est dévoilé qu'à la projection ; 5 €.",
-  "url": "https://www.saint-brevin.com/seance-surprise-a-cinejade.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-07-broderie-moutiers",
-  "ageMin": 10,
-  "category": "Broderie",
-  "date": "2026-12-07",
-  "desc": "Cours de 3 h (9h30–12h30 ou 14h–17h), 40 € le cours, dès 10 ans; réservation.",
-  "free": false,
-  "kids": true,
-  "org": "Véronique Ernoul, brodeuse d'art",
-  "place": "5 avenue Félix Guillou",
-  "time": "9h30",
-  "title": "Cours de broderie d'art",
-  "town": "Les Moutiers-en-Retz",
-  "type": "atelier",
-  "url": "https://www.pornic.com/atelier-et-cours-de-broderie-les-moutiers-en-retz.html"
  },
  {
   "id": "2026-12-08-comme-une-ritournelle-st-pere",
@@ -1344,6 +1315,22 @@
   "kids": false
  },
  {
+  "id": "2026-12-12-expo-axb-paimboeuf",
+  "title": "Exposition d'Axelle Bohu (AxB) : peinture acrylique",
+  "date": "2026-12-12",
+  "end": "2026-12-31",
+  "time": "",
+  "place": "Centre socioculturel Mireille Moyon",
+  "town": "Paimbœuf",
+  "type": "expo",
+  "category": "Exposition",
+  "org": "Centre socioculturel intercommunal",
+  "desc": "Peintures en acrylique « pouring », spirales, zentangles et résine ; vernissage le samedi 12 décembre de 10h30 à 12h30, gratuit et ouvert à tous (accueil du centre fermé du 25 décembre au 3 janvier).",
+  "url": "https://www.saint-viaud.fr/actu_article_centre-socioculturel-intercommunal--Evenements-du-mois-de-decembre-2026_1634.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-12-petites-traces-pornic",
   "title": "Spectacle parents-enfants : « Petites traces »",
   "date": "2026-12-12",
@@ -1660,7 +1647,7 @@
   "title": "Marché de Noël de Corsept",
   "date": "2026-12-12",
   "time": "14h–21h",
-  "place": "Corsept",
+  "place": "Salle socio-culturelle Joseph Clavier, 12 rue de la Mairie",
   "town": "Corsept",
   "type": "fete",
   "category": "Marché de Noël",
@@ -1990,7 +1977,7 @@
   "title": "Marché de Noël de Corsept",
   "date": "2026-12-13",
   "time": "10h–17h",
-  "place": "Corsept",
+  "place": "Salle socio-culturelle Joseph Clavier, 12 rue de la Mairie",
   "town": "Corsept",
   "type": "fete",
   "category": "Marché de Noël",
@@ -2628,6 +2615,21 @@
   "kids": true
  },
  {
+  "id": "2026-12-16-emission-tele-abris-jade-brevin",
+  "title": "Assistez à l'enregistrement d'une émission télévisée",
+  "date": "2026-12-16",
+  "time": "15h",
+  "place": "Foyer de vie Les Abris de Jade, 57 avenue de Bodon",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Émission télé",
+  "org": "Communauté de communes Sud Estuaire",
+  "desc": "Un vrai plateau télé installé aux Abris de Jade pour une émission préparée avec les résidents, projet de l'association Coucou Bazar et du vidéaste Valentin Ferré ; entrée libre et gratuite.",
+  "url": "https://www.saint-brevin.com/assistez-a-lemission-televisee.html",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2026-12-16-a-vous-de-jouer-brevin",
   "title": "À vous de jouer ! Après-midi jeux de société",
   "date": "2026-12-16",
@@ -3197,6 +3199,21 @@
   "free": true,
   "kids": false,
   "end": "2026-12-24"
+ },
+ {
+  "id": "2026-12-19-noel-ferme-demoiselles-st-viaud",
+  "title": "Noël à la ferme des Demoiselles des Champs",
+  "date": "2026-12-19",
+  "time": "10h30",
+  "place": "Ferme Les Demoiselles des Champs, Le Petit Bois",
+  "town": "Saint-Viaud",
+  "type": "nature",
+  "category": "Visite de ferme",
+  "org": "Ferme Les Demoiselles des Champs",
+  "desc": "Visite guidée de la ferme et de ses animaux en hiver (1h30), puis goûter de Noël avec chocolat chaud au lait des chèvres ; 6 € par adulte, 4 € par enfant, gratuit avant 4 ans, réservation obligatoire auprès de la ferme.",
+  "url": "https://www.saint-brevin.com/noel-a-la-ferme.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-19-atelier-objet-deco-jardin-retz-pornic",
@@ -3987,6 +4004,21 @@
   "ageMin": 4
  },
  {
+  "id": "2026-12-21-noel-ferme-demoiselles-st-viaud",
+  "title": "Noël à la ferme des Demoiselles des Champs",
+  "date": "2026-12-21",
+  "time": "15h",
+  "place": "Ferme Les Demoiselles des Champs, Le Petit Bois",
+  "town": "Saint-Viaud",
+  "type": "nature",
+  "category": "Visite de ferme",
+  "org": "Ferme Les Demoiselles des Champs",
+  "desc": "Visite guidée de la ferme et de ses animaux en hiver (1h30), puis goûter de Noël avec chocolat chaud au lait des chèvres ; 6 € par adulte, 4 € par enfant, gratuit avant 4 ans, réservation obligatoire auprès de la ferme.",
+  "url": "https://www.saint-brevin.com/noel-a-la-ferme.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-21-expo-peinture-galerie-brevin",
   "title": "Exposition de peinture",
   "date": "2026-12-21",
@@ -4001,6 +4033,21 @@
   "url": "https://www.saint-brevin.com/exposition-de-peinture.html",
   "free": true,
   "kids": false
+ },
+ {
+  "id": "2026-12-21-marche-producteurs-st-pere",
+  "title": "Marché de producteurs locaux de fin d'année",
+  "date": "2026-12-21",
+  "time": "16h30–19h",
+  "place": "Place du Marché",
+  "town": "Saint-Père-en-Retz",
+  "type": "fete",
+  "category": "Marché de producteurs",
+  "org": "Jeudis des Halles",
+  "desc": "Le marché du jeudi passe exceptionnellement au lundi : fruits et légumes, fromages, pain au levain, œufs et miel, fleurs des producteurs du coin, avec boissons, concert et tombola.",
+  "url": "https://www.saint-brevin.com/marche-de-producteurs-locaux-1.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2026-12-21-gospel-for-you-family-pornic",
@@ -4144,6 +4191,21 @@
   "url": "https://www.pornic.fr/evenement/apres-midi-dansant/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2026-12-22-noel-ferme-demoiselles-st-viaud",
+  "title": "Noël à la ferme des Demoiselles des Champs",
+  "date": "2026-12-22",
+  "time": "15h",
+  "place": "Ferme Les Demoiselles des Champs, Le Petit Bois",
+  "town": "Saint-Viaud",
+  "type": "nature",
+  "category": "Visite de ferme",
+  "org": "Ferme Les Demoiselles des Champs",
+  "desc": "Visite guidée de la ferme et de ses animaux en hiver (1h30), puis goûter de Noël avec chocolat chaud au lait des chèvres ; 6 € par adulte, 4 € par enfant, gratuit avant 4 ans, réservation obligatoire auprès de la ferme.",
+  "url": "https://www.saint-brevin.com/noel-a-la-ferme.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-22-atelier-boule-graisse-oiseaux-eco-domaine-pornic",
@@ -4622,6 +4684,21 @@
   "url": "https://en.pornic.com/guided-tour-pornic-from-the-harbour-to-the-upper-town-in-45-minutes-flat-pornic.html"
  },
  {
+  "id": "2026-12-26-atelier-suspension-noel-jardin-retz-pornic",
+  "title": "Atelier parent-enfant : suspension de Noël",
+  "date": "2026-12-26",
+  "time": "13h30–15h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif parent-enfant",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier d'1h30 à faire en duo parent-enfant : réaliser ensemble une suspension de Noël en feutrine ; 29 € pour 2 participants, réservation obligatoire auprès du Jardin de Retz.",
+  "url": "https://www.pornic.com/les-ateliers-d-anne-laure-pour-parent-enfant-suspension-de-noel-pornic.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-26-atelier-bougie-noel-eco-domaine-pornic",
   "title": "Atelier enfants : fabrique ta bougie de Noël",
   "date": "2026-12-26",
@@ -4871,6 +4948,21 @@
   "ageMin": 6
  },
  {
+  "id": "2026-12-28-atelier-suspension-noel-jardin-retz-pornic",
+  "title": "Atelier parent-enfant : suspension de Noël",
+  "date": "2026-12-28",
+  "time": "10h30–12h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier créatif parent-enfant",
+  "org": "Le Jardin de Retz",
+  "desc": "Atelier d'1h30 à faire en duo parent-enfant : réaliser ensemble une suspension de Noël en feutrine ; 29 € pour 2 participants, réservation obligatoire auprès du Jardin de Retz.",
+  "url": "https://www.pornic.com/les-ateliers-d-anne-laure-pour-parent-enfant-suspension-de-noel-pornic.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-28-atelier-petits-duo-brevin",
   "title": "Atelier des petits en duo : bijoux",
   "date": "2026-12-28",
@@ -4903,6 +4995,21 @@
   "kids": true,
   "ageMin": 4,
   "ageMax": 11
+ },
+ {
+  "id": "2026-12-28-marche-producteurs-st-pere",
+  "title": "Marché de producteurs locaux de fin d'année",
+  "date": "2026-12-28",
+  "time": "16h30–19h",
+  "place": "Place du Marché",
+  "town": "Saint-Père-en-Retz",
+  "type": "fete",
+  "category": "Marché de producteurs",
+  "org": "Jeudis des Halles",
+  "desc": "Le marché du jeudi passe exceptionnellement au lundi : fruits et légumes, fromages, pain au levain, œufs et miel, fleurs des producteurs du coin, avec boissons, concert et tombola.",
+  "url": "https://www.saint-brevin.com/marche-de-producteurs-locaux-1.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2026-12-28-magie-rollini-poche-pornic",
@@ -5014,6 +5121,21 @@
   "free": false,
   "kids": true,
   "ageMin": 7
+ },
+ {
+  "id": "2026-12-29-noel-ferme-demoiselles-st-viaud",
+  "title": "Noël à la ferme des Demoiselles des Champs",
+  "date": "2026-12-29",
+  "time": "15h",
+  "place": "Ferme Les Demoiselles des Champs, Le Petit Bois",
+  "town": "Saint-Viaud",
+  "type": "nature",
+  "category": "Visite de ferme",
+  "org": "Ferme Les Demoiselles des Champs",
+  "desc": "Visite guidée de la ferme et de ses animaux en hiver (1h30), puis goûter de Noël avec chocolat chaud au lait des chèvres ; 6 € par adulte, 4 € par enfant, gratuit avant 4 ans, réservation obligatoire auprès de la ferme.",
+  "url": "https://www.saint-brevin.com/noel-a-la-ferme.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-29-atelier-boule-graisse-oiseaux-eco-domaine-pornic",
@@ -5187,6 +5309,21 @@
   "desc": "Séance de cinéma offerte par la municipalité aux familles de la commune pendant les vacances de Noël ; gratuit.",
   "url": "https://www.chaumesenretz.fr/agenda/cinema-de-noel/",
   "free": true,
+  "kids": true
+ },
+ {
+  "id": "2026-12-30-noel-ferme-demoiselles-st-viaud",
+  "title": "Noël à la ferme des Demoiselles des Champs",
+  "date": "2026-12-30",
+  "time": "15h",
+  "place": "Ferme Les Demoiselles des Champs, Le Petit Bois",
+  "town": "Saint-Viaud",
+  "type": "nature",
+  "category": "Visite de ferme",
+  "org": "Ferme Les Demoiselles des Champs",
+  "desc": "Visite guidée de la ferme et de ses animaux en hiver (1h30), puis goûter de Noël avec chocolat chaud au lait des chèvres ; 6 € par adulte, 4 € par enfant, gratuit avant 4 ans, réservation obligatoire auprès de la ferme.",
+  "url": "https://www.saint-brevin.com/noel-a-la-ferme.html",
+  "free": false,
   "kids": true
  },
  {
@@ -6024,6 +6161,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-09-voeux-maire-corsept",
+  "title": "Cérémonie des vœux du maire",
+  "date": "2027-01-09",
+  "time": "19h–22h",
+  "place": "Restaurant scolaire, 10 rue des Prés",
+  "town": "Corsept",
+  "type": "vielocale",
+  "category": "Vœux",
+  "org": "Mairie de Corsept",
+  "desc": "Le maire et le conseil municipal présentent leurs vœux pour la nouvelle année, suivis du verre de l'amitié ; ouvert à tous.",
+  "url": "https://www.corsept.fr/agenda/ceremonie-des-voeux/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-01-09-match-impro-retzplicants-pornic",
   "title": "Match d'improvisation des Retzplicants",
   "date": "2027-01-09",
@@ -6206,15 +6358,18 @@
  },
  {
   "id": "2027-01-13-conf-murs-pornic",
-  "category": "Conférence",
-  "date": "2027-01-13",
-  "desc": "Conférence de géopolitique.",
-  "place": "Espace culturel du Val Saint-Martin",
-  "time": "15h",
   "title": "Conférence : le mur de Berlin et les murs dans le monde",
+  "date": "2027-01-13",
+  "time": "15h",
+  "place": "Espace culturel du Val Saint-Martin, rue Jules Ferry",
   "town": "Pornic",
   "type": "expo",
-  "url": "https://www.fest.fr/conference-le-mur-de-berlin-et-l-incroyable-developpement-des-murs-dans-le-mond-2674922.html"
+  "category": "Conférence",
+  "org": "Université Permanente",
+  "desc": "Conférence de Dominique Breillat, spécialiste de droit constitutionnel, ancien doyen de la faculté de droit de Poitiers, sur la chute du mur de Berlin et la multiplication des murs dans le monde ; 8 € pour les non-abonnés.",
+  "url": "https://www.pornic.fr/evenement/le-mur-de-berlin-et-lincroyable-developpement-des-murs-dans-le-monde/",
+  "free": false,
+  "kids": false
  },
  {
   "id": "2027-01-14-the-dansant-bourgneuf-villeneuve",
@@ -7153,6 +7308,21 @@
   "ageMin": 16
  },
  {
+  "id": "2027-01-30-soiree-dansante-80-90-chaumes",
+  "title": "Soirée dansante années 80-90",
+  "date": "2027-01-30",
+  "time": "19h30",
+  "place": "Salle Ellipse, Chéméré",
+  "town": "Chaumes-en-Retz",
+  "type": "fete",
+  "category": "Soirée dansante",
+  "org": "Les Sicaudaisiennes",
+  "desc": "Soirée dansante sur les tubes des années 80 et 90 animée par Anim'Max, à partir de 19h30 ; entrée 8 € avec une boisson offerte, restauration et buvette sur place.",
+  "url": "https://www.chaumesenretz.fr/agenda/soiree-dansante-80-90/",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-01-30-retz-plique-st-pere",
   "title": "Théâtre de La Retz'Plique",
   "date": "2027-01-30",
@@ -7526,6 +7696,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-06-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-06",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-06-feux-ete-st-pere",
   "title": "Les Feux de l'été",
   "date": "2027-02-06",
@@ -7615,6 +7801,22 @@
   "url": "https://www.saint-brevin.com/dimanche-ludo.html",
   "free": true,
   "kids": true
+ },
+ {
+  "id": "2027-02-07-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-07",
+  "time": "14h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
  },
  {
   "id": "2027-02-07-comme-avant-ou-presque-villeneuve",
@@ -7823,6 +8025,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-12-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-12",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-12-concert-if-villeneuve",
   "title": "Concert : IF",
   "date": "2027-02-12",
@@ -7914,6 +8132,22 @@
   "kids": true,
   "ageMin": 0,
   "ageMax": 6
+ },
+ {
+  "id": "2027-02-13-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-13",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
  },
  {
   "id": "2027-02-13-passion-coco-chaumes",
@@ -8131,6 +8365,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-19-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-19",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-19-cabaret-st-valentin-casino-pornic",
   "title": "Dîner-spectacle cabaret de la Saint-Valentin",
   "date": "2027-02-19",
@@ -8208,6 +8458,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-20-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-20",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-20-loto-tennis-paimboeuf",
   "title": "Loto du Tennis club Sud Estuaire",
   "date": "2027-02-20",
@@ -8266,6 +8532,22 @@
   "url": "https://www.saint-brevin.fr/agenda/spectacle-epopee-meteque/",
   "free": false,
   "kids": true
+ },
+ {
+  "id": "2027-02-21-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-21",
+  "time": "14h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
  },
  {
   "id": "2027-02-21-dansant-moisan-brevin",
@@ -8427,6 +8709,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-26-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-26",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-26-faites-apero-canotier-brevin",
   "title": "Comédie : Faites l'apéro, pas la guerre !",
   "date": "2027-02-26",
@@ -8473,6 +8771,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-27-fais-pas-ta-cocotte-chauve",
+  "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
+  "date": "2027-02-27",
+  "time": "20h",
+  "place": "Théâtre de Chauvé, 7 allée du Théâtre",
+  "town": "Chauvé",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Éclair Théâtre",
+  "desc": "Soirée de théâtre amateur : la troupe des jeunes joue « Bienvenue au Piège à rats », puis la troupe adulte le vaudeville « Fais pas ta cocotte » ; dès 8 ans, 7 € (dès 14 ans), 3 € enfant, réservations à partir du 23 janvier au théâtre (02 40 21 12 14).",
+  "url": "https://www.pornic.com/fais-pas-ta-cocotte-comedie-chauve.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-27-yoga-tim-eco-domaine-pornic",
   "title": "Yoga avec Tim à l'Éco-Domaine",
   "date": "2027-02-27",
@@ -8501,6 +8815,21 @@
   "url": "https://www.le-canotier.net/évènement/2027-02-28-apres-midi-dansant-orchestre-accord-en-folie/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-02-28-vie-parisienne-treteaux-st-pere",
+  "title": "Théâtre : La Vie parisienne par les Tréteaux de Pornic",
+  "date": "2027-02-28",
+  "time": "15h",
+  "place": "Espace culturel Saint-Roch, rue de l'Abbé Perrin",
+  "town": "Saint-Père-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre",
+  "org": "Les Tréteaux de Pornic",
+  "desc": "La comédie d'Offenbach où deux jeunes Parisiens dupent un couple de riches étrangers, jusqu'au cancan final ; 15 €, 8 € pour les enfants, billetterie en ligne sur le site de la troupe.",
+  "url": "https://www.saint-brevin.com/theatre-la-vie-parisienne.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2027-03-01-expo-chant-couleurs-bernerie",
@@ -8683,6 +9012,21 @@
   "org": "Université Permanente, antenne de Saint-Brevin",
   "desc": "Conférence d'1h30 d'Andréa Le Masne sur la cuisine française comme outil de diplomatie, de l'époque gauloise à nos jours ; 8 € la séance, gratuit pour les adhérents de l'Université Permanente.",
   "url": "https://www.saint-brevin.com/conference-la-gastronomie-francaise.html",
+  "free": false,
+  "kids": false
+ },
+ {
+  "id": "2027-03-10-conf-violences-femmes-pornic",
+  "title": "Conférence : la lutte contre les violences faites aux femmes",
+  "date": "2027-03-10",
+  "time": "15h",
+  "place": "Espace culturel du Val Saint-Martin, rue Jules Ferry",
+  "town": "Pornic",
+  "type": "expo",
+  "category": "Conférence",
+  "org": "Université Permanente",
+  "desc": "Conférence d'1h30 d'Isabelle Derrendinger sur les violences faites aux femmes, leur cadre juridique et le rôle de chacun ; 8 € pour les non-adhérents, gratuit pour les adhérents, billetterie sur place sans réservation.",
+  "url": "https://www.pornic.com/conference-la-lutte-contre-la-violence-faite-aux-femmes-pornic.html",
   "free": false,
   "kids": false
  }

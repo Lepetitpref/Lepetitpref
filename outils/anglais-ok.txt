@@ -85,6 +85,7 @@ La Bernerie
 La Bernerie (Jeanne d'Arc)
 La Bernerie cinema (Jeanne d'Arc)
 La Bernerie · # km
+La Bernerie: too gusty in that slot, # → # kn
 La Génière, in La Plaine
 La Plaine · # km
 La Plaine-sur-Mer – Préfailles – Pornic – Nantes (Pirmil)
@@ -154,6 +155,7 @@ Préfailles → Pornic
 Préfailles → Saint-Nazaire
 Préfailles' long-standing club, open to holidaymakers through short memberships (week from €# adult, €# child).
 Préfailles, Place de la Gare →
+Pré‑Vincent
 Pétanque all year round, competitions
 Pétanque club affiliated to UFOLEP.
 Rehearsals every @J at #h, salle de la Birochère (town hall annexe, # ter rue Pierre Fleury, Pornic); simple audition (singing in tune), one or two rehearsals possible before joining.
@@ -206,6 +208,7 @@ Times taken from the official Aléop and TER timetables (Pays de la Loire region
 To Préfailles
 To show the weather, wind, swell and water temperature, your phone queries Open-Meteo directly (open-meteo.com, data under CC BY #.# licence, models from Météo-France, the European centre ECMWF, the German service DWD and the American NOAA): so this service sees your IP address, like any website you visit. Fonts are loaded from Google Fonts, which also sees your IP address. Audience totals are sent to a counter hosted by Cloudflare. The restaurant map is drawn on an OpenStreetMap background (tile.openstreetmap.org), loaded only when you open the map. Some opening hours also come from OpenStreetMap (© OpenStreetMap contributors, ODbL licence). On the Property map, the address you type is sent to the State's address service (api-adresse.data.gouv.fr), only when you run the search. The Land register and Zoning layers, the zone of a tapped spot and plot outlines come from IGN services (data.geopf.fr, apicarto.ign.fr), called only when you use them. The marine weather forecast comes from Météo-France (meteofrance.com) and the measured swell from the Plateau du Four buoy, Cerema's Candhis network (Licence Ouverte Etalab).
 Today in and around Préfailles
+Toiles de Retz (Pornic)
 Touring, freestyle, roller hockey and skating school in Sainte-Marie and La Plaine-sur-Mer: this season's sessions are on the club website.
 Traders' association (Le Chaudron shopping centre)
 Upcoming screenings, in Préfailles and at nearby cinemas.
@@ -217,7 +220,6 @@ What sells and gets built in Préfailles, from public data
 Wind, swell and water: Open-Meteo forecasts (Météo-France and European models), refreshed each time you open the page. Tides: harmonic calculation calibrated on the SHOM tide tables for Pornic. A guide only, not for navigation.
 Workshops on @J and @J, salle René Deffain
 Write to Le Petit Préf
-next: today #h–#h · Préfailles
 or VHF channel # (CROSS Étel)
 © Le Petit Préf, all rights reserved.
 “Recreational shore fishing” size gauge from the Syndicat mixte de la Baie de Bourgneuf (valid in Loire-Atlantique and Vendée), @M #, and the Loire-Atlantique Département shore-fishing fact sheet. A guide only: the official regulations are what count (town hall, Affaires maritimes in Saint-Nazaire).

@@ -1,170 +1,96 @@
 [
  {
-  "id": "2026-12-09-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "id": "2026-12-10-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "times": [
-   "16h35",
-   "18h25"
+   "18h"
   ],
   "version": "VF",
   "genre": "Animation, Famille, Aventure · dès 6 ans",
   "kids": true
  },
  {
-  "id": "2026-12-09-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-09",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-09-cinejade-camembert",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "id": "2026-12-10-toiles-de-retz-camembert",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Camembert",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "times": [
-   "18h25"
+   "18h15"
   ],
   "version": "VF",
   "genre": "Comédie",
   "kids": false
  },
  {
-  "id": "2026-12-09-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "id": "2026-12-10-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Changer l'eau des fleurs",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "times": [
-   "14h",
-   "20h15"
+   "15h",
+   "20h20"
   ],
   "version": "VF",
   "genre": "Drame",
   "kids": false
  },
  {
-  "id": "2026-12-09-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-09",
+  "id": "2026-12-10-toiles-de-retz-congo-boy",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Congo Boy",
+  "date": "2026-12-10",
   "times": [
-   "14h",
-   "20h40"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-09-cinejade-comment-braquer-une-banque",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Comment braquer une banque",
-  "date": "2026-12-09",
-  "times": [
-   "16h"
-  ],
-  "version": "VF",
-  "genre": "Action, Thriller, Policier",
-  "kids": false
- },
- {
-  "id": "2026-12-09-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-09",
-  "times": [
-   "17h35"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-09-cinejade-le-noel-d-ernest-et-celestine",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Le Noël d'Ernest et Célestine",
-  "date": "2026-12-09",
-  "times": [
-   "16h10"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure",
-  "kids": true
- },
- {
-  "id": "2026-12-09-cinejade-paper-tiger",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Paper Tiger",
-  "date": "2026-12-09",
-  "times": [
-   "20h30"
+   "15h15"
   ],
   "version": "VOST",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-09-jeanne-darc-si-tu-penses-bien",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Si tu penses bien",
-  "date": "2026-12-09",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
   "genre": "Drame",
   "kids": false
  },
  {
-  "id": "2026-12-09-saint-joseph-il-faut-bruler-maman",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-09",
+  "id": "2026-12-10-toiles-de-retz-gabin",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Gabin",
+  "date": "2026-12-10",
   "times": [
-   "18h"
+   "20h35"
   ],
   "version": "VF",
-  "genre": "Comédie",
+  "genre": "Documentaire",
   "kids": false
  },
  {
-  "id": "2026-12-09-saint-joseph-l-age-d-or",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "L'Âge d'Or",
-  "date": "2026-12-09",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-09-saint-michel-le-noel-d-ernest-et-celestine",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Le Noël d'Ernest et Célestine",
-  "date": "2026-12-09",
+  "id": "2026-12-10-toiles-de-retz-jupiter",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jupiter",
+  "date": "2026-12-10",
   "times": [
    "15h30"
   ],
   "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 3 ans",
-  "kids": true
+  "genre": "Thriller, Drame",
+  "kids": false
  },
  {
-  "id": "2026-12-09-atlantique-ce-qui-nous-mene-a-toi",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Ce qui nous mène à toi",
-  "date": "2026-12-09",
+  "id": "2026-12-10-toiles-de-retz-merci-d-etre-venu",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Merci d'être venu",
+  "date": "2026-12-10",
   "times": [
-   "20h30"
+   "18h20"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2026-12-10-toiles-de-retz-un-bon-petit-soldat",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-10",
+  "times": [
+   "20h50"
   ],
   "version": "VF",
   "genre": "Drame",
@@ -302,6 +228,114 @@
   ],
   "version": "VF",
   "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-11",
+  "times": [
+   "20h45"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-11",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-camembert",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Camembert",
+  "date": "2026-12-11",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-11",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-congo-boy",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Congo Boy",
+  "date": "2026-12-11",
+  "times": [
+   "18h10"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-11",
+  "times": [
+   "17h15"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-il-faut-bruler-maman",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Il faut brûler Maman",
+  "date": "2026-12-11",
+  "times": [
+   "14h45"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-merci-d-etre-venu",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Merci d'être venu",
+  "date": "2026-12-11",
+  "times": [
+   "15h15"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2026-12-11-toiles-de-retz-un-bon-petit-soldat",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-11",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
   "kids": false
  },
  {
@@ -459,6 +493,106 @@
    "20h30"
   ],
   "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-12",
+  "times": [
+   "14h",
+   "16h45",
+   "20h45"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-12",
+  "times": [
+   "16h05",
+   "17h45"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-camembert",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Camembert",
+  "date": "2026-12-12",
+  "times": [
+   "18h50"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-12",
+  "times": [
+   "13h45",
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-12",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
+  "kids": false
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-il-faut-bruler-maman",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Il faut brûler Maman",
+  "date": "2026-12-12",
+  "times": [
+   "13h35"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-jupiter",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jupiter",
+  "date": "2026-12-12",
+  "times": [
+   "15h35"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-12-toiles-de-retz-un-bon-petit-soldat",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-12",
+  "times": [
+   "18h25"
+  ],
+  "version": "VF",
   "genre": "Drame",
   "kids": false
  },
@@ -655,6 +789,108 @@
   ],
   "version": "VF",
   "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-13",
+  "times": [
+   "10h45",
+   "13h30",
+   "16h05"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-13",
+  "times": [
+   "10h30",
+   "13h50",
+   "18h10"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-camembert",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Camembert",
+  "date": "2026-12-13",
+  "times": [
+   "16h50"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-13",
+  "times": [
+   "15h35",
+   "18h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-13",
+  "times": [
+   "13h35"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
+  "kids": false
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-il-faut-bruler-maman",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Il faut brûler Maman",
+  "date": "2026-12-13",
+  "times": [
+   "21h15"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-jupiter",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jupiter",
+  "date": "2026-12-13",
+  "times": [
+   "18h55",
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-13-toiles-de-retz-paper-tiger",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Paper Tiger",
+  "date": "2026-12-13",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Thriller, Policier, Drame",
   "kids": false
  },
  {
@@ -866,6 +1102,80 @@
   "kids": false
  },
  {
+  "id": "2026-12-14-toiles-de-retz-camembert",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Camembert",
+  "date": "2026-12-14",
+  "times": [
+   "15h10",
+   "20h45"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-14-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-14",
+  "times": [
+   "14h45",
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-14-toiles-de-retz-congo-boy",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Congo Boy",
+  "date": "2026-12-14",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-14-toiles-de-retz-merci-d-etre-venu",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Merci d'être venu",
+  "date": "2026-12-14",
+  "times": [
+   "18h15"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2026-12-14-toiles-de-retz-paper-tiger",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Paper Tiger",
+  "date": "2026-12-14",
+  "times": [
+   "18h"
+  ],
+  "version": "VOST",
+  "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-14-toiles-de-retz-un-bon-petit-soldat",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-14",
+  "times": [
+   "17h45"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
   "id": "2026-12-14-cinejade-asterix-le-royaume-de-nubie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -1021,6 +1331,114 @@
   ],
   "version": "VF",
   "genre": "Drame, Historique",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-camembert",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Camembert",
+  "date": "2026-12-15",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-15",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-congo-boy",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Congo Boy",
+  "date": "2026-12-15",
+  "times": [
+   "18h15"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-gabin",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Gabin",
+  "date": "2026-12-15",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-15",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-jupiter",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jupiter",
+  "date": "2026-12-15",
+  "times": [
+   "15h15"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-merci-d-etre-venu",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Merci d'être venu",
+  "date": "2026-12-15",
+  "times": [
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-paper-tiger",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Paper Tiger",
+  "date": "2026-12-15",
+  "times": [
+   "17h45"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-15-toiles-de-retz-un-bon-petit-soldat",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-15",
+  "times": [
+   "14h45"
+  ],
+  "version": "VF",
+  "genre": "Drame",
   "kids": false
  },
  {
@@ -1194,6 +1612,105 @@
   "kids": false
  },
  {
+  "id": "2026-12-16-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-16",
+  "times": [
+   "13h30",
+   "15h20"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-16-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-16",
+  "times": [
+   "14h",
+   "17h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-16-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-16",
+  "times": [
+   "18h25"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-16-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-16",
+  "times": [
+   "15h50"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-16-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-16",
+  "times": [
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-16-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-16",
+  "times": [
+   "17h10"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-16-cinejade-paper-tiger",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Paper Tiger",
+  "date": "2026-12-16",
+  "times": [
+   "13h30"
+  ],
+  "version": "VOST",
+  "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-16-cinejade-un-bon-petit-soldat",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-16",
+  "times": [
+   "20h40"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
   "id": "2026-12-16-jeanne-darc-l-age-d-or",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "L'Âge d'Or",
@@ -1254,6 +1771,93 @@
   "kids": false
  },
  {
+  "id": "2026-12-17-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-17",
+  "times": [
+   "14h",
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-17-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-17",
+  "times": [
+   "14h",
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-17-cinejade-claude",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Claude",
+  "date": "2026-12-17",
+  "times": [
+   "16h35"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-17-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-17",
+  "times": [
+   "14h",
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-17-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-17",
+  "times": [
+   "20h"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-17-cinejade-paper-tiger",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Paper Tiger",
+  "date": "2026-12-17",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-17-cinejade-un-bon-petit-soldat",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-17",
+  "times": [
+   "18h25"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
   "id": "2026-12-17-jeanne-darc-ulya",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Ulya",
@@ -1287,6 +1891,104 @@
   ],
   "version": "VF",
   "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-18",
+  "times": [
+   "18h10"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-18-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-18",
+  "times": [
+   "17h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-18",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-claude",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Claude",
+  "date": "2026-12-18",
+  "times": [
+   "13h55",
+   "16h15"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-demain-je-tombe-amoureux",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Demain je tombe amoureux",
+  "date": "2026-12-18",
+  "times": [
+   "17h50"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-18",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-18",
+  "times": [
+   "20h"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
+  "kids": false
+ },
+ {
+  "id": "2026-12-18-cinejade-un-bon-petit-soldat",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-18",
+  "times": [
+   "15h45"
+  ],
+  "version": "VF",
+  "genre": "Drame",
   "kids": false
  },
  {
@@ -1347,6 +2049,71 @@
   ],
   "version": "VOST",
   "genre": "Thriller",
+  "kids": false
+ },
+ {
+  "id": "2026-12-19-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-19",
+  "times": [
+   "14h",
+   "18h10"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-19-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-19",
+  "times": [
+   "14h",
+   "17h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-19-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-19",
+  "times": [
+   "15h55"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-19-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-19",
+  "times": [
+   "17h",
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-19-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-19",
+  "times": [
+   "14h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
  {
@@ -1434,6 +2201,108 @@
   "kids": true
  },
  {
+  "id": "2026-12-20-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-20",
+  "times": [
+   "11h15",
+   "15h25"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-20-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-20",
+  "times": [
+   "17h15",
+   "20h10"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-20-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-20",
+  "times": [
+   "13h10",
+   "17h50"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-20-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-20",
+  "times": [
+   "17h15",
+   "20h20"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-20-cinejade-claude",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Claude",
+  "date": "2026-12-20",
+  "times": [
+   "11h15",
+   "15h55"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-20-cinejade-demain-je-tombe-amoureux",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Demain je tombe amoureux",
+  "date": "2026-12-20",
+  "times": [
+   "13h40"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-20-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-20",
+  "times": [
+   "14h",
+   "20h10"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-20-cinejade-paper-tiger",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Paper Tiger",
+  "date": "2026-12-20",
+  "times": [
+   "11h15"
+  ],
+  "version": "VOST",
+  "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
   "id": "2026-12-20-jeanne-darc-club-kid",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Club Kid",
@@ -1515,6 +2384,119 @@
   ],
   "version": "VF",
   "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-21",
+  "times": [
+   "14h",
+   "18h10",
+   "20h40"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-21-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-21",
+  "times": [
+   "14h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-21",
+  "times": [
+   "11h15",
+   "15h55"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-21-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-21",
+  "times": [
+   "16h10",
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-claude",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Claude",
+  "date": "2026-12-21",
+  "times": [
+   "18h45"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-demain-je-tombe-amoureux",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Demain je tombe amoureux",
+  "date": "2026-12-21",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-21",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-21",
+  "times": [
+   "11h"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-un-bon-petit-soldat",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Un bon petit soldat",
+  "date": "2026-12-21",
+  "times": [
+   "11h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
   "kids": false
  },
  {
@@ -1611,6 +2593,82 @@
   ],
   "version": "VF",
   "genre": "Fantastique, Drame, Aventure",
+  "kids": false
+ },
+ {
+  "id": "2026-12-22-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-22",
+  "times": [
+   "13h50",
+   "15h40"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-22-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-22",
+  "times": [
+   "17h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-22-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-22",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-22-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-22",
+  "times": [
+   "14h",
+   "17h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-22-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-22",
+  "times": [
+   "14h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-22-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Hunger Games : Lever de soleil sur la moisson",
+  "date": "2026-12-22",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
   "kids": false
  },
  {
