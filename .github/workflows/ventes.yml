@@ -1,0 +1,36 @@
+# Ventes immobilières : relit chaque matin les ventes DVF (fichiers Etalab et fichier brut DGFiP)
+# et les contours du cadastre, puis met à jour donnees/ventes.json et donnees/parcelles-*.json.
+# Tourne sur GitHub parce que www.data.gouv.fr et cadastre.data.gouv.fr coupent les connexions
+# venant des machines de mise à jour.
+name: Ventes immobilières
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ventes
+  cancel-in-progress: false
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Relevé
+        run: python3 outils/ventes.py "$RUNNER_TEMP/dvf"
+      - name: Contrôle
+        run: python3 outils/verifier.py
+      - name: Publier si changé
+        run: |
+          if git diff --quiet -- donnees/ventes.json donnees/parcelles-*.json; then echo "Rien de nouveau."; exit 0; fi
+          git config user.name "Le Petit Préf"
+          git config user.email "noreply@lepetitpref.fr"
+          git add donnees/ventes.json donnees/parcelles-*.json
+          git commit -m "Immobilier : ventes DVF"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
