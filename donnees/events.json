@@ -395,36 +395,6 @@
   "url": "https://www.pornic.com/exposition-d-art-de-sophie-laurent-et-ingrid-meillerais.html"
  },
  {
-  "id": "2026-12-08-comme-une-ritournelle-st-pere",
-  "title": "Théâtre : Comme une ritournelle",
-  "date": "2026-12-08",
-  "time": "14h30",
-  "place": "Espace Saint-Roch, 15 rue de l'Abbé Perrin",
-  "town": "Saint-Père-en-Retz",
-  "type": "spectacle",
-  "category": "Théâtre",
-  "org": "Espace culturel Saint-Roch",
-  "desc": "Pièce drôle et émouvante d'Aurélien Jumelais sur la maladie d'Alzheimer et les proches aidants, 2 h ; entrée 8 €.",
-  "url": "https://www.saint-brevin.com/theatre-comme-une-ritournelle.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-08-visite-guidee-pornic-rues-pornic",
-  "title": "Visite guidée : Pornic, rues et chemins",
-  "date": "2026-12-08",
-  "time": "14h30",
-  "place": "Départ esplanade du passage du Rocher, rue du Maréchal Foch",
-  "town": "Pornic",
-  "type": "nature",
-  "category": "Visite guidée",
-  "org": "Office de tourisme Destination Pornic",
-  "desc": "Balade commentée de 2 h dans la ville haute et ses faubourgs sur l'origine des noms des rues, places et escaliers ; 8 €, réduit 6 €, 4-12 ans 4,50 €, inscription obligatoire à l'office de tourisme.",
-  "url": "https://www.pornic.com/visite-guidee-pornic-rues-et-chemins-pornic.html",
-  "free": false,
-  "kids": true
- },
- {
   "id": "2026-12-08-atelier-modelisme-brevin",
   "title": "Visite de l'atelier modélisme-maquettes",
   "date": "2026-12-08",
@@ -445,99 +415,6 @@
   "kids": true
  },
  {
-  "id": "2026-12-08-coup-pouce-numerique-brevin",
-  "title": "Coup de pouce numérique : Word, les bases",
-  "date": "2026-12-08",
-  "time": "15h",
-  "place": "Médiathèque Jules-Verne, 30 avenue Jules-Verne",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "atelier",
-  "category": "Aide numérique",
-  "org": "Médiathèque Jules-Verne",
-  "desc": "Atelier du Comptoir numérique animé par Joachim : Word, les bases (1h) ; renseignements à la médiathèque au 02 40 27 45 80.",
-  "url": "https://www.saint-brevin.fr/agenda/les-coups-de-pouce-numeriques-de-joachim/",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-08-fete-lumieres-flambeaux-pornic",
-  "category": "Fête des Lumières",
-  "date": "2026-12-08",
-  "desc": "Défilé aux bougies et lanternes dans les rues jusqu'au pont du 8-Mai, avec biscuits, vin chaud ou chocolat chaud et un tour de manège offert à chaque enfant; gratuit, apporter sa lumière.",
-  "free": true,
-  "kids": true,
-  "org": "Paroisse Notre-Dame de la Côte de Jade",
-  "place": "Départ église Saint-Gilles, rue Saint-Gilles",
-  "time": "17h30",
-  "title": "Fête des Lumières : marche aux flambeaux",
-  "town": "Pornic",
-  "type": "fete",
-  "url": "https://en.pornic.com/festival-of-lights-torchlight-procession-pornic.html"
- },
- {
-  "id": "2026-12-08-repair-cafe-pornic-pornic",
-  "category": "Repair café",
-  "date": "2026-12-08",
-  "desc": "Séance mensuelle du repair café : on apporte ses objets en panne et des bénévoles accompagnent la réparation pour lutter contre le gaspillage.",
-  "free": false,
-  "kids": false,
-  "org": "Repair café de Pornic",
-  "place": "Café du Théâtre, 61 rue de Verdun",
-  "time": "18h00",
-  "title": "Repair café de Pornic",
-  "town": "Pornic",
-  "type": "atelier",
-  "url": "https://www.fest.fr/repair-cafe-de-pornic-2664914.html"
- },
- {
-  "id": "2026-12-08-cine-debat-douce-france-brevin",
-  "title": "Ciné-débat : Douce France",
-  "date": "2026-12-08",
-  "time": "18h30",
-  "place": "Médiathèque, 30 avenue Jules Verne",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "expo",
-  "category": "Ciné-débat",
-  "org": "Médiathèque de Saint-Brevin",
-  "desc": "Projection du documentaire de Geoffrey Couanon sur des lycéens face à un projet de bétonnage de terres agricoles, puis discussion autour d'un verre (journée mondiale du climat) ; gratuit, dès 13 ans, réservation au 02 40 27 45 80.",
-  "url": "https://www.saint-brevin.com/cine-debat.html",
-  "free": true,
-  "kids": false,
-  "ageMin": 13
- },
- {
-  "id": "2026-12-08-spectacle-noel-prefailles",
-  "title": "Spectacle de Noël « Un très heureux Noël »",
-  "date": "2026-12-08",
-  "time": "18h30",
-  "place": "Espace culturel, 8 rue du Docteur Guépin",
-  "town": "Préfailles",
-  "type": "spectacle",
-  "category": "Spectacle enfants",
-  "org": "Mairie de Préfailles; Compagnie Léz'Arts vivants",
-  "desc": "Spectacle familial de 18h30 à 19h30 (date avancée du 15 au 8 décembre), tout public; gratuit dans la limite des places disponibles, infos mairie au 02 40 21 60 37.",
-  "url": "https://www.prefailles.fr/agenda/spectacle-de-noel/",
-  "free": true,
-  "kids": true,
-  "ageMin": 3
- },
- {
-  "id": "2026-12-08-decoration-nature-st-hilaire",
-  "title": "Atelier décoration nature",
-  "date": "2026-12-08",
-  "time": "18h–19h30",
-  "place": "La Ferme à Cultures, La Prise",
-  "town": "Saint-Hilaire-de-Chaléons",
-  "type": "atelier",
-  "category": "Atelier créatif",
-  "org": "La Ferme à Cultures",
-  "desc": "Création de décorations avec des matériaux et végétaux récoltés dans la nature, matériel fourni, dès 10 ans ; 15 €, réservation auprès de l'association.",
-  "url": "https://www.pornic.com/decoration-nature-st-hilaire-de-chaleons-1.html",
-  "free": false,
-  "kids": true,
-  "ageMin": 10
- },
- {
   "id": "2026-12-08-soiree-poker-chope-pornic",
   "title": "Soirée poker chez Chope & Compagnie",
   "date": "2026-12-08",
@@ -555,36 +432,6 @@
   "url": "https://www.pornic.com/soiree-poker-pornic.html",
   "free": false,
   "kids": false
- },
- {
-  "id": "2026-12-08-opera-cinema-carmen-brevin",
-  "category": "Opéra au cinéma",
-  "date": "2026-12-08",
-  "desc": "Retransmission en différé de Carmen de Bizet mise en scène par Michieletto (environ 3h35 avec entracte), 15 € (7 € moins de 18 ans), réservation au 02 40 39 39 39 ou en ligne.",
-  "free": false,
-  "kids": false,
-  "org": "Cinéjade",
-  "place": "Cinéjade, avenue des Frères Lumière",
-  "time": "19h15",
-  "title": "Opéra au cinéma : Carmen",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "url": "https://www.saint-brevin.com/opera-carmen.html"
- },
- {
-  "id": "2026-12-08-concert-ecole-musique-ste-pazanne",
-  "title": "L'Étrange Noël de Mister Paz : concert de l'école de musique (épisode 1)",
-  "date": "2026-12-08",
-  "time": "20h",
-  "place": "Théâtre Municipal Pazenais, 7 rue du Ballon",
-  "town": "Sainte-Pazanne",
-  "type": "spectacle",
-  "category": "Concert",
-  "org": "École de musique de Sainte-Pazanne",
-  "desc": "Trompettistes, pianistes, chorale, bubble orchestra et musiques actuelles dans un concert de Noël d'1h15 ; gratuit et sans réservation.",
-  "url": "https://www.sainte-pazanne.fr/agenda/concerts-de-lecole-de-musique/",
-  "free": true,
-  "kids": true
  },
  {
   "id": "2026-12-09-jeux-societe-plaine",
@@ -2257,6 +2104,21 @@
   "kids": false
  },
  {
+  "id": "2026-12-14-conseil-municipal-ste-pazanne",
+  "title": "Conseil municipal",
+  "date": "2026-12-14",
+  "time": "19h",
+  "place": "Salle du Conseil municipal, mairie",
+  "town": "Sainte-Pazanne",
+  "type": "vielocale",
+  "category": "Conseil municipal",
+  "org": "Mairie de Sainte-Pazanne",
+  "desc": "Séance publique du conseil municipal : budget d'investissement 2027, ZAC Ecaries-Pognères, cession de terrain pour 13 logements sociaux, motion sur l'hôpital du Pays de Retz.",
+  "url": "https://www.sainte-pazanne.fr/agenda/conseil-municipal-du-14-decembre/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2026-12-14-conseil-municipal-brevin",
   "title": "Conseil municipal",
   "date": "2026-12-14",
@@ -2410,6 +2272,21 @@
   "free": false,
   "kids": true,
   "ageMin": 10
+ },
+ {
+  "id": "2026-12-15-conseil-municipal-chaumes",
+  "title": "Conseil municipal",
+  "date": "2026-12-15",
+  "time": "19h",
+  "place": "Mairie principale, 1 rue de Pornic, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "vielocale",
+  "category": "Conseil municipal",
+  "org": "Mairie de Chaumes-en-Retz",
+  "desc": "Séance publique du conseil municipal de Chaumes-en-Retz.",
+  "url": "https://www.chaumesenretz.fr/agenda/conseil-municipal/",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2026-12-15-casse-noisette-brevin",
@@ -2831,21 +2708,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-18-defile-tracteurs-ste-pazanne",
-  "title": "Défilé de tracteurs illuminés",
-  "date": "2026-12-18",
-  "time": "",
-  "place": "Salle Escale de Retz, allée de l'Escale",
-  "town": "Sainte-Pazanne",
-  "type": "fete",
-  "category": "Noël",
-  "org": "Jeunes Agriculteurs du Pays de Retz",
-  "desc": "5e édition du défilé de tracteurs décorés et illuminés, suivi d'un feu d'artifice, avec tartiflette, crêpes, buvette et soirée dansante (DJ Bosca) ; gratuit.",
-  "url": "https://www.sainte-pazanne.fr/agenda/defile-de-tracteurs/",
-  "free": true,
-  "kids": true
- },
- {
   "id": "2026-12-18-bien-vieillir-prefailles",
   "title": "Atelier Bien Vieillir : activité physique adaptée",
   "date": "2026-12-18",
@@ -3053,6 +2915,21 @@
   "town": "La Bernerie-en-Retz",
   "type": "expo",
   "url": "https://mairie-labernerie.fr/evenement/rencontre-expo-photo/"
+ },
+ {
+  "id": "2026-12-18-defile-tracteurs-ste-pazanne",
+  "title": "Défilé de tracteurs illuminés",
+  "date": "2026-12-18",
+  "time": "20h",
+  "place": "Salle Escale de Retz, allée de l'Escale",
+  "town": "Sainte-Pazanne",
+  "type": "fete",
+  "category": "Noël",
+  "org": "Jeunes Agriculteurs du Pays de Retz",
+  "desc": "5e édition du défilé de tracteurs décorés et illuminés, suivi d'un feu d'artifice, avec tartiflette, crêpes, buvette et soirée dansante (DJ Bosca) ; gratuit.",
+  "url": "https://www.sainte-pazanne.fr/agenda/defile-de-tracteurs/",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2026-12-18-dinde-novembre-brevin",
@@ -4187,7 +4064,7 @@
   "type": "fete",
   "category": "Thé dansant",
   "org": "Kadanses A2 Events",
-  "desc": "Après-midi dansant pour les seniors avec une chanteuse et des taxis danseurs, 10 €, boissons et goûter offerts ; préinscription obligatoire par SMS, mairie de Pornic au 02 40 82 31 11.",
+  "desc": "Après-midi dansant pour les seniors avec une chanteuse et des taxis danseurs, boissons et goûter offerts ; tarif à confirmer auprès de la mairie de Pornic (02 40 82 31 11), préinscription obligatoire par SMS.",
   "url": "https://www.pornic.fr/evenement/apres-midi-dansant/",
   "free": false,
   "kids": false
@@ -4272,6 +4149,21 @@
   "ageMin": 5
  },
  {
+  "id": "2026-12-22-chants-noel-fleur-de-sel-brevin",
+  "title": "Concert de chants de Noël avec Mathilde et Moi",
+  "date": "2026-12-22",
+  "time": "18h",
+  "place": "Fleur de Sel, 4 avenue de Vila",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Concert de Noël",
+  "org": "Fleur de Sel",
+  "desc": "Fleur de Sel invite au concert de chants de Noël du duo Mathilde et Moi ; participation de 5 à 15 €, 5 € par enfant de plus de 5 ans, entrée sur réservation au 02 40 27 67 80.",
+  "url": "https://www.saint-brevin.com/chants-de-noel.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-22-zygomagique-pornic",
   "title": "Zygomagique, Clément le Magicien",
   "date": "2026-12-22",
@@ -4286,6 +4178,21 @@
   "free": false,
   "kids": true,
   "ageMin": 4
+ },
+ {
+  "id": "2026-12-22-atelier-amande-chocolat-brevin",
+  "title": "Atelier : amandes au chocolat",
+  "date": "2026-12-22",
+  "time": "19h",
+  "place": "Épicerie Retz'aunée, 10 rue du Général de Gaulle",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "atelier",
+  "category": "Atelier gourmand",
+  "org": "L'Épicerie Retz'aunée",
+  "desc": "Atelier d'une heure pour apprendre, étape par étape, à enrober des amandes de chocolat pour la table des fêtes ; 8 €, tout public, sur réservation au 09 87 39 90 90.",
+  "url": "https://www.saint-brevin.com/atelier-amande-en-chocolat.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-22-le-marie-poche-pornic",
@@ -4963,6 +4870,23 @@
   "kids": true
  },
  {
+  "id": "2026-12-28-atelier-sables-noel-jardin-retz-pornic",
+  "title": "Atelier enfants : pâtisserie de sablés de Noël (4-11 ans)",
+  "date": "2026-12-28",
+  "time": "13h30–15h",
+  "place": "Le Jardin de Retz, 1 chemin des Mousseaux",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier cuisine enfants",
+  "org": "Le Jardin de Retz",
+  "desc": "Les enfants confectionnent et décorent des sablés de Noël en petit groupe (2 à 5 enfants, sans accompagnant), matériel et collation fournis ; 19 €, réservation obligatoire.",
+  "url": "https://www.pornic.com/les-ateliers-d-anne-laure-atelier-patisserie-sables-de-noel-pornic.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 4,
+  "ageMax": 11
+ },
+ {
   "id": "2026-12-28-atelier-petits-duo-brevin",
   "title": "Atelier des petits en duo : bijoux",
   "date": "2026-12-28",
@@ -5422,6 +5346,21 @@
   "free": false,
   "kids": true,
   "ageMin": 5
+ },
+ {
+  "id": "2026-12-30-atelier-musique-hiver-brevin",
+  "title": "Atelier musique : Il était une fois l'hiver",
+  "date": "2026-12-30",
+  "time": "18h30",
+  "place": "Médiathèque Jules Verne, 30 avenue Jules Verne",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Chansons et histoires",
+  "org": "Médiathèque Jules Verne",
+  "desc": "Chansons, histoires et piano avec le duo « Mathilde et moi » (soprano et piano), de Vive le vent à Piaf et Prévert, à écouter et chanter ensemble jusqu'à 20h ; gratuit, tout public, sur réservation au 02 40 27 45 80.",
+  "url": "https://www.saint-brevin.com/atelier-musique-hiver.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2026-12-30-dimanche-avec-toi-poche-pornic",
@@ -6282,6 +6221,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-10-bestioles-nouvelle-annee-st-pere",
+  "title": "Les Bestioles de l'Ouest célèbrent la nouvelle année",
+  "date": "2027-01-10",
+  "time": "14h30",
+  "place": "Salle René Leduc, 1 rue de la Gare",
+  "town": "Saint-Père-en-Retz",
+  "type": "fete",
+  "category": "Fête associative",
+  "org": "Les Bestioles de l'Ouest",
+  "desc": "Après-midi de la nouvelle année proposé par l'association Les Bestioles de l'Ouest, de 14h30 à 18h ; programme et tarif non précisés.",
+  "url": "https://www.saintpereenretz.fr/events/les-bestioles-celebrent-la-nouvelle-annee-les-bestioles-de-louest/",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-01-10-dansant-stephant-brevin",
   "title": "Après-midi dansant avec l'orchestre Frédéric Stéphant",
   "date": "2027-01-10",
@@ -6355,6 +6309,26 @@
   "org": "Casino JOA et association Les Pieds Futés",
   "free": true,
   "kids": false
+ },
+ {
+  "id": "2027-01-12-prevention-chutes-corsept",
+  "title": "Ateliers de prévention des chutes (plus de 60 ans)",
+  "date": "2027-01-12",
+  "end": "2027-04-06",
+  "days": [
+   2
+  ],
+  "time": "11h",
+  "place": "Salle socio-culturelle Joseph Clavier, 12 rue de la Mairie",
+  "town": "Corsept",
+  "type": "atelier",
+  "category": "Santé seniors",
+  "org": "Mairie de Corsept",
+  "desc": "Pour les plus de 60 ans qui veulent garder ou retrouver l'équilibre : 11 séances d'une heure, adaptées et ludiques, le mardi de 11h à 12h ; tarif non précisé.",
+  "url": "https://www.corsept.fr/agenda/prevention-des-chutes/",
+  "free": false,
+  "kids": false,
+  "ageMin": 60
  },
  {
   "id": "2027-01-13-conf-murs-pornic",
@@ -6781,7 +6755,7 @@
   "type": "fete",
   "category": "Thé dansant",
   "org": "Kadanses A2 Events",
-  "desc": "Après-midi dansant pour les seniors avec une chanteuse et des taxis danseurs, 10 €, boissons et goûter offerts ; préinscription obligatoire par SMS, mairie de Pornic au 02 40 82 31 11.",
+  "desc": "Après-midi dansant pour les seniors avec une chanteuse et des taxis danseurs, boissons et goûter offerts ; tarif à confirmer auprès de la mairie de Pornic (02 40 82 31 11), préinscription obligatoire par SMS.",
   "url": "https://www.pornic.fr/evenement/apres-midi-dansant-2/",
   "free": false,
   "kids": false
@@ -8458,6 +8432,21 @@
   "kids": false
  },
  {
+  "id": "2027-02-20-cine-gouter-st-pere",
+  "title": "Ciné-goûter de Saint-Roch : film Disney classique",
+  "date": "2027-02-20",
+  "time": "15h",
+  "place": "Espace culturel Saint-Roch, rue de l'Abbé Perrin",
+  "town": "Saint-Père-en-Retz",
+  "type": "spectacle",
+  "category": "Ciné-goûter",
+  "org": "Mairie de Saint-Père-en-Retz",
+  "desc": "Projection d'un film Disney classique suivie d'un goûter ; 4 € adulte, 2 € enfant de moins de 12 ans, placement libre, portes ouvertes 30 minutes avant.",
+  "url": "https://www.saint-brevin.com/les-cine-gouters-de-saint-roch.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-02-20-fais-pas-ta-cocotte-chauve",
   "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
   "date": "2027-02-20",
@@ -8593,6 +8582,24 @@
   "url": "https://www.pornic.com/yoga-avec-tim-pornic.html",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-02-22-stage-theatre-ste-pazanne",
+  "title": "Stage de théâtre enfants : « Nos routines sont théâtrales ! »",
+  "date": "2027-02-22",
+  "end": "2027-02-23",
+  "time": "9h–17h",
+  "place": "Théâtre Municipal Pazenais, 7 rue du Ballon",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Stage des vacances",
+  "org": "L'Atelier Théâtre et 1R2JEU",
+  "desc": "Deux jours d'improvisations et de jeu pour les 9-15 ans (groupes par âge), avec un spectacle de fin de stage devant les familles ; 40 € les 2 jours, réservation sur HelloAsso.",
+  "url": "https://www.sainte-pazanne.fr/agenda/stage-de-theatre-propose-par-latelier-theatre-et-1r2jeu/",
+  "free": false,
+  "kids": true,
+  "ageMin": 9,
+  "ageMax": 15
  },
  {
   "id": "2027-02-24-atick-pirate-canotier-brevin",
@@ -8971,6 +8978,21 @@
   "kids": false
  },
  {
+  "id": "2027-03-07-dimanche-ludo-corsept",
+  "title": "Dimanche Ludo",
+  "date": "2027-03-07",
+  "time": "10h",
+  "place": "Ludothèque, 2 place de l'Église",
+  "town": "Corsept",
+  "type": "jeux",
+  "category": "Jeux en famille",
+  "org": "Ludothèque Ludomino de Corsept",
+  "desc": "Les bénévoles ouvrent la ludothèque pour jouer en famille ou entre amis le matin (10h–12h, réouverture de 15h à 18h) ; entrée libre et gratuite.",
+  "url": "https://www.saint-brevin.com/dimanche-ludo.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-03-07-dansant-roy-brevin",
   "title": "Après-midi dansant avec l'orchestre Damien Roy",
   "date": "2027-03-07",
@@ -8984,6 +9006,21 @@
   "url": "https://www.le-canotier.net/évènement/2027-03-07-apres-midi-dansant-orchestre-damien-roy/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-03-07-dimanche-ludo-apres-midi-corsept",
+  "title": "Dimanche Ludo",
+  "date": "2027-03-07",
+  "time": "15h",
+  "place": "Ludothèque, 2 place de l'Église",
+  "town": "Corsept",
+  "type": "jeux",
+  "category": "Jeux en famille",
+  "org": "Ludothèque Ludomino de Corsept",
+  "desc": "Les bénévoles ouvrent la ludothèque pour jouer en famille ou entre amis l'après-midi (15h–18h, aussi le matin de 10h à 12h) ; entrée libre et gratuite.",
+  "url": "https://www.saint-brevin.com/dimanche-ludo.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2027-03-07-cri-peignoir-blanc-moutiers",
@@ -9029,5 +9066,36 @@
   "url": "https://www.pornic.com/conference-la-lutte-contre-la-violence-faite-aux-femmes-pornic.html",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-03-11-cine-conf-iles-eoliennes-brevin",
+  "title": "Ciné-conférence : Îles Éoliennes, perles de la Méditerranée",
+  "date": "2027-03-11",
+  "time": "14h30",
+  "place": "Cinéjade, avenue des Frères Lumière",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Ciné-conférence",
+  "org": "Cinéjade",
+  "desc": "Film de Pierre Dubois (Connaissance du Monde) sur les sept îles volcaniques entre Naples et la Sicile, dont Vulcano et Stromboli ; 8,80 €, réduit 7,80 €, gratuit pour les moins de 12 ans.",
+  "url": "https://www.saint-brevin.com/cine-conference-iles-eoliennes.html",
+  "free": false,
+  "kids": false
+ },
+ {
+  "id": "2027-03-11-24-poses-pornic",
+  "title": "Cirque-théâtre : « 24 poses » (Anaïs Veignant)",
+  "date": "2027-03-11",
+  "time": "20h30",
+  "place": "Amphithéâtre Thomas Narcejac, 17 rue Rostislaw Loukianoff",
+  "town": "Pornic",
+  "type": "spectacle",
+  "category": "Cirque-théâtre",
+  "org": "Pornic agglo Pays de Retz",
+  "desc": "Une acrobate aérienne et un danseur-comédien font revivre sur scène 80 ans de photos de famille projetées et transformées en direct, à partir de 10 ans ; 15 €, réduit 11 €.",
+  "url": "https://www.pornicagglo.fr/evenement/amphitheatre-24-poses/",
+  "free": false,
+  "kids": true,
+  "ageMin": 10
  }
 ]

@@ -85,7 +85,6 @@ La Bernerie
 La Bernerie (Jeanne d'Arc)
 La Bernerie cinema (Jeanne d'Arc)
 La Bernerie · # km
-La Bernerie: too gusty in that slot, # → # kn
 La Génière, in La Plaine
 La Plaine · # km
 La Plaine-sur-Mer – Préfailles – Pornic – Nantes (Pirmil)
@@ -155,7 +154,6 @@ Préfailles → Pornic
 Préfailles → Saint-Nazaire
 Préfailles' long-standing club, open to holidaymakers through short memberships (week from €# adult, €# child).
 Préfailles, Place de la Gare →
-Pré‑Vincent
 Pétanque all year round, competitions
 Pétanque club affiliated to UFOLEP.
 Rehearsals every @J at #h, salle de la Birochère (town hall annexe, # ter rue Pierre Fleury, Pornic); simple audition (singing in tune), one or two rehearsals possible before joining.
@@ -174,6 +172,7 @@ Running, trail running (Trail de la Côte de Jade)
 Runs initiatives such as the Repair café, and encourages projects that help us reinvent our lives together, for a more living planet.
 Sailing centre and Sémaphore museum (Pointe Saint-Gildas) · Espace culturel · Port-Meleu · Town hall (# Grande Rue) · in summer, the three lifeguard stations (Port-Meleu, Grande Plage, Anse du Sud).
 Sailing club on La Joselière beach (FFV licences), renting out Hobie Cat # catamarans, kayaks and paddleboards in summer.
+Sailing good from #h to #h · Plage du Cormier
 Saint-Brevin (Cinéjade)
 Saint-Brevin cinema (Cinéjade)
 Saint-Brevin's cinema, in the La Guerche business park.
@@ -220,6 +219,7 @@ What sells and gets built in Préfailles, from public data
 Wind, swell and water: Open-Meteo forecasts (Météo-France and European models), refreshed each time you open the page. Tides: harmonic calculation calibrated on the SHOM tide tables for Pornic. A guide only, not for navigation.
 Workshops on @J and @J, salle René Deffain
 Write to Le Petit Préf
+next: tomorrow #h–#h · Préfailles
 or VHF channel # (CROSS Étel)
 © Le Petit Préf, all rights reserved.
 “Recreational shore fishing” size gauge from the Syndicat mixte de la Baie de Bourgneuf (valid in Loire-Atlantique and Vendée), @M #, and the Loire-Atlantique Département shore-fishing fact sheet. A guide only: the official regulations are what count (town hall, Affaires maritimes in Saint-Nazaire).

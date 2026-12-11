@@ -1,55 +1,55 @@
 {
  "agenda": {
-  "e": "ab8ed269017b01b1",
-  "j": "2026-12-10"
+  "e": "bf9fde0f59f1203c",
+  "j": "2026-12-11"
  },
  "cinema": {
-  "e": "0643a528ef90b112",
-  "j": "2026-12-10"
+  "e": "c91ceff5261a47ca",
+  "j": "2026-12-11"
  },
  "marees": {
-  "e": "2e29f7183fcb1d9a",
-  "j": "2026-12-10"
+  "e": "5048fcfc61e36a79",
+  "j": "2026-12-11"
  },
  "restaurants": {
   "e": "b49d886076e984b8",
   "j": "2026-12-10"
  },
  "marches": {
-  "e": "24529841735cc673",
-  "j": "2026-12-04"
+  "e": "19247d1265998d18",
+  "j": "2026-12-11"
  },
  "plages": {
-  "e": "06932e3c52274d16",
-  "j": "2026-11-23"
+  "e": "a8d3b7a30be677d4",
+  "j": "2026-12-11"
  },
  "que-faire": {
-  "e": "3fb58c4ee91f3e93",
-  "j": "2026-12-09"
+  "e": "42099f0c0c19c0c0",
+  "j": "2026-12-11"
  },
  "pornic": {
-  "e": "f08f234216d30f0d",
-  "j": "2026-12-10"
+  "e": "2fe390b51b45bed9",
+  "j": "2026-12-11"
  },
  "saint-brevin": {
-  "e": "ae36c39613693a66",
-  "j": "2026-12-10"
+  "e": "adbaa1105ba62775",
+  "j": "2026-12-11"
  },
  "la-bernerie": {
-  "e": "c0e074a8ad2f73eb",
-  "j": "2026-12-10"
+  "e": "cf7bae4197b56fd5",
+  "j": "2026-12-11"
  },
  "la-plaine-sur-mer": {
   "e": "d748b4d583e7df20",
   "j": "2026-12-10"
  },
  "saint-michel-chef-chef": {
-  "e": "3a3464bc1af9d991",
-  "j": "2026-12-10"
+  "e": "c712ae23067c63ae",
+  "j": "2026-12-11"
  },
  "les-moutiers": {
-  "e": "092e845863329b50",
-  "j": "2026-12-10"
+  "e": "dba623a1e55744ce",
+  "j": "2026-12-11"
  },
  "ce-week-end": {
   "e": "892a0e49c82e1b6e",
@@ -129,26 +129,6 @@
  },
  "evenement/2026-12-07-expo-art-moutiers": {
   "e": "a246a5b6055ba6e3",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-10-tricothe-brevin": {
-  "e": "6c6a16391038cf8e",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-10-the-dansant-noel-bourgneuf-villeneuve": {
-  "e": "8671dc4dc2faa555",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-10-jeux-bonne-compagnie-ste-pazanne": {
-  "e": "5226905acb06ede1",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-10-conf-guingouin-pornic": {
-  "e": "8e15e8eada2aed44",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-10-etoiles-du-sport-pornic": {
-  "e": "abc48426950652df",
   "j": "2026-12-08"
  },
  "evenement/2026-12-11-atelier-genealogie-bernerie": {
@@ -620,8 +600,8 @@
   "j": "2026-12-08"
  },
  "evenement/2026-12-18-defile-tracteurs-ste-pazanne": {
-  "e": "f92d33deabaafe47",
-  "j": "2026-12-04"
+  "e": "dc21b6d1e9b62e6e",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-18-bien-vieillir-prefailles": {
   "e": "8aa6f8d8751e7bab",
@@ -916,52 +896,52 @@
   "j": "2026-12-04"
  },
  "evenement/2026-12-22-pere-noel-marche-chaumes": {
-  "e": "4de75f22fdd22d22",
-  "j": "2026-12-09"
+  "e": "aca6b31d2ded1b37",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-atelier-cadeau-bois-biocoop-pornic": {
-  "e": "27a595851b7b11c0",
-  "j": "2026-12-09"
+  "e": "725ca1170e6c58b3",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-stage-pole-dance-plaine": {
-  "e": "87b8d21112f7a9c8",
-  "j": "2026-12-09"
+  "e": "824fca9aeaa7bde4",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-apres-midi-dansant-clion": {
-  "e": "87b458fbab9000c4",
-  "j": "2026-12-09"
+  "e": "ad2b2c27dc334cea",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-atelier-bougie-noel-eco-domaine-pornic": {
-  "e": "ad9b62fa292f6f0f",
-  "j": "2026-12-09"
+  "e": "624fa4c7b89bc19e",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-atelier-creatif-ste-pazanne": {
-  "e": "b4408adf116a69f4",
-  "j": "2026-12-09"
+  "e": "dccc5f62a597231d",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-atelier-boule-graisse-oiseaux-eco-domaine-pornic": {
-  "e": "76ffaaf9e43e98b3",
-  "j": "2026-12-09"
+  "e": "ac6d052aa9df3f0c",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-atelier-feutrine-brevin": {
-  "e": "a1781974e67cd26d",
-  "j": "2026-12-09"
+  "e": "4d91c71518e638dc",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-visite-meme-pas-peur-pornic": {
-  "e": "693eea55d9f567ad",
-  "j": "2026-12-09"
+  "e": "e565bafe95912310",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-atelier-neige-magique-eco-domaine-pornic": {
-  "e": "ecac66e4108918c2",
-  "j": "2026-12-09"
+  "e": "43d38b2da240f475",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-zygomagique-pornic": {
-  "e": "47d64387655fa656",
-  "j": "2026-12-09"
+  "e": "4b9940109669bb67",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-22-le-marie-poche-pornic": {
-  "e": "93d59cab5ba54c59",
-  "j": "2026-12-09"
+  "e": "87d463076e327b9d",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-23-poney-sainte-marie": {
   "e": "b87d79e3c759f2b4",
@@ -1096,32 +1076,32 @@
   "j": "2026-12-07"
  },
  "evenement/2026-12-28-collecte-sapins-ste-pazanne": {
-  "e": "10602c3ed2837678",
-  "j": "2026-12-10"
+  "e": "40e0744e4afba07e",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-vada-pause-cafe-plaine": {
-  "e": "608c39678d440038",
-  "j": "2026-12-10"
+  "e": "e94609899151de47",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-atelier-art-therapie-pornic": {
-  "e": "f69272df131cf634",
-  "j": "2026-12-10"
+  "e": "c4c6dd590ac57a8c",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-atelier-canevas-brevin": {
-  "e": "fd92ecda58763c65",
-  "j": "2026-12-10"
+  "e": "4fb8da4acc9c22f9",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-atelier-petits-duo-brevin": {
-  "e": "94827b48398f2d5d",
-  "j": "2026-12-10"
+  "e": "707972f1a24bedd9",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-atelier-argile-jardin-retz-pornic": {
-  "e": "ecb41b56e545144c",
-  "j": "2026-12-10"
+  "e": "f5811d3b0eb9a9a5",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-magie-rollini-poche-pornic": {
-  "e": "86f703cd8424fe6d",
-  "j": "2026-12-10"
+  "e": "f8ea0ee0e0876144",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-29-atelier-bijou-brevin": {
   "e": "bb1ef7f2d96172da",
@@ -1380,28 +1360,28 @@
   "j": "2026-12-10"
  },
  "evenement/2027-01-10-voeux-maire-st-michel": {
-  "e": "90d8f590262e062b",
-  "j": "2026-12-04"
+  "e": "93a555648179c3e1",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-10-dimanche-ludo-corsept": {
-  "e": "0c606b33eb65184b",
-  "j": "2026-12-04"
+  "e": "8fe3c0d7888a8d5f",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-10-loto-ecole-ste-anne-vue": {
-  "e": "74c067f6666a6703",
-  "j": "2026-12-04"
+  "e": "1b3e1452fc331156",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-10-dimanche-ludo-apres-midi-corsept": {
-  "e": "adf4730a0a3f2d5c",
-  "j": "2026-12-04"
+  "e": "84da17ab85889207",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-10-yoga-tim-eco-domaine-pornic": {
-  "e": "5eac435560014a58",
-  "j": "2026-12-04"
+  "e": "3aa87dc14da2c126",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-10-vide-grenier-hirondelle-pornic": {
-  "e": "e3fe623dad383d09",
-  "j": "2026-12-04"
+  "e": "4a2935145fa5718d",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-12-balade-joa-brevin": {
   "e": "129ed6b52e270a3d",
@@ -1504,8 +1484,8 @@
   "j": "2026-12-04"
  },
  "evenement/2027-01-22-apres-midi-dansant-pornic": {
-  "e": "447e694b66c62f8c",
-  "j": "2026-12-09"
+  "e": "afa48f5cd00a86ce",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-22-reunion-quartier-moutiers": {
   "e": "4396dc5ad4eb67ad",
@@ -1664,20 +1644,20 @@
   "j": "2026-12-04"
  },
  "marees/la-plaine-sur-mer": {
-  "e": "3a682cc2ce1ec064",
-  "j": "2026-12-10"
+  "e": "feefc92d754f8aa0",
+  "j": "2026-12-11"
  },
  "marees/pornic": {
-  "e": "71aace57e8bfc96d",
-  "j": "2026-12-10"
+  "e": "0d72e18772964b33",
+  "j": "2026-12-11"
  },
  "marees/la-bernerie": {
-  "e": "975c78712fef4620",
-  "j": "2026-12-10"
+  "e": "7fa5b424e0a58374",
+  "j": "2026-12-11"
  },
  "marees/les-moutiers": {
-  "e": "04707b5b5d191d35",
-  "j": "2026-12-10"
+  "e": "a408620c561980fa",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-04-petite-foret-pere-noel-prefailles": {
   "e": "21e78dee39b55ee4",
@@ -1687,13 +1667,9 @@
   "e": "3e83473dfb98814d",
   "j": "2026-12-09"
  },
- "evenement/2026-12-10-plantation-arbres-prefailles": {
-  "e": "baab3db7d9274a41",
-  "j": "2026-12-08"
- },
  "evenement/2026-12-22-nourrissage-animaux-eco-domaine-pornic": {
-  "e": "7241a1ff13f6a61b",
-  "j": "2026-12-09"
+  "e": "09906873ccaf460b",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-26-nourrissage-animaux-eco-domaine-pornic": {
   "e": "73001b71d82e3063",
@@ -1720,12 +1696,12 @@
   "j": "2026-12-10"
  },
  "evenement/2027-01-10-vehicules-anciens-brevin": {
-  "e": "916371e217d18160",
-  "j": "2026-12-05"
+  "e": "aedb85756e3169b0",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-10-cinefilou-gruffalo-brevin": {
-  "e": "c29a76e3dcf33a37",
-  "j": "2026-12-05"
+  "e": "f56728194908a313",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-23-cinefilou-petite-casbah-brevin": {
   "e": "1616be8a085e0dcc",
@@ -1788,8 +1764,8 @@
   "j": "2026-12-08"
  },
  "evenement/2027-01-10-dansant-stephant-brevin": {
-  "e": "72585775feedbd8c",
-  "j": "2026-12-07"
+  "e": "eb12928e99107feb",
+  "j": "2026-12-11"
  },
  "evenement/2027-01-17-dansant-rault-brevin": {
   "e": "145b1623eb89d11e",
@@ -1818,10 +1794,6 @@
  "evenement/2026-12-08-soiree-poker-chope-pornic": {
   "e": "c3db04ada6f0f3ff",
   "j": "2026-12-09"
- },
- "evenement/2026-12-10-transhumance-moutons-pornic": {
-  "e": "61314cf911ff1acb",
-  "j": "2026-12-08"
  },
  "evenement/2026-12-13-journee-noel-joa-brevin": {
   "e": "c9f346ea4547e3f8",
@@ -1878,10 +1850,6 @@
  "evenement/2027-02-06-broderie-moutiers": {
   "e": "8bcc8d768fae93da",
   "j": "2026-12-08"
- },
- "evenement/2026-12-10-agglo-mobile-chauve": {
-  "e": "faebd91eaf88651e",
-  "j": "2026-12-09"
  },
  "evenement/2026-12-12-noel-ecole-ste-bernadette-st-michel": {
   "e": "f0646ee4d9436db4",
@@ -1964,20 +1932,20 @@
   "j": "2026-12-10"
  },
  "evenement/2026-12-22-noel-ferme-demoiselles-st-viaud": {
-  "e": "97ee27ffeade1995",
-  "j": "2026-12-10"
+  "e": "8710e22941b01648",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-26-atelier-suspension-noel-jardin-retz-pornic": {
   "e": "a4217256db80d855",
   "j": "2026-12-10"
  },
  "evenement/2026-12-28-atelier-suspension-noel-jardin-retz-pornic": {
-  "e": "93e6aeca575ca7c9",
-  "j": "2026-12-10"
+  "e": "248283adb55822fa",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-28-marche-producteurs-st-pere": {
-  "e": "d9f778e36af90e21",
-  "j": "2026-12-10"
+  "e": "f9fd0910aa1e0892",
+  "j": "2026-12-11"
  },
  "evenement/2026-12-29-noel-ferme-demoiselles-st-viaud": {
   "e": "0febf5998e29826f",
@@ -2006,5 +1974,41 @@
  "evenement/2027-02-08-broderie-moutiers": {
   "e": "5c382f32217dfecf",
   "j": "2026-12-10"
+ },
+ "evenement/2026-12-14-conseil-municipal-ste-pazanne": {
+  "e": "9adb20b99c06d1aa",
+  "j": "2026-12-11"
+ },
+ "evenement/2026-12-15-conseil-municipal-chaumes": {
+  "e": "936e6f1cf8eff81d",
+  "j": "2026-12-11"
+ },
+ "evenement/2026-12-22-chants-noel-fleur-de-sel-brevin": {
+  "e": "472af8e1b7c6811b",
+  "j": "2026-12-11"
+ },
+ "evenement/2026-12-22-atelier-amande-chocolat-brevin": {
+  "e": "5f543952fc759276",
+  "j": "2026-12-11"
+ },
+ "evenement/2026-12-28-atelier-sables-noel-jardin-retz-pornic": {
+  "e": "dbdddea8719a070b",
+  "j": "2026-12-11"
+ },
+ "evenement/2026-12-30-atelier-musique-hiver-brevin": {
+  "e": "afb0e69b9a60a1e1",
+  "j": "2026-12-11"
+ },
+ "evenement/2027-01-10-bestioles-nouvelle-annee-st-pere": {
+  "e": "75f1a93c42f2fcc9",
+  "j": "2026-12-11"
+ },
+ "evenement/2027-01-12-prevention-chutes-corsept": {
+  "e": "68d2a9611fa5cb07",
+  "j": "2026-12-11"
+ },
+ "evenement/2027-02-09-conf-patrimoine-industriel-brevin": {
+  "e": "af7aeb5288368559",
+  "j": "2026-12-11"
  }
 }
