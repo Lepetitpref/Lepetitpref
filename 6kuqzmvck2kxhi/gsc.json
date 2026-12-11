@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-10T20:11:04+00:00",
+ "maj": "2026-12-11T06:14:01+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 35,
-  "aff": 748,
+  "clics": 36,
+  "aff": 774,
   "ctr": 0.047,
-  "pos": 21.7
+  "pos": 21.3
  },
  "jours": [
   {
@@ -128,6 +128,12 @@
    "clics": 2,
    "aff": 87,
    "pos": 20.5
+  },
+  {
+   "d": "2026-12-10",
+   "clics": 2,
+   "aff": 43,
+   "pos": 10.7
   }
  ],
  "pages_28j": [
@@ -140,44 +146,50 @@
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
    "clics": 7,
-   "aff": 186,
+   "aff": 190,
    "pos": 4.6
   },
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 101,
+   "aff": 102,
    "pos": 14.5
   },
   {
    "page": "/evenement/2026-12-12-magie-noel-vue/",
    "clics": 4,
-   "aff": 39,
+   "aff": 45,
    "pos": 3.5
   },
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 3,
-   "aff": 22,
-   "pos": 4.5
+   "aff": 23,
+   "pos": 4.7
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 93,
-   "pos": 20.7
+   "aff": 95,
+   "pos": 20.9
   },
   {
    "page": "/evenement/2026-12-18-noel-bourg-sainte-marie-pornic/",
    "clics": 1,
-   "aff": 3,
-   "pos": 4.7
+   "aff": 4,
+   "pos": 6
   },
   {
    "page": "/evenement/2026-12-22-apres-midi-dansant-clion/",
    "clics": 1,
    "aff": 4,
    "pos": 5
+  },
+  {
+   "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
+   "clics": 1,
+   "aff": 7,
+   "pos": 6.1
   },
   {
    "page": "/plages/",
@@ -342,16 +354,10 @@
    "pos": 3
   },
   {
-   "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
-   "clics": 0,
-   "aff": 3,
-   "pos": 7.7
-  },
-  {
    "page": "/evenement/2027-01-01-nouvel-an-regal-prefailles/",
    "clics": 0,
-   "aff": 1,
-   "pos": 1
+   "aff": 2,
+   "pos": 4
   },
   {
    "page": "/evenement/2027-01-24-cinefilou-petite-casbah-brevin/",
@@ -368,14 +374,14 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 83,
-   "pos": 66
+   "aff": 84,
+   "pos": 65.9
   },
   {
    "page": "/marees/la-bernerie/",
    "clics": 0,
-   "aff": 13,
-   "pos": 46.9
+   "aff": 15,
+   "pos": 41.7
   },
   {
    "page": "/marees/la-plaine-sur-mer/",
@@ -392,8 +398,8 @@
   {
    "page": "/pornic/",
    "clics": 0,
-   "aff": 13,
-   "pos": 46.6
+   "aff": 16,
+   "pos": 39.5
   },
   {
    "page": "/que-faire/",
@@ -442,7 +448,7 @@
   {
    "q": "fete des lumieres pornic",
    "clics": 0,
-   "aff": 17,
+   "aff": 20,
    "pos": 4.8
   },
   {
@@ -456,6 +462,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 74.5
+  },
+  {
+   "q": "horaire maree la bernerie",
+   "clics": 0,
+   "aff": 3,
+   "pos": 19.7
   },
   {
    "q": "horaire maree pornic",
@@ -576,6 +588,12 @@
    "clics": 0,
    "aff": 4,
    "pos": 61.2
+  },
+  {
+   "q": "programme cinéma chaudron prochainement",
+   "clics": 0,
+   "aff": 2,
+   "pos": 48
   },
   {
    "q": "que faire a pornic",
