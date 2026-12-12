@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-12T06:12:41+00:00",
+ "maj": "2026-12-12T20:04:31+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 39,
-  "aff": 836,
-  "ctr": 0.047,
-  "pos": 20.2
+  "aff": 881,
+  "ctr": 0.044,
+  "pos": 19.8
  },
  "jours": [
   {
@@ -138,8 +138,8 @@
   {
    "d": "2026-12-11",
    "clics": 3,
-   "aff": 55,
-   "pos": 7.6
+   "aff": 66,
+   "pos": 9
   }
  ],
  "pages_28j": [
@@ -158,20 +158,20 @@
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 104,
-   "pos": 14.7
+   "aff": 107,
+   "pos": 14.5
   },
   {
    "page": "/evenement/2026-12-12-magie-noel-vue/",
    "clics": 4,
-   "aff": 65,
-   "pos": 3.8
+   "aff": 79,
+   "pos": 4.1
   },
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 3,
-   "aff": 29,
-   "pos": 5.1
+   "aff": 30,
+   "pos": 5.3
   },
   {
    "page": "/evenement/2026-12-18-noel-bourg-sainte-marie-pornic/",
@@ -182,14 +182,14 @@
   {
    "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
    "clics": 2,
-   "aff": 12,
-   "pos": 4.9
+   "aff": 13,
+   "pos": 5.4
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 96,
-   "pos": 21.3
+   "aff": 100,
+   "pos": 21.1
   },
   {
    "page": "/evenement/2026-12-13-impro-retzplicants-st-michel/",
@@ -208,6 +208,12 @@
    "clics": 1,
    "aff": 28,
    "pos": 39.4
+  },
+  {
+   "page": "/evenement/2026-11-30-semaine-pas-banale-sud-estuaire/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 10
   },
   {
    "page": "/evenement/2026-12-04-salon-livre-noel-pornic/",
@@ -242,8 +248,8 @@
   {
    "page": "/evenement/2026-12-06-marche-artisanal-noel-st-viaud/",
    "clics": 0,
-   "aff": 1,
-   "pos": 3
+   "aff": 3,
+   "pos": 6.3
   },
   {
    "page": "/evenement/2026-12-06-marche-noel-adca-villeneuve/",
@@ -302,8 +308,8 @@
   {
    "page": "/evenement/2026-12-13-dinde-novembre-brevin/",
    "clics": 0,
-   "aff": 6,
-   "pos": 6.8
+   "aff": 8,
+   "pos": 8
   },
   {
    "page": "/evenement/2026-12-14-karaoke-canotier-brevin/",
@@ -336,6 +342,12 @@
    "pos": 11
   },
   {
+   "page": "/evenement/2026-12-20-chalets-gourmands-st-viaud/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 6
+  },
+  {
    "page": "/evenement/2026-12-20-noel-lamas-st-michel/",
    "clics": 0,
    "aff": 1,
@@ -344,13 +356,13 @@
   {
    "page": "/evenement/2026-12-20-solstice-hiver-paimboeuf/",
    "clics": 0,
-   "aff": 11,
-   "pos": 7.8
+   "aff": 12,
+   "pos": 7.7
   },
   {
    "page": "/evenement/2026-12-22-stage-pole-dance-plaine/",
    "clics": 0,
-   "aff": 2,
+   "aff": 3,
    "pos": 11
   },
   {
@@ -362,8 +374,8 @@
   {
    "page": "/evenement/2026-12-23-atelier-deco-nature-tambouille-pornic/",
    "clics": 0,
-   "aff": 3,
-   "pos": 7.7
+   "aff": 5,
+   "pos": 7.6
   },
   {
    "page": "/evenement/2026-12-24-atelier-cadeau-bois-tambouille-pornic/",
@@ -372,22 +384,46 @@
    "pos": 11
   },
   {
+   "page": "/evenement/2026-12-27-parade-lanternes-pornic/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 9.5
+  },
+  {
+   "page": "/evenement/2026-12-27-quelles-vies-poche-pornic/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 4
+  },
+  {
    "page": "/evenement/2026-12-30-visite-heures-sombres-pornic/",
    "clics": 0,
    "aff": 1,
    "pos": 3
   },
   {
-   "page": "/evenement/2027-01-01-nouvel-an-regal-prefailles/",
+   "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
    "clics": 0,
    "aff": 3,
-   "pos": 3
+   "pos": 4
+  },
+  {
+   "page": "/evenement/2027-01-01-nouvel-an-regal-prefailles/",
+   "clics": 0,
+   "aff": 4,
+   "pos": 3.8
   },
   {
    "page": "/evenement/2027-01-02-vide-resto-le-21-pornic/",
    "clics": 0,
    "aff": 1,
    "pos": 12
+  },
+  {
+   "page": "/evenement/2027-01-06-cinefilou-gruffalo-brevin/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 7
   },
   {
    "page": "/evenement/2027-01-24-cinefilou-petite-casbah-brevin/",
@@ -422,14 +458,14 @@
   {
    "page": "/marees/la-plaine-sur-mer/",
    "clics": 0,
-   "aff": 16,
-   "pos": 56.8
+   "aff": 20,
+   "pos": 56.2
   },
   {
    "page": "/marees/pornic/",
    "clics": 0,
-   "aff": 25,
-   "pos": 64.2
+   "aff": 26,
+   "pos": 63.6
   },
   {
    "page": "/pornic/",
@@ -504,6 +540,12 @@
    "clics": 0,
    "aff": 3,
    "pos": 19.7
+  },
+  {
+   "q": "horaire maree plestin les greves",
+   "clics": 0,
+   "aff": 4,
+   "pos": 55.5
   },
   {
    "q": "horaire maree pornic",
