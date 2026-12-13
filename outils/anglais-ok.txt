@@ -5,8 +5,8 @@
 (collège Jean Mounès)
 (image recadrée). Plage de Saint-Brevin-l'Océan : « Plage et chenal se jetant dans la mer à Saint-Brevin-l'Océan », DarkVador#-UA,
 (image recadrée). Plage de la Roussellerie (Saint-Michel-Chef-Chef): « Saint-Michel-Chef-Chef - Plage de la Roussellerie - # », Romain D C,
-, Pirmil · arrives in Préfailles at #h#, Place de la Gare
 , SNCF station · arrives in Préfailles at #h#, Place de la Gare
+, Théâtre St-Gilles · arrives in Nantes at #h#, Pirmil
 , Théâtre St-Gilles · arrives in Préfailles at #h#, Place de la Gare
 : none within # km. Nearest: Poiskaï Sud, Les Moutiers (# km). Fish is also sold at the markets.
 : what's on, the sea, places to eat and transport in Préfailles and around, updated every morning.
@@ -124,11 +124,11 @@ Pharmacie du Prieuré
 Place de la Gare
 Place des Hirondelles · # Jun #
 Plage de Margaret
+Plage du Cormier: not enough wind # kn
 Plateau du Four buoy
 Pornic castle and harbour: “Chateau de Pornic (#)”, Ibex#,
 Pornic station is ~# km from Préfailles: get there on coach # (Théâtre St-Gilles / Terres Jarries stop) or #. Naolib tickets are valid on TER trains within Nantes Métropole. Possible replacement by coach on the morning of @J # Nov (reported by l-itineraire.com): check before you travel.
 Pornic, Théâtre St-Gilles
-Pornic, Théâtre St-Gilles →
 Promoting and safeguarding the cultural and natural heritage of the Pays de Retz
 Promoting any action or event likely to boost trade at the LE CHAUDRON shopping centre.
 Promoting contemporary art and current music in the Pays de Retz
@@ -218,7 +218,6 @@ What sells and gets built in Préfailles, from public data
 Wind, swell and water: Open-Meteo forecasts (Météo-France and European models), refreshed each time you open the page. Tides: harmonic calculation calibrated on the SHOM tide tables for Pornic. A guide only, not for navigation.
 Workshops on @J and @J, salle René Deffain
 Write to Le Petit Préf
-next: today #h–#h · Préfailles
 or VHF channel # (CROSS Étel)
 © Le Petit Préf, all rights reserved.
 “Recreational shore fishing” size gauge from the Syndicat mixte de la Baie de Bourgneuf (valid in Loire-Atlantique and Vendée), @M #, and the Loire-Atlantique Département shore-fishing fact sheet. A guide only: the official regulations are what count (town hall, Affaires maritimes in Saint-Nazaire).

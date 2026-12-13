@@ -1,19 +1,19 @@
 {
  "agenda": {
-  "e": "0ac5d5a92fa75c8e",
-  "j": "2026-12-12"
+  "e": "1822e54a2dd63a6d",
+  "j": "2026-12-13"
  },
  "cinema": {
-  "e": "8495c0b829a9234a",
-  "j": "2026-12-12"
+  "e": "ab64d88cc1947b87",
+  "j": "2026-12-13"
  },
  "marees": {
-  "e": "30edca712c53a4dc",
-  "j": "2026-12-12"
+  "e": "9673976253a1bc89",
+  "j": "2026-12-13"
  },
  "restaurants": {
-  "e": "ed7f6528e47d3752",
-  "j": "2026-12-12"
+  "e": "1e579debd5f1e937",
+  "j": "2026-12-13"
  },
  "marches": {
   "e": "a727625d67e9dd90",
@@ -24,36 +24,36 @@
   "j": "2026-12-11"
  },
  "que-faire": {
-  "e": "24f62186f84db780",
-  "j": "2026-12-12"
+  "e": "f4f9d0a038c13c2c",
+  "j": "2026-12-13"
  },
  "pornic": {
-  "e": "6e4f5dfa686f616c",
-  "j": "2026-12-12"
+  "e": "d2ecdf275d6432f9",
+  "j": "2026-12-13"
  },
  "saint-brevin": {
-  "e": "096ce51b7de67695",
-  "j": "2026-12-12"
+  "e": "ec5560dabc0f05eb",
+  "j": "2026-12-13"
  },
  "la-bernerie": {
-  "e": "ed8f1987381eb9cc",
-  "j": "2026-12-12"
+  "e": "e2e2de92928cb254",
+  "j": "2026-12-13"
  },
  "la-plaine-sur-mer": {
-  "e": "d748b4d583e7df20",
-  "j": "2026-12-10"
+  "e": "47e5f92dff4dfee5",
+  "j": "2026-12-13"
  },
  "saint-michel-chef-chef": {
-  "e": "3843973d3de824d2",
-  "j": "2026-12-12"
+  "e": "2b4c33d94d909de7",
+  "j": "2026-12-13"
  },
  "les-moutiers": {
-  "e": "e8c7cd97b29ec596",
-  "j": "2026-12-12"
+  "e": "86e6cb24089ab009",
+  "j": "2026-12-13"
  },
  "ce-week-end": {
-  "e": "338dd840ba0db8ab",
-  "j": "2026-12-12"
+  "e": "82112ce30a2b8255",
+  "j": "2026-12-13"
  },
  "evenement/2026-10-01-exposition-antho-photo-pornic": {
   "e": "ff7198bce35db032",
@@ -72,16 +72,12 @@
   "j": "2026-12-04"
  },
  "evenement/2026-11-04-echecs-moutiers": {
-  "e": "ce93f85b6e0d4415",
-  "j": "2026-12-04"
+  "e": "6757a1ec2caee71e",
+  "j": "2026-12-13"
  },
  "evenement/2026-11-07-p-tits-bouquineurs-heure-brevin": {
   "e": "57f5d0a77283519e",
   "j": "2026-12-04"
- },
- "evenement/2026-11-07-100-famille-aquajade-brevin": {
-  "e": "b91e28c56516d2ff",
-  "j": "2026-12-05"
  },
  "evenement/2026-11-17-expo-abbaye-buzay-bernerie": {
   "e": "40ae77c526700df4",
@@ -127,161 +123,17 @@
   "e": "a246a5b6055ba6e3",
   "j": "2026-12-08"
  },
- "evenement/2026-12-12-petites-traces-pornic": {
-  "e": "75529834ac0ba570",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-atelier-motricite-libre-36-chauve": {
-  "e": "52f70c469841af32",
-  "j": "2026-12-04"
- },
  "evenement/2026-12-12-marche-noel-halles-bernerie": {
-  "e": "1ad2d48ecc028f85",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-decoration-nature-st-hilaire": {
-  "e": "c1e1379adff8ec62",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-matinee-motricite-afr-chemere": {
-  "e": "f24d4e96dc552bbe",
-  "j": "2026-12-04"
+  "e": "ffbcd62322bfe7c5",
+  "j": "2026-12-13"
  },
  "evenement/2026-12-12-milo-pecherie-pere-noel-bernerie": {
-  "e": "5c4b950451743a4c",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-atelier-potager-permaculture-pornic": {
-  "e": "29c4919bc7e0195e",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-balade-anes-sentier-douaniers-pornic": {
-  "e": "abe49ec012dcc4fd",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-marche-saint-nicolas-st-viaud": {
-  "e": "47ba1828f6ec1acc",
-  "j": "2026-12-04"
+  "e": "4eaef09c04cb76a6",
+  "j": "2026-12-13"
  },
  "evenement/2026-12-12-marche-noel-eco-domaine-pornic": {
-  "e": "29bf5893c74389a4",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-conversation-anglais-plaine": {
-  "e": "c45670a53680c6c5",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-nouveaux-arrivants-plaine": {
-  "e": "3522684977aa7e49",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-sainte-barbe-prefailles": {
-  "e": "d7898ebf6893ed6c",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-peinture-figurine-ste-pazanne": {
-  "e": "094e9f1e52ce6443",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-visite-cite-medievale-pornic": {
-  "e": "1dfa4c407a9b8928",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-rendez-vous-jardin-brevin": {
-  "e": "172cd44f4c72eb7e",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-atelier-aromatherapie-pornic": {
-  "e": "16a160f42f8d2678",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-flow-creation-villeneuve": {
-  "e": "59d6da93cc7d99ea",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-atelier-couture-ste-pazanne": {
-  "e": "14c7125177925734",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-atelier-arbres-fruitiers-pornic": {
-  "e": "61ce98a155b54b90",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-marche-noel-corsept": {
-  "e": "5e3f4b83f2147d6e",
-  "j": "2026-12-10"
- },
- "evenement/2026-12-12-noel-en-retz-st-pere": {
-  "e": "982473b5ac44001b",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-sainte-barbe-brevin": {
-  "e": "fabb99110d45ca05",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-magie-noel-vue": {
-  "e": "1098c97d80ee4f7c",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-chalets-gourmands-st-viaud": {
-  "e": "2909f544acb1c428",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-mon-premier-cinema-doc-prefailles": {
-  "e": "6da55d77d713631a",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-feu-artifice-noel-bernerie": {
-  "e": "4474534259264aba",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-meslay-poche-pornic": {
-  "e": "634eab06fad1fc02",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-grand-bal-3-brevin": {
-  "e": "d2ba91d3ed451ee4",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-dinde-novembre-brevin": {
-  "e": "902934f411cc8b3d",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-match-impro-gressiere-bernerie": {
-  "e": "310f2a02dcc72fe0",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-arnaud-fradin-chaumes": {
-  "e": "2efe769e3c8f2109",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-concert-noel-fregate-pornic": {
-  "e": "21932b7a93f3075e",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-haut-les-coeurs-st-pere": {
-  "e": "01967c74586128a8",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-mon-premier-cinema-prefailles": {
-  "e": "49604d084601dc44",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-semaine-musicale-noel-pornic": {
-  "e": "7b37acd0ac8b5248",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-telethon-renversant-moutiers": {
-  "e": "3563c10e6919c6d5",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-triangle-des-bernes-ste-pazanne": {
-  "e": "917324e759d4cac2",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-12-tournoi-noel-bad-retz-villeneuve": {
-  "e": "0d88416bb223f631",
-  "j": "2026-12-04"
+  "e": "bd5a180853860970",
+  "j": "2026-12-13"
  },
  "evenement/2026-12-13-jeu-vitrines-noel-bernerie": {
   "e": "88d64e784060692e",
@@ -1544,20 +1396,20 @@
   "j": "2026-12-04"
  },
  "marees/la-plaine-sur-mer": {
-  "e": "474ebf3a4253141e",
-  "j": "2026-12-12"
+  "e": "32e00a18fa2cc8ae",
+  "j": "2026-12-13"
  },
  "marees/pornic": {
-  "e": "5acb0a77768dc6bb",
-  "j": "2026-12-12"
+  "e": "db37b809ef111bc3",
+  "j": "2026-12-13"
  },
  "marees/la-bernerie": {
-  "e": "69a06bfee50044fc",
-  "j": "2026-12-12"
+  "e": "4443c83d8097493d",
+  "j": "2026-12-13"
  },
  "marees/les-moutiers": {
-  "e": "18b18467b7e4d399",
-  "j": "2026-12-12"
+  "e": "438b3ebbe35f46e0",
+  "j": "2026-12-13"
  },
  "evenement/2026-12-04-petite-foret-pere-noel-prefailles": {
   "e": "21e78dee39b55ee4",
@@ -1751,10 +1603,6 @@
   "e": "8bcc8d768fae93da",
   "j": "2026-12-08"
  },
- "evenement/2026-12-12-noel-ecole-ste-bernadette-st-michel": {
-  "e": "f0646ee4d9436db4",
-  "j": "2026-12-09"
- },
  "evenement/2026-12-19-agglo-mobile-moutiers": {
   "e": "abd7280f1a7e901d",
   "j": "2026-12-12"
@@ -1812,8 +1660,8 @@
   "j": "2026-12-10"
  },
  "evenement/2026-12-12-expo-axb-paimboeuf": {
-  "e": "bfbed66b05daa5de",
-  "j": "2026-12-10"
+  "e": "446b9396430a543f",
+  "j": "2026-12-13"
  },
  "evenement/2026-12-16-emission-tele-abris-jade-brevin": {
   "e": "a9fa4a92df050348",
@@ -1946,5 +1794,13 @@
  "evenement/2027-02-10-cinefilou-chenille-brevin": {
   "e": "f7f35c03c4c45e3f",
   "j": "2026-12-12"
+ },
+ "evenement/2026-12-18-stages-couture-st-pere": {
+  "e": "9526b0e85e4f9d4d",
+  "j": "2026-12-13"
+ },
+ "evenement/2027-01-22-soiree-fitness-st-michel": {
+  "e": "38b16644cb8d08fd",
+  "j": "2026-12-13"
  }
 }
