@@ -1633,6 +1633,7 @@ button.cal-lnk{background:none;border:0;padding:0;font:inherit;font-size:14px;fo
 .film-acts .ba-lnk{margin-top:0}.film-acts{margin-top:4px}.cal-pick>summary.ba-lnk{min-height:40px}
 .film-acts{flex-wrap:wrap}
 .film-acts{column-gap:10px}.film-acts .ba-lnk{gap:4px}.film-acts .cal-pick>summary .chev,.film-acts .cal-pick>summary svg+svg{margin-left:0}
+.film-acts .sh-ic{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:auto;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);padding:0;cursor:pointer;flex:none}.film-acts .sh-ic svg{width:17px;height:17px}.film-acts .sh-ic:active{background:var(--accent-soft,#e6eef5)}
 .times .ics-t{min-height:36px;padding:2px 9px;font-size:15px;min-width:0}.times .t-h{display:flex;flex-wrap:wrap;gap:6px}
 
 .ac-hint{margin:14px 2px 0;color:var(--muted);font-size:15px}
