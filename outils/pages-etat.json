@@ -1802,5 +1802,237 @@
  "evenement/2027-01-22-soiree-fitness-st-michel": {
   "e": "38b16644cb8d08fd",
   "j": "2026-12-13"
+ },
+ "cinema/asterix-le-royaume-de-nubie": {
+  "e": "c7db9ec92d19906d",
+  "j": "2026-12-13"
+ },
+ "cinema/billie-a-la-croisee-des-mondes": {
+  "e": "cb30bca7acfc0b1a",
+  "j": "2026-12-13"
+ },
+ "cinema/camembert": {
+  "e": "07b1b189b54cdd27",
+  "j": "2026-12-13"
+ },
+ "cinema/changer-l-eau-des-fleurs": {
+  "e": "1757472340a13b56",
+  "j": "2026-12-13"
+ },
+ "cinema/hunger-games-lever-de-soleil-sur-la-moisson": {
+  "e": "e62d055ccf706c71",
+  "j": "2026-12-13"
+ },
+ "cinema/il-faut-bruler-maman": {
+  "e": "df095bf5d869cbeb",
+  "j": "2026-12-13"
+ },
+ "cinema/jupiter": {
+  "e": "4973eeac55f6fd26",
+  "j": "2026-12-13"
+ },
+ "cinema/paper-tiger": {
+  "e": "6f4181c4e561c78d",
+  "j": "2026-12-13"
+ },
+ "cinema/claude": {
+  "e": "1752a290a898daec",
+  "j": "2026-12-13"
+ },
+ "cinema/comment-braquer-une-banque": {
+  "e": "c71544fa5bda08c6",
+  "j": "2026-12-13"
+ },
+ "cinema/le-noel-d-ernest-et-celestine": {
+  "e": "85d43f466c71b165",
+  "j": "2026-12-13"
+ },
+ "cinema/mort-a-venise": {
+  "e": "e42b88be1dccde4e",
+  "j": "2026-12-13"
+ },
+ "cinema/le-lac-des-cygnes-opera-de-paris": {
+  "e": "62ff149a3cae4c11",
+  "j": "2026-12-13"
+ },
+ "cinema/scrooge": {
+  "e": "f439b4f5cd4245e0",
+  "j": "2026-12-13"
+ },
+ "cinema/ce-qui-nous-mene-a-toi": {
+  "e": "9b68eb23ef23b652",
+  "j": "2026-12-13"
+ },
+ "cinema/le-comte-de-monte-cristo": {
+  "e": "e025fb47ccee175a",
+  "j": "2026-12-13"
+ },
+ "cinema/congo-boy": {
+  "e": "a738b1d59de8a9de",
+  "j": "2026-12-13"
+ },
+ "cinema/merci-d-etre-venu": {
+  "e": "b09b2dfd02c3bc12",
+  "j": "2026-12-13"
+ },
+ "cinema/un-bon-petit-soldat": {
+  "e": "8a62b67821d24e5b",
+  "j": "2026-12-13"
+ },
+ "cinema/fais-moi-un-signe": {
+  "e": "83b4cae80bacff8e",
+  "j": "2026-12-13"
+ },
+ "cinema/malika": {
+  "e": "62271adbc0c647e8",
+  "j": "2026-12-13"
+ },
+ "cinema/un-bon-patron": {
+  "e": "27708a5865f43bbe",
+  "j": "2026-12-13"
+ },
+ "cinema/l-age-d-or": {
+  "e": "39b6ddf125cc6ab0",
+  "j": "2026-12-13"
+ },
+ "cinema/gabin": {
+  "e": "4b7c41737c5d0cdc",
+  "j": "2026-12-13"
+ },
+ "cinema/casse-noisette-the-royal-ballet": {
+  "e": "49c68bb5e98b89bb",
+  "j": "2026-12-13"
+ },
+ "cinema/dune-troisieme-partie": {
+  "e": "2436e6f9e81e344c",
+  "j": "2026-12-13"
+ },
+ "cinema/avengers-doomsday": {
+  "e": "cc73e9b9e91b8988",
+  "j": "2026-12-13"
+ },
+ "cinema/demain-je-tombe-amoureux": {
+  "e": "443a63eae39d1933",
+  "j": "2026-12-13"
+ },
+ "cinema/si-tu-tends-l-oreille": {
+  "e": "6f7274ca992296a8",
+  "j": "2026-12-13"
+ },
+ "cinema/ulya": {
+  "e": "6eb6d54642a14ca7",
+  "j": "2026-12-13"
+ },
+ "cinema/mon-fils-president": {
+  "e": "66e1397260e49978",
+  "j": "2026-12-13"
+ },
+ "cinema/la-bataille-de-gaulle-partie-1-l-age-de-fer": {
+  "e": "10d6af4d90698795",
+  "j": "2026-12-13"
+ },
+ "cinema/15-18": {
+  "e": "fef8034111c950a1",
+  "j": "2026-12-13"
+ },
+ "cinema/wild-horse-nine": {
+  "e": "b3bb66087ddaca93",
+  "j": "2026-12-13"
+ },
+ "cinema/moulin": {
+  "e": "a5658555c0b2cc86",
+  "j": "2026-12-13"
+ },
+ "cinema/senegal-du-sol-au-ciel": {
+  "e": "7966cbe8be0d12c9",
+  "j": "2026-12-13"
+ },
+ "cinema/petits-contes-sous-la-neige": {
+  "e": "5f148793ef952f24",
+  "j": "2026-12-13"
+ },
+ "cinema/club-kid": {
+  "e": "597d69a2949ff313",
+  "j": "2026-12-13"
+ },
+ "cinema/la-bataille-de-gaulle-partie-2-j-ecris-ton-nom": {
+  "e": "6d1c6a1ffdf27885",
+  "j": "2026-12-13"
+ },
+ "cinema/le-pole-express": {
+  "e": "f5f5c33f1c37ccf8",
+  "j": "2026-12-13"
+ },
+ "cinema/la-pampa": {
+  "e": "ab01b21956a67941",
+  "j": "2026-12-13"
+ },
+ "cinema/paprika": {
+  "e": "0622c61ba46efcc5",
+  "j": "2026-12-13"
+ },
+ "cinema/ma-toute-petite-ecole": {
+  "e": "a988d7fc0c2ae80b",
+  "j": "2026-12-13"
+ },
+ "cinema/karma": {
+  "e": "0484b887f1300a99",
+  "j": "2026-12-13"
+ },
+ "cinema/dernier-coup-de-chapeau-pour-capelito": {
+  "e": "3dcca4fec999767c",
+  "j": "2026-12-13"
+ },
+ "cinema/les-braves-coward": {
+  "e": "875fe61b268bceca",
+  "j": "2026-12-13"
+ },
+ "cinema/un-peu-avant-minuit": {
+  "e": "a0d8796126f5356b",
+  "j": "2026-12-13"
+ },
+ "cinema/le-merveilleux-hiver-de-tom-le-chat": {
+  "e": "78713060786836f1",
+  "j": "2026-12-13"
+ },
+ "cinema/les-miserables": {
+  "e": "d4b449027a1bcec3",
+  "j": "2026-12-13"
+ },
+ "cinema/le-mystere-lucy-lost": {
+  "e": "7bc186211155bb76",
+  "j": "2026-12-13"
+ },
+ "cinema/fatherland": {
+  "e": "d94d5fb0e2fb62b5",
+  "j": "2026-12-13"
+ },
+ "cinema/forty-love": {
+  "e": "e0838438bd45df58",
+  "j": "2026-12-13"
+ },
+ "cinema/le-gruffalo": {
+  "e": "628ae37d3f858c69",
+  "j": "2026-12-13"
+ },
+ "cinema/l-affaire-marie-claire": {
+  "e": "bbcf0b6b619d1ccc",
+  "j": "2026-12-13"
+ },
+ "cinema/kill-bill-the-whole-bloody-affair": {
+  "e": "2502e35d2a577bd2",
+  "j": "2026-12-13"
+ },
+ "cinema/la-gradiva": {
+  "e": "2687d48deec1acc4",
+  "j": "2026-12-13"
+ },
+ "cinema/edward-aux-mains-d-argent": {
+  "e": "71b959033c37a8ec",
+  "j": "2026-12-13"
+ },
+ "cinema/panique-a-noel": {
+  "e": "8ee1b947170e1839",
+  "j": "2026-12-13"
  }
 }

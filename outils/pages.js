@@ -34,7 +34,7 @@ function page(o) {
   var ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: o.h1, url: url, description: o.desc, inLanguage: 'fr', dateModified: et.j, isPartOf: { '@type': 'WebSite', name: 'Le Petit Préf', url: SITE + '/' } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Le Petit Préf', item: SITE + '/' }, ].concat(o.parent ? [{ '@type': 'ListItem', position: 2, name: o.parent[1], item: SITE + '/' + o.parent[0] + '/' }, { '@type': 'ListItem', position: 3, name: o.h1, item: url }] : [{ '@type': 'ListItem', position: 2, name: o.h1, item: url }]) }].concat(o.ld || []);
   var html = '<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     '<title>' + esc(o.titre) + '</title>\n<meta name="description" content="' + esc(o.desc) + '">\n<link rel="canonical" href="' + url + '">\n' +
-    '<meta property="article:modified_time" content="' + et.j + '">\n<meta property="og:title" content="' + esc(o.titre) + '">\n<meta property="og:description" content="' + esc(o.desc) + '">\n<meta property="og:url" content="' + url + '">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Le Petit Préf">\n<meta property="og:image" content="' + SITE + '/images/partage.jpg?v=5">\n' +
+    '<meta property="article:modified_time" content="' + et.j + '">\n<meta property="og:title" content="' + esc(o.titre) + '">\n<meta property="og:description" content="' + esc(o.desc) + '">\n<meta property="og:url" content="' + url + '">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Le Petit Préf">\n<meta property="og:image" content="' + esc(o.image || SITE + '/images/partage.jpg?v=5') + '">\n' + (o.tete || '') +
     '<meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#121317" media="(prefers-color-scheme: dark)">\n<link rel="icon" href="/icons/icon-192.png" type="image/png">\n<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">\n' +
     '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">\n' +
     '<style>' + CSS + '</style>\n' + ld.map(function (x) { return '<script type="application/ld+json">' + JSON.stringify(x).replace(/</g, '\\u003c') + '</script>'; }).join('\n') + '\n</head>\n<body>\n' +
@@ -154,6 +154,32 @@ page({ chemin: 'cinema', titre: 'Cinéma Préfailles, Pornic, Saint-Brevin : sé
   desc: 'Les séances des cinémas L\'Atlantique de Préfailles, Ciné Toiles de Retz et Saint-Joseph à Pornic, et Cinéjade à Saint-Brevin : films, horaires, VF et VOST.',
   intro: 'Les horaires des quatre cinémas autour de Préfailles : L\'Atlantique (Préfailles), Ciné Toiles de Retz et Saint-Joseph (Pornic), Cinéjade (Saint-Brevin-les-Pins), repris chaque matin des programmes des salles.',
   corps: corpsCi || '<p>Pas de séance publiée pour les prochains jours.</p>', app: '#cine', bouton: 'Voir les séances dans l\'app' });
+
+// ---------- Une page par film à l'affiche (/cinema/<film>/) : c'est le lien du bouton « Partager » du ciné ----------
+// L'aperçu (WhatsApp, SMS…) montre l'affiche du film ; ?j=AAAA-MM-JJ renvoie la personne qui touche le lien vers le ciné de l'app ce jour-là.
+// Même calcul du nom de dossier que slugFilm() dans app.js.
+var slugFilm = function (t) { return String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80); };
+var AFF = {}, BA = {}; try { AFF = J('donnees/affiches.json'); } catch (x) {} try { BA = J('donnees/bandes-annonces.json'); } catch (x) {}
+var FILM_PAGES = [];
+Array.from(new Set(CI.map(function (c) { return c.film; }))).forEach(function (f) {
+  var sl = slugFilm(f); if (!sl || FILM_PAGES.indexOf(sl) >= 0) return;
+  var S = CI.filter(function (c) { return c.film === f; }).sort(function (a, b) { return a.date.localeCompare(b.date) || a.cinema.localeCompare(b.cinema); });
+  var a = AFF[f], img = a && /^https:\/\/fr\.web\.img\d\.acsta\.net\/c_310_420\/[\w\/.-]+\.jpg$/.test(a) ? a.replace('/c_310_420/', '/') : '';
+  var ba = BA[f] && /^https:\/\/www\.allocine\.fr\/video\/player_gen_cmedia=\d+&cfilm=\d+\.html$/.test(BA[f]) ? BA[f] : '';
+  var x = S[0], salles = Array.from(new Set(S.map(function (c) { return nomCine(c.cinema); })));
+  var corps = (img ? '<p><img src="' + esc(img) + '" alt="Affiche du film ' + esc(f) + '" width="200" style="max-width:50%;height:auto;border-radius:8px;border:1px solid var(--line)" loading="lazy"></p>\n' : '') +
+    '<p class="intro">' + esc([x.genre, x.version].filter(Boolean).join(' · ')) + (ba ? ' · <a href="' + esc(ba) + '" rel="nofollow noopener">Bande-annonce (Allociné) ↗</a>' : '') + '</p>\n' +
+    Array.from(new Set(S.map(function (c) { return c.date; }))).map(function (j) {
+      return '<h2>' + esc(cap(jourL(j))) + '</h2>\n<ul class="liste">' + S.filter(function (c) { return c.date === j; }).map(function (c) { return '<li><b>' + esc((c.times || []).join(', ')) + '</b><small>' + esc([nomCine(c.cinema), c.version].filter(Boolean).join(' · ')) + '</small></li>'; }).join('') + '</ul>'; }).join('\n') +
+    '\n<p class="intro">Horaires repris des programmes des salles ; en cas de doute, vérifiez auprès du cinéma.</p>\n<p><a href="/cinema/">Tous les films de la semaine</a></p>';
+  var desc = (f + ' au cinéma près de Préfailles : ' + salles.join(', ') + '. Prochaine séance ' + jourL(x.date) + ' à ' + (x.times || [])[0] + '.').slice(0, 300);
+  page({ chemin: 'cinema/' + sl, cle: 'film', parent: ['cinema', 'Cinéma'], titre: f + ' · au cinéma près de Préfailles', h1: f, image: img,
+    tete: '<script>(function(){var m=/[?&]j=(\\d{4}-\\d\\d-\\d\\d)/.exec(location.search);if(m)location.replace("/"+(/[?&]via=partage/.test(location.search)?"?via=partage":"")+"#cine-"+m[1]);})();</script>\n',
+    desc: desc, intro: 'Les séances de ' + esc(f) + ' dans les cinémas autour de Préfailles.', corps: corps, app: '#cine-' + x.date, bouton: 'Voir les séances dans l\'app' });
+  FILM_PAGES.push(sl);
+});
+// films qui ne passent plus : on retire leur page
+(function () { var d = path.join(R, 'cinema'); fs.readdirSync(d, { withFileTypes: true }).forEach(function (e) { if (e.isDirectory() && FILM_PAGES.indexOf(e.name) < 0) { fs.rmSync(path.join(d, e.name), { recursive: true, force: true }); delete ETAT['cinema/' + e.name]; } }); })();
 
 // ---------- Marées : Préfailles (/marees/) et une page par commune proche (/marees/<commune>/) ----------
 // Calcul harmonique pour le port de Pornic (SHOM) : valable à quelques minutes près sur cette côte. Pas de page pour Saint-Brevin (estuaire de la Loire : heures différentes).
@@ -301,4 +327,4 @@ var sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.site
   PAGES.map(function (p) { return '<url><loc>' + SITE + '/' + p + '/</loc><lastmod>' + ETAT[p].j + '</lastmod></url>'; }).join('\n') + '\n</urlset>\n';
 fs.writeFileSync(path.join(R, 'sitemap.xml'), sm);
 fs.writeFileSync(ETATF, JSON.stringify(ETAT, null, 1));
-console.log('OK · pages :', PAGES.filter(function (p) { return p.indexOf('evenement/') < 0; }).join(', '), '· pages événement', EV_PAGES.length, '· événements', EV.length, '· séances', CI.length, '· restos', RESTOS.length, '· marchés', MARCHES.length, '· plages', PLAGES.length);
+console.log('OK · pages :', PAGES.filter(function (p) { return p.indexOf('evenement/') < 0 && p.indexOf('cinema/') < 0; }).join(', '), '· pages événement', EV_PAGES.length, '· pages film', FILM_PAGES.length, '· événements', EV.length, '· séances', CI.length, '· restos', RESTOS.length, '· marchés', MARCHES.length, '· plages', PLAGES.length);
