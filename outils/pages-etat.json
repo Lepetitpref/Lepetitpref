@@ -1,19 +1,19 @@
 {
  "agenda": {
-  "e": "1822e54a2dd63a6d",
-  "j": "2026-12-13"
+  "e": "cdc5f61038183c04",
+  "j": "2026-12-14"
  },
  "cinema": {
-  "e": "ab64d88cc1947b87",
-  "j": "2026-12-13"
+  "e": "fad53ea6530d3b1a",
+  "j": "2026-12-14"
  },
  "marees": {
-  "e": "9673976253a1bc89",
-  "j": "2026-12-13"
+  "e": "65bf29504523ca2b",
+  "j": "2026-12-14"
  },
  "restaurants": {
-  "e": "1e579debd5f1e937",
-  "j": "2026-12-13"
+  "e": "f60c3fb37bd746ca",
+  "j": "2026-12-14"
  },
  "marches": {
   "e": "a727625d67e9dd90",
@@ -24,36 +24,36 @@
   "j": "2026-12-11"
  },
  "que-faire": {
-  "e": "f4f9d0a038c13c2c",
-  "j": "2026-12-13"
+  "e": "5d3b2a968f7bee93",
+  "j": "2026-12-14"
  },
  "pornic": {
-  "e": "d2ecdf275d6432f9",
-  "j": "2026-12-13"
+  "e": "b8f46c332db670d6",
+  "j": "2026-12-14"
  },
  "saint-brevin": {
-  "e": "ec5560dabc0f05eb",
-  "j": "2026-12-13"
+  "e": "dd14246b1ef5006b",
+  "j": "2026-12-14"
  },
  "la-bernerie": {
-  "e": "e2e2de92928cb254",
-  "j": "2026-12-13"
+  "e": "0ba97f410c7eb409",
+  "j": "2026-12-14"
  },
  "la-plaine-sur-mer": {
   "e": "47e5f92dff4dfee5",
   "j": "2026-12-13"
  },
  "saint-michel-chef-chef": {
-  "e": "2b4c33d94d909de7",
-  "j": "2026-12-13"
+  "e": "1065104fa934703f",
+  "j": "2026-12-14"
  },
  "les-moutiers": {
-  "e": "86e6cb24089ab009",
-  "j": "2026-12-13"
+  "e": "4ab9b2525d47a8d0",
+  "j": "2026-12-14"
  },
  "ce-week-end": {
-  "e": "82112ce30a2b8255",
-  "j": "2026-12-13"
+  "e": "7a9d03feb460cd5b",
+  "j": "2026-12-14"
  },
  "evenement/2026-10-01-exposition-antho-photo-pornic": {
   "e": "ff7198bce35db032",
@@ -119,93 +119,9 @@
   "e": "085ed29678b233a3",
   "j": "2026-12-07"
  },
- "evenement/2026-12-07-expo-art-moutiers": {
-  "e": "a246a5b6055ba6e3",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-12-marche-noel-halles-bernerie": {
-  "e": "ffbcd62322bfe7c5",
-  "j": "2026-12-13"
- },
- "evenement/2026-12-12-milo-pecherie-pere-noel-bernerie": {
-  "e": "4eaef09c04cb76a6",
-  "j": "2026-12-13"
- },
- "evenement/2026-12-12-marche-noel-eco-domaine-pornic": {
-  "e": "bd5a180853860970",
-  "j": "2026-12-13"
- },
  "evenement/2026-12-13-jeu-vitrines-noel-bernerie": {
-  "e": "88d64e784060692e",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-vehicules-anciens-brevin": {
-  "e": "b4292930e3502e39",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-marche-noel-corsept": {
-  "e": "6c94749c1678cf72",
-  "j": "2026-12-10"
- },
- "evenement/2026-12-13-noel-en-retz-st-pere": {
-  "e": "b4e88115d03ab1fc",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-telethon-foot-bernerie": {
-  "e": "664efa90fa9f1a6d",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-belote-eab-chaumes": {
-  "e": "5c853ae89ad4df2d",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-dansant-rolland-brevin": {
-  "e": "6c9275abf8944156",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-impro-retzplicants-st-michel": {
-  "e": "541a9ca962f90c9a",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-bricolage-noel-mpt-st-pere": {
-  "e": "fd08eaa8816d2cb3",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-atelier-modelisme-brevin": {
-  "e": "d115768c8564ab84",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-concert-noel-fregate-st-pere": {
-  "e": "f7676c6973f6b2dd",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-dinde-novembre-brevin": {
-  "e": "5fc5c0c7245f4c92",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-blind-test-villa-cosare-bernerie": {
-  "e": "ba0ac2fc88cc52da",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-meslay-poche-pornic": {
-  "e": "9ffe692dd084cb78",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-chalets-gourmands-st-viaud": {
-  "e": "e259524f293ef191",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-concert-noel-bernerie": {
-  "e": "805e03bd84805fcb",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-mon-premier-cinema-prefailles": {
-  "e": "32794b62dbac763c",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-13-vide-grenier-secours-catholique-pornic": {
-  "e": "d7b50b37ba7be881",
-  "j": "2026-12-04"
+  "e": "ddb80ba959388611",
+  "j": "2026-12-14"
  },
  "evenement/2026-12-14-vada-pause-cafe-plaine": {
   "e": "77a18027844d40d7",
@@ -1100,8 +1016,8 @@
   "j": "2026-12-10"
  },
  "evenement/2027-01-09-belote-chaumes": {
-  "e": "3b8d488dba4bf1d3",
-  "j": "2026-12-10"
+  "e": "46dd1f824959aaae",
+  "j": "2026-12-14"
  },
  "evenement/2027-01-09-match-impro-retzplicants-pornic": {
   "e": "3b83e1e5eea5dc2c",
@@ -1396,20 +1312,20 @@
   "j": "2026-12-04"
  },
  "marees/la-plaine-sur-mer": {
-  "e": "32e00a18fa2cc8ae",
-  "j": "2026-12-13"
+  "e": "db89bd6cb9742dc8",
+  "j": "2026-12-14"
  },
  "marees/pornic": {
-  "e": "db37b809ef111bc3",
-  "j": "2026-12-13"
+  "e": "64fd1fd0f73a2d9e",
+  "j": "2026-12-14"
  },
  "marees/la-bernerie": {
-  "e": "4443c83d8097493d",
-  "j": "2026-12-13"
+  "e": "0737fc6b0cf1393c",
+  "j": "2026-12-14"
  },
  "marees/les-moutiers": {
-  "e": "438b3ebbe35f46e0",
-  "j": "2026-12-13"
+  "e": "a106618f21c1e1c9",
+  "j": "2026-12-14"
  },
  "evenement/2026-12-04-petite-foret-pere-noel-prefailles": {
   "e": "21e78dee39b55ee4",
@@ -1547,14 +1463,6 @@
   "e": "c3db04ada6f0f3ff",
   "j": "2026-12-09"
  },
- "evenement/2026-12-13-journee-noel-joa-brevin": {
-  "e": "c9f346ea4547e3f8",
-  "j": "2026-12-08"
- },
- "evenement/2026-12-13-inauguration-sapins-moutiers": {
-  "e": "a9c7a50ce9486228",
-  "j": "2026-12-08"
- },
  "evenement/2026-12-17-soiree-noel-chope-pornic": {
   "e": "64c3dd8a84da16f9",
   "j": "2026-12-08"
@@ -1660,8 +1568,8 @@
   "j": "2026-12-10"
  },
  "evenement/2026-12-12-expo-axb-paimboeuf": {
-  "e": "446b9396430a543f",
-  "j": "2026-12-13"
+  "e": "b1699bbec47a88e4",
+  "j": "2026-12-14"
  },
  "evenement/2026-12-16-emission-tele-abris-jade-brevin": {
   "e": "a9fa4a92df050348",
@@ -1804,68 +1712,52 @@
   "j": "2026-12-13"
  },
  "cinema/asterix-le-royaume-de-nubie": {
-  "e": "c7db9ec92d19906d",
-  "j": "2026-12-13"
+  "e": "ac9b649e47b7be66",
+  "j": "2026-12-14"
  },
  "cinema/billie-a-la-croisee-des-mondes": {
-  "e": "cb30bca7acfc0b1a",
-  "j": "2026-12-13"
+  "e": "aebf4d7eb56b9bcc",
+  "j": "2026-12-14"
  },
  "cinema/camembert": {
-  "e": "07b1b189b54cdd27",
-  "j": "2026-12-13"
+  "e": "b9e3b67dfc0bbd1d",
+  "j": "2026-12-14"
  },
  "cinema/changer-l-eau-des-fleurs": {
-  "e": "1757472340a13b56",
-  "j": "2026-12-13"
+  "e": "1faa672e7efe13af",
+  "j": "2026-12-14"
  },
  "cinema/hunger-games-lever-de-soleil-sur-la-moisson": {
-  "e": "e62d055ccf706c71",
-  "j": "2026-12-13"
+  "e": "ed7f8b5561a01c29",
+  "j": "2026-12-14"
  },
  "cinema/il-faut-bruler-maman": {
-  "e": "df095bf5d869cbeb",
-  "j": "2026-12-13"
+  "e": "3e12d2ae2383f71c",
+  "j": "2026-12-14"
  },
  "cinema/jupiter": {
-  "e": "4973eeac55f6fd26",
-  "j": "2026-12-13"
+  "e": "28982ac08339d4fe",
+  "j": "2026-12-14"
  },
  "cinema/paper-tiger": {
-  "e": "6f4181c4e561c78d",
-  "j": "2026-12-13"
+  "e": "59556fdb86999ff2",
+  "j": "2026-12-14"
  },
  "cinema/claude": {
-  "e": "1752a290a898daec",
-  "j": "2026-12-13"
+  "e": "6fce534bf9654b12",
+  "j": "2026-12-14"
  },
  "cinema/comment-braquer-une-banque": {
-  "e": "c71544fa5bda08c6",
-  "j": "2026-12-13"
+  "e": "23aad4d03a915ad6",
+  "j": "2026-12-14"
  },
  "cinema/le-noel-d-ernest-et-celestine": {
-  "e": "85d43f466c71b165",
-  "j": "2026-12-13"
- },
- "cinema/mort-a-venise": {
-  "e": "e42b88be1dccde4e",
-  "j": "2026-12-13"
- },
- "cinema/le-lac-des-cygnes-opera-de-paris": {
-  "e": "62ff149a3cae4c11",
-  "j": "2026-12-13"
+  "e": "d53e52a95c62ab24",
+  "j": "2026-12-14"
  },
  "cinema/scrooge": {
-  "e": "f439b4f5cd4245e0",
-  "j": "2026-12-13"
- },
- "cinema/ce-qui-nous-mene-a-toi": {
-  "e": "9b68eb23ef23b652",
-  "j": "2026-12-13"
- },
- "cinema/le-comte-de-monte-cristo": {
-  "e": "e025fb47ccee175a",
-  "j": "2026-12-13"
+  "e": "fd32aa3bcd15e781",
+  "j": "2026-12-14"
  },
  "cinema/congo-boy": {
   "e": "a738b1d59de8a9de",
@@ -1876,12 +1768,12 @@
   "j": "2026-12-13"
  },
  "cinema/un-bon-petit-soldat": {
-  "e": "8a62b67821d24e5b",
-  "j": "2026-12-13"
+  "e": "aabf08bda7a60d1b",
+  "j": "2026-12-14"
  },
  "cinema/fais-moi-un-signe": {
-  "e": "83b4cae80bacff8e",
-  "j": "2026-12-13"
+  "e": "7e1431e4857dd772",
+  "j": "2026-12-14"
  },
  "cinema/malika": {
   "e": "62271adbc0c647e8",
@@ -1908,8 +1800,8 @@
   "j": "2026-12-13"
  },
  "cinema/avengers-doomsday": {
-  "e": "cc73e9b9e91b8988",
-  "j": "2026-12-13"
+  "e": "1d4a7510add53529",
+  "j": "2026-12-14"
  },
  "cinema/demain-je-tombe-amoureux": {
   "e": "443a63eae39d1933",
@@ -1984,12 +1876,12 @@
   "j": "2026-12-13"
  },
  "cinema/les-braves-coward": {
-  "e": "875fe61b268bceca",
-  "j": "2026-12-13"
+  "e": "683d176ee8eeff3d",
+  "j": "2026-12-14"
  },
  "cinema/un-peu-avant-minuit": {
-  "e": "a0d8796126f5356b",
-  "j": "2026-12-13"
+  "e": "8920fbb73ed447f0",
+  "j": "2026-12-14"
  },
  "cinema/le-merveilleux-hiver-de-tom-le-chat": {
   "e": "78713060786836f1",
@@ -2034,5 +1926,53 @@
  "cinema/panique-a-noel": {
   "e": "8ee1b947170e1839",
   "j": "2026-12-13"
+ },
+ "evenement/2027-01-14-cine-clic-mariage-orange-st-michel": {
+  "e": "0b392809702e4c0e",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-11-cine-clic-avis-tempete-st-michel": {
+  "e": "eb935128467cf858",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-reunion-quartier-moutiers": {
+  "e": "c5b11aa1effd021e",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-mambo-latino-canotier-brevin": {
+  "e": "b404f0b9cc73469e",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-fais-pas-ta-cocotte-chauve": {
+  "e": "4bf65d579bf2daf3",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-concert-if-villeneuve": {
+  "e": "23f076533953f8dd",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-concertino-bernold-rossfelder-pornic": {
+  "e": "c0e754f5a0bb7e24",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-fiskal-pornic": {
+  "e": "2c3666fa5597c7e2",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-poisoners-st-pere": {
+  "e": "98547bf7a1529957",
+  "j": "2026-12-14"
+ },
+ "evenement/2027-02-12-vie-parisienne-treteaux-pornic": {
+  "e": "425366ea1651cc3c",
+  "j": "2026-12-14"
+ },
+ "cinema/leo-le-chant-des-oceans": {
+  "e": "f2398a014851149b",
+  "j": "2026-12-14"
+ },
+ "cinema/les-ours-gloutons-au-pole-nord": {
+  "e": "f4233b22fef4fc1a",
+  "j": "2026-12-14"
  }
 }

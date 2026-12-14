@@ -1,315 +1,5 @@
 [
  {
-  "id": "2026-12-13-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-13",
-  "times": [
-   "10h45",
-   "13h30",
-   "16h05"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-13-toiles-de-retz-billie-a-la-croisee-des-mondes",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-13",
-  "times": [
-   "10h30",
-   "13h50",
-   "18h10"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-13-toiles-de-retz-camembert",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Camembert",
-  "date": "2026-12-13",
-  "times": [
-   "16h50"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-13-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-13",
-  "times": [
-   "15h35",
-   "18h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-13",
-  "times": [
-   "13h35"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-13-toiles-de-retz-il-faut-bruler-maman",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-13",
-  "times": [
-   "21h15"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-13-toiles-de-retz-jupiter",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Jupiter",
-  "date": "2026-12-13",
-  "times": [
-   "18h55",
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-toiles-de-retz-paper-tiger",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-12-13",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-13",
-  "times": [
-   "11h15",
-   "13h50",
-   "16h05"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-13-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-13",
-  "times": [
-   "13h50",
-   "18h30"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-13-cinejade-camembert",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Camembert",
-  "date": "2026-12-13",
-  "times": [
-   "20h45"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-13",
-  "times": [
-   "15h50",
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-13",
-  "times": [
-   "15h35"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-comment-braquer-une-banque",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Comment braquer une banque",
-  "date": "2026-12-13",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Action, Thriller, Policier",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-13",
-  "times": [
-   "17h30"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-il-faut-bruler-maman",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-13",
-  "times": [
-   "13h50"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-jupiter",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jupiter",
-  "date": "2026-12-13",
-  "times": [
-   "20h45"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-cinejade-le-noel-d-ernest-et-celestine",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Le Noël d'Ernest et Célestine",
-  "date": "2026-12-13",
-  "times": [
-   "11h15"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure",
-  "kids": true
- },
- {
-  "id": "2026-12-13-cinejade-paper-tiger",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Paper Tiger",
-  "date": "2026-12-13",
-  "times": [
-   "11h15"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-jeanne-darc-mort-a-venise",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Mort à Venise",
-  "date": "2026-12-13",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-saint-joseph-le-lac-des-cygnes-opera-de-paris",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Le lac des cygnes (Opéra de Paris)",
-  "date": "2026-12-13",
-  "times": [
-   "16h"
-  ],
-  "version": "VF",
-  "genre": "Ballet",
-  "kids": false
- },
- {
-  "id": "2026-12-13-saint-joseph-scrooge",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Scrooge",
-  "date": "2026-12-13",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Fantastique, Drame, Aventure",
-  "kids": false
- },
- {
-  "id": "2026-12-13-saint-michel-ce-qui-nous-mene-a-toi",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Ce qui nous mène à toi",
-  "date": "2026-12-13",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-13-saint-michel-il-faut-bruler-maman",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-13",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-13-atlantique-le-comte-de-monte-cristo",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Le Comte de Monte-Cristo",
-  "date": "2026-12-13",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Historique",
-  "kids": false
- },
- {
   "id": "2026-12-14-toiles-de-retz-camembert",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Camembert",
@@ -1878,6 +1568,18 @@
   "kids": false
  },
  {
+  "id": "2026-12-22-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-22",
+  "times": [
+   "20h25"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
   "id": "2026-12-22-cinejade-asterix-le-royaume-de-nubie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -2578,6 +2280,18 @@
   "kids": false
  },
  {
+  "id": "2026-12-29-saint-michel-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-29",
+  "times": [
+   "15h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
   "id": "2026-12-29-saint-michel-jupiter",
   "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
   "film": "Jupiter",
@@ -2696,5 +2410,209 @@
   "version": "VF",
   "genre": "Animation, Famille, Aventure · dès 6 ans",
   "kids": true
+ },
+ {
+  "id": "2027-01-01-saint-michel-les-braves-coward",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Les Braves (Coward)",
+  "date": "2027-01-01",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame, Historique, Romance",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-atlantique-claude",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Claude",
+  "date": "2027-01-01",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-jeanne-darc-il-faut-bruler-maman",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Il faut brûler Maman",
+  "date": "2027-01-02",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-saint-michel-leo-le-chant-des-oceans",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Léo, le chant des océans",
+  "date": "2027-01-02",
+  "times": [
+   "15h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille",
+  "kids": true
+ },
+ {
+  "id": "2027-01-02-saint-michel-un-bon-petit-soldat",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Un bon petit soldat",
+  "date": "2027-01-02",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-atlantique-asterix-le-royaume-de-nubie",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2027-01-02",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-02-atlantique-billie-a-la-croisee-des-mondes",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2027-01-02",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-03-jeanne-darc-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2027-01-03",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-03-jeanne-darc-fais-moi-un-signe",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Fais-moi un signe",
+  "date": "2027-01-03",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-jeanne-darc-les-ours-gloutons-au-pole-nord",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Les Ours gloutons au Pôle Nord",
+  "date": "2027-01-03",
+  "times": [
+   "10h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille",
+  "kids": true
+ },
+ {
+  "id": "2027-01-03-saint-michel-claude",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Claude",
+  "date": "2027-01-03",
+  "times": [
+   "16h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-saint-michel-paper-tiger",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Paper Tiger",
+  "date": "2027-01-03",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-atlantique-camembert",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Camembert",
+  "date": "2027-01-03",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-06-saint-michel-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2027-01-06",
+  "times": [
+   "15h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-07-saint-michel-changer-l-eau-des-fleurs",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-07",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-08-saint-michel-un-peu-avant-minuit",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Un peu avant minuit",
+  "date": "2027-01-08",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-09-saint-michel-changer-l-eau-des-fleurs",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-09",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
  }
 ]
