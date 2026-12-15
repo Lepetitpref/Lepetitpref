@@ -1,19 +1,19 @@
 {
  "agenda": {
-  "e": "cdc5f61038183c04",
-  "j": "2026-12-14"
+  "e": "647763e4e4a231c9",
+  "j": "2026-12-15"
  },
  "cinema": {
-  "e": "fad53ea6530d3b1a",
-  "j": "2026-12-14"
+  "e": "4a339cc2996c5727",
+  "j": "2026-12-15"
  },
  "marees": {
-  "e": "65bf29504523ca2b",
-  "j": "2026-12-14"
+  "e": "802f2c6678c38208",
+  "j": "2026-12-15"
  },
  "restaurants": {
-  "e": "f60c3fb37bd746ca",
-  "j": "2026-12-14"
+  "e": "331d6a17617b3079",
+  "j": "2026-12-15"
  },
  "marches": {
   "e": "a727625d67e9dd90",
@@ -28,32 +28,32 @@
   "j": "2026-12-14"
  },
  "pornic": {
-  "e": "b8f46c332db670d6",
-  "j": "2026-12-14"
+  "e": "dd39653591232474",
+  "j": "2026-12-15"
  },
  "saint-brevin": {
-  "e": "dd14246b1ef5006b",
-  "j": "2026-12-14"
+  "e": "8811225d5c154efd",
+  "j": "2026-12-15"
  },
  "la-bernerie": {
-  "e": "0ba97f410c7eb409",
-  "j": "2026-12-14"
+  "e": "3a6ac974b99de0e0",
+  "j": "2026-12-15"
  },
  "la-plaine-sur-mer": {
-  "e": "47e5f92dff4dfee5",
-  "j": "2026-12-13"
+  "e": "f82abc3d7a6f2702",
+  "j": "2026-12-15"
  },
  "saint-michel-chef-chef": {
-  "e": "1065104fa934703f",
-  "j": "2026-12-14"
+  "e": "755e4a71d556c36a",
+  "j": "2026-12-15"
  },
  "les-moutiers": {
-  "e": "4ab9b2525d47a8d0",
-  "j": "2026-12-14"
+  "e": "321d218a53f742e7",
+  "j": "2026-12-15"
  },
  "ce-week-end": {
-  "e": "7a9d03feb460cd5b",
-  "j": "2026-12-14"
+  "e": "0d5837b8c9a46a76",
+  "j": "2026-12-15"
  },
  "evenement/2026-10-01-exposition-antho-photo-pornic": {
   "e": "ff7198bce35db032",
@@ -122,26 +122,6 @@
  "evenement/2026-12-13-jeu-vitrines-noel-bernerie": {
   "e": "ddb80ba959388611",
   "j": "2026-12-14"
- },
- "evenement/2026-12-14-vada-pause-cafe-plaine": {
-  "e": "77a18027844d40d7",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-14-conseil-municipal-brevin": {
-  "e": "b994377edfd7364c",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-14-conseil-municipal-corsept": {
-  "e": "e8f4717f61197250",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-14-karaoke-canotier-brevin": {
-  "e": "63c6f70e670460fc",
-  "j": "2026-12-04"
- },
- "evenement/2026-12-14-broderie-moutiers": {
-  "e": "0a6ad9faa0031528",
-  "j": "2026-12-04"
  },
  "evenement/2026-12-15-casse-noisette-brevin": {
   "e": "a69c7390e4ff56c4",
@@ -1060,20 +1040,20 @@
   "j": "2026-12-10"
  },
  "evenement/2027-01-14-the-dansant-bourgneuf-villeneuve": {
-  "e": "aabebe9d134ae517",
-  "j": "2026-12-04"
+  "e": "e9d5e7bbc196568b",
+  "j": "2026-12-15"
  },
  "evenement/2027-01-14-garou-pornic": {
-  "e": "6f8d17208ced4aac",
-  "j": "2026-12-04"
+  "e": "772e658dedb561fa",
+  "j": "2026-12-15"
  },
  "evenement/2027-01-14-spectacle-mister-fred-connexions-pornic": {
-  "e": "60290da43e61f61e",
-  "j": "2026-12-04"
+  "e": "3d53238d4f01f85a",
+  "j": "2026-12-15"
  },
  "evenement/2027-01-14-permanence-veolia-prefailles": {
-  "e": "d325f38a74795d16",
-  "j": "2026-12-04"
+  "e": "9ff2a81a7360d2de",
+  "j": "2026-12-15"
  },
  "evenement/2027-01-15-bien-vieillir-prefailles": {
   "e": "41badccbc7b4d0fd",
@@ -1312,20 +1292,20 @@
   "j": "2026-12-04"
  },
  "marees/la-plaine-sur-mer": {
-  "e": "db89bd6cb9742dc8",
-  "j": "2026-12-14"
+  "e": "bd3d90dbe5ea4a56",
+  "j": "2026-12-15"
  },
  "marees/pornic": {
-  "e": "64fd1fd0f73a2d9e",
-  "j": "2026-12-14"
+  "e": "35596b48829f3307",
+  "j": "2026-12-15"
  },
  "marees/la-bernerie": {
-  "e": "0737fc6b0cf1393c",
-  "j": "2026-12-14"
+  "e": "c8214aa4798c78e2",
+  "j": "2026-12-15"
  },
  "marees/les-moutiers": {
-  "e": "a106618f21c1e1c9",
-  "j": "2026-12-14"
+  "e": "c30ee6abe8034380",
+  "j": "2026-12-15"
  },
  "evenement/2026-12-04-petite-foret-pere-noel-prefailles": {
   "e": "21e78dee39b55ee4",
@@ -1631,10 +1611,6 @@
   "e": "5c382f32217dfecf",
   "j": "2026-12-10"
  },
- "evenement/2026-12-14-conseil-municipal-ste-pazanne": {
-  "e": "9adb20b99c06d1aa",
-  "j": "2026-12-11"
- },
  "evenement/2026-12-15-conseil-municipal-chaumes": {
   "e": "936e6f1cf8eff81d",
   "j": "2026-12-11"
@@ -1712,44 +1688,44 @@
   "j": "2026-12-13"
  },
  "cinema/asterix-le-royaume-de-nubie": {
-  "e": "ac9b649e47b7be66",
-  "j": "2026-12-14"
+  "e": "67ff6244f9bed603",
+  "j": "2026-12-15"
  },
  "cinema/billie-a-la-croisee-des-mondes": {
-  "e": "aebf4d7eb56b9bcc",
-  "j": "2026-12-14"
+  "e": "fe316fc622c5c40d",
+  "j": "2026-12-15"
  },
  "cinema/camembert": {
-  "e": "b9e3b67dfc0bbd1d",
-  "j": "2026-12-14"
+  "e": "59b8bef51ee77ff5",
+  "j": "2026-12-15"
  },
  "cinema/changer-l-eau-des-fleurs": {
-  "e": "1faa672e7efe13af",
-  "j": "2026-12-14"
+  "e": "16c89dd8c9908c7b",
+  "j": "2026-12-15"
  },
  "cinema/hunger-games-lever-de-soleil-sur-la-moisson": {
-  "e": "ed7f8b5561a01c29",
-  "j": "2026-12-14"
+  "e": "fc548bb99b1ae14c",
+  "j": "2026-12-15"
  },
  "cinema/il-faut-bruler-maman": {
-  "e": "3e12d2ae2383f71c",
-  "j": "2026-12-14"
+  "e": "c2fca3f02db5f98f",
+  "j": "2026-12-15"
  },
  "cinema/jupiter": {
   "e": "28982ac08339d4fe",
   "j": "2026-12-14"
  },
  "cinema/paper-tiger": {
-  "e": "59556fdb86999ff2",
-  "j": "2026-12-14"
+  "e": "e13f7bc755fe8261",
+  "j": "2026-12-15"
  },
  "cinema/claude": {
-  "e": "6fce534bf9654b12",
-  "j": "2026-12-14"
+  "e": "b53e6aff7d0f4fac",
+  "j": "2026-12-15"
  },
  "cinema/comment-braquer-une-banque": {
-  "e": "23aad4d03a915ad6",
-  "j": "2026-12-14"
+  "e": "e1b335d847a3e3df",
+  "j": "2026-12-15"
  },
  "cinema/le-noel-d-ernest-et-celestine": {
   "e": "d53e52a95c62ab24",
@@ -1760,32 +1736,32 @@
   "j": "2026-12-14"
  },
  "cinema/congo-boy": {
-  "e": "a738b1d59de8a9de",
-  "j": "2026-12-13"
+  "e": "bd998ee5550504ca",
+  "j": "2026-12-15"
  },
  "cinema/merci-d-etre-venu": {
-  "e": "b09b2dfd02c3bc12",
-  "j": "2026-12-13"
+  "e": "56fe43299ced46da",
+  "j": "2026-12-15"
  },
  "cinema/un-bon-petit-soldat": {
-  "e": "aabf08bda7a60d1b",
-  "j": "2026-12-14"
+  "e": "d42d8bcd9b55be26",
+  "j": "2026-12-15"
  },
  "cinema/fais-moi-un-signe": {
-  "e": "7e1431e4857dd772",
-  "j": "2026-12-14"
+  "e": "240866af3c20d779",
+  "j": "2026-12-15"
  },
  "cinema/malika": {
-  "e": "62271adbc0c647e8",
-  "j": "2026-12-13"
+  "e": "2731d5436b66fe9e",
+  "j": "2026-12-15"
  },
  "cinema/un-bon-patron": {
-  "e": "27708a5865f43bbe",
-  "j": "2026-12-13"
+  "e": "91dbbf7b345edf51",
+  "j": "2026-12-15"
  },
  "cinema/l-age-d-or": {
-  "e": "39b6ddf125cc6ab0",
-  "j": "2026-12-13"
+  "e": "0199b31b9fbe612c",
+  "j": "2026-12-15"
  },
  "cinema/gabin": {
   "e": "4b7c41737c5d0cdc",
@@ -1796,12 +1772,12 @@
   "j": "2026-12-13"
  },
  "cinema/dune-troisieme-partie": {
-  "e": "2436e6f9e81e344c",
-  "j": "2026-12-13"
+  "e": "ee767a428f0cc9ad",
+  "j": "2026-12-15"
  },
  "cinema/avengers-doomsday": {
-  "e": "1d4a7510add53529",
-  "j": "2026-12-14"
+  "e": "c2eb87f047dd8b98",
+  "j": "2026-12-15"
  },
  "cinema/demain-je-tombe-amoureux": {
   "e": "443a63eae39d1933",
@@ -1880,8 +1856,8 @@
   "j": "2026-12-14"
  },
  "cinema/un-peu-avant-minuit": {
-  "e": "8920fbb73ed447f0",
-  "j": "2026-12-14"
+  "e": "1283e6c8a1c0391e",
+  "j": "2026-12-15"
  },
  "cinema/le-merveilleux-hiver-de-tom-le-chat": {
   "e": "78713060786836f1",
@@ -1896,8 +1872,8 @@
   "j": "2026-12-13"
  },
  "cinema/fatherland": {
-  "e": "d94d5fb0e2fb62b5",
-  "j": "2026-12-13"
+  "e": "e890a709c47cd13e",
+  "j": "2026-12-15"
  },
  "cinema/forty-love": {
   "e": "e0838438bd45df58",
@@ -1928,8 +1904,8 @@
   "j": "2026-12-13"
  },
  "evenement/2027-01-14-cine-clic-mariage-orange-st-michel": {
-  "e": "0b392809702e4c0e",
-  "j": "2026-12-14"
+  "e": "671df06ea74c7e8a",
+  "j": "2026-12-15"
  },
  "evenement/2027-02-11-cine-clic-avis-tempete-st-michel": {
   "e": "eb935128467cf858",
@@ -1974,5 +1950,65 @@
  "cinema/les-ours-gloutons-au-pole-nord": {
   "e": "f4233b22fef4fc1a",
   "j": "2026-12-14"
+ },
+ "evenement/2027-01-09-culture-relax-cinejade-brevin": {
+  "e": "fc1f1c14a1991099",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-01-13-code-route-seniors-chemere": {
+  "e": "17666a350509cb2a",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-01-14-code-route-seniors-chemere": {
+  "e": "db12bc01cab998ee",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-01-14-voeux-maire-brevin": {
+  "e": "27cbda3d7bf5a961",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-01-20-festival-telerama-cinejade-brevin": {
+  "e": "aab2193b2392e3bd",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-01-22-dosimetres-radon-ste-pazanne": {
+  "e": "67406ce09b89d380",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-01-27-dosimetres-radon-pornic": {
+  "e": "39d15be6a82037fe",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-02-13-atelier-motricite-libre-36-chauve": {
+  "e": "d5f001e20cb09dd1",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-02-13-fais-pas-ta-cocotte-chauve": {
+  "e": "2906c224c2c0d8f8",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-02-13-passion-coco-chaumes": {
+  "e": "427a79455b4d21cb",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-02-13-vie-parisienne-treteaux-pornic": {
+  "e": "5ee58ab495da490b",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-02-13-y-a-de-la-joie-ste-pazanne": {
+  "e": "fcaffb2d848135b7",
+  "j": "2026-12-15"
+ },
+ "evenement/2027-02-13-yoga-tim-eco-domaine-pornic": {
+  "e": "c5130d73db9220af",
+  "j": "2026-12-15"
+ },
+ "cinema/du-fioul-dans-les-arteres": {
+  "e": "19f593d4873bda51",
+  "j": "2026-12-15"
+ },
+ "cinema/a-la-poursuite-de-l-affreunard": {
+  "e": "0836f73051848738",
+  "j": "2026-12-15"
  }
 }
