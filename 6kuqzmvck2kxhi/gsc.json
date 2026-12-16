@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-15T06:12:51+00:00",
+ "maj": "2026-12-16T00:44:03+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 56,
-  "aff": 1135,
-  "ctr": 0.049,
-  "pos": 17.9
+  "clics": 59,
+  "aff": 1160,
+  "ctr": 0.051,
+  "pos": 17.7
  },
  "jours": [
   {
@@ -155,9 +155,15 @@
   },
   {
    "d": "2026-12-14",
-   "clics": 3,
-   "aff": 55,
-   "pos": 11.8
+   "clics": 4,
+   "aff": 57,
+   "pos": 11.6
+  },
+  {
+   "d": "2026-12-15",
+   "clics": 2,
+   "aff": 23,
+   "pos": 10.3
   }
  ],
  "pages_28j": [
@@ -182,14 +188,20 @@
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 112,
-   "pos": 14.2
+   "aff": 113,
+   "pos": 14.5
   },
   {
    "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
    "clics": 6,
-   "aff": 31,
-   "pos": 5.5
+   "aff": 35,
+   "pos": 5.2
+  },
+  {
+   "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
+   "clics": 4,
+   "aff": 22,
+   "pos": 4.6
   },
   {
    "page": "/evenement/2026-12-18-noel-bourg-sainte-marie-pornic/",
@@ -200,20 +212,26 @@
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 3,
-   "aff": 40,
-   "pos": 5.0
+   "aff": 41,
+   "pos": 5.1
   },
   {
-   "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
-   "clics": 3,
-   "aff": 20,
-   "pos": 4.8
+   "page": "/evenement/2027-01-08-quiz-musical-brevin/",
+   "clics": 2,
+   "aff": 3,
+   "pos": 4
   },
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 108,
-   "pos": 21.0
+   "aff": 110,
+   "pos": 20.8
+  },
+  {
+   "page": "/evenement/2026-12-12-expo-axb-paimboeuf/",
+   "clics": 1,
+   "aff": 1,
+   "pos": 1
   },
   {
    "page": "/evenement/2026-12-13-impro-retzplicants-st-michel/",
@@ -224,8 +242,8 @@
   {
    "page": "/evenement/2026-12-16-semaine-musicale-noel-pornic/",
    "clics": 1,
-   "aff": 4,
-   "pos": 5.2
+   "aff": 5,
+   "pos": 5.4
   },
   {
    "page": "/evenement/2026-12-22-apres-midi-dansant-clion/",
@@ -236,20 +254,14 @@
   {
    "page": "/evenement/2026-12-24-baignade-noel-brevin/",
    "clics": 1,
-   "aff": 6,
-   "pos": 7
+   "aff": 7,
+   "pos": 6.1
   },
   {
    "page": "/evenement/2027-01-01-nouvel-an-regal-prefailles/",
    "clics": 1,
    "aff": 5,
    "pos": 3.8
-  },
-  {
-   "page": "/evenement/2027-01-08-quiz-musical-brevin/",
-   "clics": 1,
-   "aff": 2,
-   "pos": 5
   },
   {
    "page": "/evenement/2027-02-04-conf-pen-duick-pornic/",
@@ -266,8 +278,8 @@
   {
    "page": "/que-faire/",
    "clics": 1,
-   "aff": 47,
-   "pos": 21.5
+   "aff": 49,
+   "pos": 21.1
   },
   {
    "page": "/evenement/2026-11-30-semaine-pas-banale-sud-estuaire/",
@@ -426,6 +438,12 @@
    "pos": 10
   },
   {
+   "page": "/evenement/2026-12-16-quartier-dans-la-ville-brevin/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 1
+  },
+  {
    "page": "/evenement/2026-12-17-soiree-noel-chope-pornic/",
    "clics": 0,
    "aff": 1,
@@ -448,6 +466,12 @@
    "clics": 0,
    "aff": 1,
    "pos": 3
+  },
+  {
+   "page": "/evenement/2026-12-19-fabuleuse-histoire-pere-noel-pornic/",
+   "clics": 0,
+   "aff": 2,
+   "pos": 7.5
   },
   {
    "page": "/evenement/2026-12-19-fanfare-kafi-pornic/",
@@ -476,8 +500,8 @@
   {
    "page": "/evenement/2026-12-22-chants-noel-fleur-de-sel-brevin/",
    "clics": 0,
-   "aff": 2,
-   "pos": 9
+   "aff": 3,
+   "pos": 7.7
   },
   {
    "page": "/evenement/2026-12-22-nourrissage-animaux-eco-domaine-pornic/",
@@ -524,14 +548,14 @@
   {
    "page": "/evenement/2026-12-24-menus-noel-casino-pornic/",
    "clics": 0,
-   "aff": 9,
-   "pos": 9
+   "aff": 10,
+   "pos": 9.3
   },
   {
    "page": "/evenement/2026-12-27-parade-lanternes-pornic/",
    "clics": 0,
-   "aff": 6,
-   "pos": 6.7
+   "aff": 7,
+   "pos": 6.9
   },
   {
    "page": "/evenement/2026-12-27-quelles-vies-poche-pornic/",
@@ -560,7 +584,7 @@
   {
    "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
    "clics": 0,
-   "aff": 3,
+   "aff": 4,
    "pos": 4
   },
   {
@@ -614,8 +638,8 @@
   {
    "page": "/evenement/2027-02-06-cours-ceramique-plaine/",
    "clics": 0,
-   "aff": 2,
-   "pos": 3
+   "aff": 3,
+   "pos": 5.7
   },
   {
    "page": "/evenement/2027-02-07-vide-grenier-apel-chauve/",
@@ -626,7 +650,7 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 89,
+   "aff": 90,
    "pos": 65.4
   },
   {
@@ -892,8 +916,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 20,
-   "pos": 26.6
+   "aff": 21,
+   "pos": 26.4
   },
   {
    "q": "événements pornic",
