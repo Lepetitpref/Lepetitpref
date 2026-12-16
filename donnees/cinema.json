@@ -1,283 +1,5 @@
 [
  {
-  "id": "2026-12-15-toiles-de-retz-camembert",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Camembert",
-  "date": "2026-12-15",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-15",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-congo-boy",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Congo Boy",
-  "date": "2026-12-15",
-  "times": [
-   "18h15"
-  ],
-  "version": "VOST",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-gabin",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Gabin",
-  "date": "2026-12-15",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-15",
-  "times": [
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-jupiter",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Jupiter",
-  "date": "2026-12-15",
-  "times": [
-   "15h15"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-merci-d-etre-venu",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Merci d'être venu",
-  "date": "2026-12-15",
-  "times": [
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-paper-tiger",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-12-15",
-  "times": [
-   "17h45"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-toiles-de-retz-un-bon-petit-soldat",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Un bon petit soldat",
-  "date": "2026-12-15",
-  "times": [
-   "14h45"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-15",
-  "times": [
-   "14h",
-   "17h35"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-15-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-15",
-  "times": [
-   "16h15"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-15-cinejade-casse-noisette-the-royal-ballet",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Casse-Noisette (The Royal Ballet)",
-  "date": "2026-12-15",
-  "times": [
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Opéra",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-15",
-  "times": [
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-15",
-  "times": [
-   "15h45",
-   "18h20"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-15",
-  "times": [
-   "20h"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action · avant-première",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-il-faut-bruler-maman",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-15",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-jupiter",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jupiter",
-  "date": "2026-12-15",
-  "times": [
-   "15h45"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-paper-tiger",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Paper Tiger",
-  "date": "2026-12-15",
-  "times": [
-   "14h"
-  ],
-  "version": "VOST",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-15-cinejade-scrooge",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Scrooge",
-  "date": "2026-12-15",
-  "times": [
-   "17h35"
-  ],
-  "version": "VF",
-  "genre": "Fantastique, Drame, Aventure",
-  "kids": false
- },
- {
-  "id": "2026-12-15-jeanne-darc-un-bon-patron",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Un bon patron",
-  "date": "2026-12-15",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-15-saint-joseph-il-faut-bruler-maman",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-15",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-15-saint-joseph-malika",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Malika",
-  "date": "2026-12-15",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Biopic",
-  "kids": false
- },
- {
-  "id": "2026-12-15-saint-joseph-scrooge",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Scrooge",
-  "date": "2026-12-15",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Fantastique, Drame, Aventure",
-  "kids": false
- },
- {
   "id": "2026-12-16-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -2997,6 +2719,42 @@
   ],
   "version": "VF",
   "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-10-saint-michel-mariage-au-gout-d-orange",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Mariage au goût d'orange",
+  "date": "2027-01-10",
+  "times": [
+   "16h"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-10-saint-michel-nina-roza",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Nina Roza",
+  "date": "2027-01-10",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-saint-michel-malika",
+  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
+  "film": "Malika",
+  "date": "2027-01-11",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Biopic",
   "kids": false
  }
 ]
