@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-16T06:12:34+00:00",
+ "maj": "2026-12-16T15:37:38+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 59,
-  "aff": 1177,
-  "ctr": 0.05,
-  "pos": 17.6
+  "aff": 1193,
+  "ctr": 0.049,
+  "pos": 17.5
  },
  "jours": [
   {
@@ -162,8 +162,8 @@
   {
    "d": "2026-12-15",
    "clics": 2,
-   "aff": 40,
-   "pos": 11.3
+   "aff": 48,
+   "pos": 10.5
   }
  ],
  "pages_28j": [
@@ -188,7 +188,7 @@
   {
    "page": "/agenda/",
    "clics": 6,
-   "aff": 113,
+   "aff": 114,
    "pos": 14.5
   },
   {
@@ -200,8 +200,8 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 4,
-   "aff": 23,
-   "pos": 4.6
+   "aff": 26,
+   "pos": 5.0
   },
   {
    "page": "/evenement/2026-12-18-noel-bourg-sainte-marie-pornic/",
@@ -212,8 +212,8 @@
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 3,
-   "aff": 42,
-   "pos": 5.0
+   "aff": 44,
+   "pos": 5
   },
   {
    "page": "/evenement/2027-01-08-quiz-musical-brevin/",
@@ -242,8 +242,8 @@
   {
    "page": "/evenement/2026-12-16-semaine-musicale-noel-pornic/",
    "clics": 1,
-   "aff": 5,
-   "pos": 5.4
+   "aff": 6,
+   "pos": 5.5
   },
   {
    "page": "/evenement/2026-12-22-apres-midi-dansant-clion/",
@@ -254,8 +254,8 @@
   {
    "page": "/evenement/2026-12-24-baignade-noel-brevin/",
    "clics": 1,
-   "aff": 7,
-   "pos": 6.1
+   "aff": 8,
+   "pos": 6
   },
   {
    "page": "/evenement/2027-01-01-nouvel-an-regal-prefailles/",
@@ -446,14 +446,26 @@
   {
    "page": "/evenement/2026-12-17-soiree-noel-chope-pornic/",
    "clics": 0,
+   "aff": 3,
+   "pos": 5.7
+  },
+  {
+   "page": "/evenement/2026-12-19-agglo-mobile-moutiers/",
+   "clics": 0,
    "aff": 1,
-   "pos": 6
+   "pos": 10
   },
   {
    "page": "/evenement/2026-12-19-chalets-gourmands-st-viaud/",
    "clics": 0,
    "aff": 1,
    "pos": 11
+  },
+  {
+   "page": "/evenement/2026-12-19-challans-comedy-club-chope-pornic/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 6
   },
   {
    "page": "/evenement/2026-12-19-concert-noel-prefailles/",
@@ -470,8 +482,8 @@
   {
    "page": "/evenement/2026-12-19-fabuleuse-histoire-pere-noel-pornic/",
    "clics": 0,
-   "aff": 2,
-   "pos": 7.5
+   "aff": 3,
+   "pos": 8.3
   },
   {
    "page": "/evenement/2026-12-19-fanfare-kafi-pornic/",
@@ -554,14 +566,14 @@
   {
    "page": "/evenement/2026-12-24-menus-noel-casino-pornic/",
    "clics": 0,
-   "aff": 10,
-   "pos": 9.3
+   "aff": 11,
+   "pos": 9.6
   },
   {
    "page": "/evenement/2026-12-27-parade-lanternes-pornic/",
    "clics": 0,
-   "aff": 8,
-   "pos": 7.1
+   "aff": 9,
+   "pos": 6.7
   },
   {
    "page": "/evenement/2026-12-27-quelles-vies-poche-pornic/",
@@ -586,6 +598,12 @@
    "clics": 0,
    "aff": 1,
    "pos": 3
+  },
+  {
+   "page": "/evenement/2026-12-31-ensemble-fetes-residentiels-brevin/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 9
   },
   {
    "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
