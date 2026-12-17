@@ -1,60 +1,60 @@
 {
- "maj": "2026-12-17T00:20:37.473Z",
+ "maj": "2026-12-17T05:42:28.120Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mercredi 16 décembre 2026 à 18H15 légales.",
-  "avis": "Avis de grand frais Nr 150",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du jeudi 17 décembre 2026 à 06H15 légales.",
+  "avis": "Avis de grand frais à coup de vent Nr 151.",
   "sections": [
    {
-    "t": "Situation générale le mercredi 16 décembre 2026 à 12H00 UTC, et évolution",
+    "t": "Situation générale le jeudi 17 décembre 2026 à 00H00 UTC, et évolution",
     "l": [
-     "Thalweg du golfe de Gascogne à la Mer du Nord, se décalant vers l'est cette nuit. Effet de dorsale à l'arrière. Nouveau thalweg abordant la Bretagne demain après-midi, associé à une dépression 970 hPa au nord-ouest de l'Irlande."
+     "Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est. Nouvelle perturbation atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa au nord-ouest de l'Irlande, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin."
     ]
    },
    {
-    "t": "Observations le mercredi 16 décembre 2026 à 15H00 UTC",
+    "t": "Observations le jeudi 17 décembre 2026 à 03H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Ouest-Sud-Ouest 21 nœuds, rafales 33 nœuds, couvert, pluies ou bruines, visibilité 5 milles. Belle Ile : vent Sud 23 nœuds, rafales 35 nœuds, couvert, pluies ou bruines, visibilité 5 milles. Ile d'Yeu : vent Sud-Sud-Est 16 nœuds, mer peu agitée, très nuageux à couvert, visibilité 5 milles. Groix : vent Sud 17 nœuds, rafales 41 nœuds, mer agitée, visibilité 6 milles. Pointe de Chemoulin : vent Sud-Est 17 nœuds, mer agitée, très nuageux à couvert, visibilité 3 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour la nuit du mercredi 16 décembre au jeudi 17 décembre",
-    "l": [
-     "VENT : Nord-Ouest 3 à 4, mais Sud-Ouest 5 à 6 au sud de Yeu au début, puis revenant Ouest à Sud-Ouest 2 à 4 en seconde partie de nuit.",
-     "MER : agitée à forte, dominée par la houle.",
-     "HOULE : longue d'Ouest 2 à 3 m.",
-     "TEMPS : pluie et averses.",
-     "VISIBILITE : moyenne à mauvaise sous pluie et averses."
+     "Pointe de Penmarc'h : vent Sud-Sud-Ouest 10 nœuds, clair ou peu nuageux, visibilité 6 milles. Belle Ile : vent Est 2 nœuds, clair ou peu nuageux, visibilité 13 milles. Ile d'Yeu : vent Nord-Nord-Ouest 4 nœuds, mer peu agitée, très nuageux à couvert, visibilité 10 milles. Groix : vent Sud-Sud-Est 6 nœuds, mer peu agitée, clair ou peu nuageux, visibilité 9 milles. Pointe de Chemoulin : vent Nord-Ouest 4 nœuds."
     ]
    },
    {
     "t": "Prévisions pour la journée du jeudi 17 décembre",
     "l": [
-     "VENT : Sud à Sud-Ouest 2 à 4, fraîchissant 5 à 6 jusqu’à Yeu à la mi-journée, parfois 7 vers Penmarc'h à la fin. Rafales.",
-     "MER : agitée, localement forte de Penmarc'h à Belle-île.",
-     "HOULE : longue d'Ouest 2 à 3 m, s’atténuant 1 à 2 m à la mi-journée.",
-     "TEMPS : averses.",
+     "VENT : Sud à Sud-Ouest 3 à 4, fraîchissant 4 à 5 à la mi-journée, puis 5 à 6 de Penmarc'h à Belle-Ile l'après-midi, localement 7 vers Penmarc'h en fin de journée. Rafales.",
+     "MER : agitée, localement agitée à forte de Penmarc'h à Belle-île.",
+     "HOULE : Ouest à Sud-Ouest 1.5 à 2.5 m, s’atténuant 1 à 2 m à la mi-journée.",
+     "TEMPS : nuageux avec averses.",
      "VISIBILITE : moyenne à mauvaise sous averses."
     ]
    },
    {
-    "t": "Tendance pour la nuit du 17 au 18, et la journée du vendredi 18 décembre",
+    "t": "Prévisions pour la nuit du jeudi 17 décembre au vendredi 18 décembre",
     "l": [
-     "VENT : Sud à Sud-Ouest fraîchissant 6 à 7 par l'ouest, parfois 8, virant Ouest à Nord-Ouest 4 à 5 parfois 6 en fin de nuit, puis revenant Sud-Ouest à la fin. Rafales.",
-     "MER : devenant progressivement forte la nuit, localement très forte de Penmarc'h à Belle-Île. Croisée jusqu'en seconde partie de nuit.",
-     "HOULE : longue d'Ouest 1 à 2 m, s'amplifiant 3 à 4 m en fin de nuit.",
-     "TEMPS : pluie et averses.",
-     "VISIBILITE : moyenne à mauvaise sous pluie ou averses."
+     "VENT : Sud à Sud-Ouest fraîchissant 6 à 7 par l'ouest, temporairement 7 à 8 de Penmarc'h à Noirmoutier en début de nuit, puis mollissant progressivement Ouest à Nord-Ouest 4 à 5 en seconde partie de nuit, parfois 6. Fortes rafales.",
+     "MER : agitée à forte, devenant forte à très forte et croisée de Penmarc'h à Noirmoutier en soirée.",
+     "HOULE : Ouest s'amplifiant 1.5 à 2.5 m, puis Ouest à Sud-Ouest 2.5 à 4 m d'est en ouest en seconde partie de nuit.",
+     "TEMPS : nuageux avec averses, devenant couvert et pluvieux en début de nuit.",
+     "VISIBILITE : moyenne sous averses, puis mauvaise sous pluie."
+    ]
+   },
+   {
+    "t": "Tendance pour la journée du vendredi 18 décembre",
+    "l": [
+     "VENT : Ouest à Nord-Ouest 4 à 5, parfois 6 le matin, revenant Sud-Ouest 4 à 5 en fin de journée, localement 5 à 6 de Penmarc'h à Belle-Ile. Rafales.",
+     "MER : agitée à forte, localement forte à très forte de Penmarc'h à Belle-Ile.",
+     "HOULE : Ouest 1.5 à 3 m, localement 3 à 4.5 m de Penmarc'h à Belle-ile.",
+     "TEMPS : très nuageux avec averses, des éclaircies l'après-midi.",
+     "VISIBILITE : moyenne à mauvaise sous averses."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le jeudi 17 décembre 2026, vers 06H15 légales",
+  "prochain": "Prochain bulletin le jeudi 17 décembre 2026, vers 12H30 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-17T00:20:54.625Z"
+  "lu": "2026-12-17T05:42:39.767Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-17 00:30",
+  "heure": "2026-12-17 06:00",
   "h13": null,
   "hmax": null,
   "t13": null,
