@@ -418,97 +418,6 @@
   "url": "https://en.pornic.com/le-jeu-des-vitrines-de-la-bernerie-en-retz-la-bernerie-en-retz.html"
  },
  {
-  "id": "2026-12-14-vada-pause-cafe-plaine",
-  "title": "VADA : pause-café",
-  "date": "2026-12-14",
-  "time": "10h",
-  "place": "Pôle associatif de l'Ormelette, 2 rue Jean Moulin",
-  "town": "La Plaine-sur-Mer",
-  "type": "vielocale",
-  "category": "Rencontre",
-  "org": "Commune de La Plaine-sur-Mer (VADA)",
-  "desc": "Moment convivial gratuit de 10h à 12h, proposé les 2e et 4e lundis du mois; renseignements en mairie au 02 40 21 50 14.",
-  "url": "https://www.laplainesurmer.fr/agenda/vada-pause-cafe/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-14-conseil-municipal-ste-pazanne",
-  "title": "Conseil municipal",
-  "date": "2026-12-14",
-  "time": "19h",
-  "place": "Salle du Conseil municipal, mairie",
-  "town": "Sainte-Pazanne",
-  "type": "vielocale",
-  "category": "Conseil municipal",
-  "org": "Mairie de Sainte-Pazanne",
-  "desc": "Séance publique du conseil municipal : budget d'investissement 2027, ZAC Ecaries-Pognères, cession de terrain pour 13 logements sociaux, motion sur l'hôpital du Pays de Retz.",
-  "url": "https://www.sainte-pazanne.fr/agenda/conseil-municipal-du-14-decembre/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-14-conseil-municipal-brevin",
-  "title": "Conseil municipal",
-  "date": "2026-12-14",
-  "time": "19h30",
-  "place": "Mairie, 1 place de l'Hôtel de Ville",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "vielocale",
-  "category": "Conseil municipal",
-  "org": "Ville de Saint-Brevin-les-Pins",
-  "desc": "Séance publique du conseil municipal, retransmise en direct sur la page Facebook de la Ville ; ordre du jour à venir.",
-  "url": "https://www.saint-brevin.fr/agenda/conseil-municipal/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-14-conseil-municipal-corsept",
-  "title": "Conseil municipal",
-  "date": "2026-12-14",
-  "time": "19h30",
-  "place": "Mairie, salle du conseil, 6 rue de la Mairie",
-  "town": "Corsept",
-  "type": "vielocale",
-  "category": "Conseil municipal",
-  "org": "Mairie de Corsept",
-  "desc": "Séance publique du conseil municipal ; ordre du jour à venir.",
-  "url": "https://www.corsept.fr/agenda/reunion-du-conseil-municipal-2/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-14-karaoke-canotier-brevin",
-  "title": "Karaoké Party au Canotier",
-  "date": "2026-12-14",
-  "time": "20h",
-  "place": "Le Canotier, 7 avenue des Frères Lumière",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "fete",
-  "category": "Karaoké",
-  "org": "Le Canotier",
-  "desc": "Karaoké sans concours, seul ou à plusieurs; entrée libre, consommation obligatoire (bar et planches apéritives).",
-  "url": "https://www.le-canotier.net/évènement/karaoke-party-9/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-14-broderie-moutiers",
-  "ageMin": 10,
-  "category": "Broderie",
-  "date": "2026-12-14",
-  "desc": "Cours de 3 h (9h30–12h30 ou 14h–17h), 40 € le cours, dès 10 ans; réservation.",
-  "free": false,
-  "kids": true,
-  "org": "Véronique Ernoul, brodeuse d'art",
-  "place": "5 avenue Félix Guillou",
-  "time": "9h30",
-  "title": "Cours de broderie d'art",
-  "town": "Les Moutiers-en-Retz",
-  "type": "atelier",
-  "url": "https://www.pornic.com/atelier-et-cours-de-broderie-les-moutiers-en-retz.html"
- },
- {
   "id": "2026-12-15-enfantines-ste-pazanne",
   "title": "Enfantines : lecture et chansons pour les tout-petits",
   "date": "2026-12-15",
@@ -1946,16 +1855,16 @@
  },
  {
   "id": "2026-12-19-vin-chaud-petits-mousses",
-  "title": "Vente de vin chaud de l'Amicale des Petits Mousses",
+  "title": "Vin chaud de l'Amicale des Petits Mousses",
   "date": "2026-12-19",
-  "time": "8h30",
-  "place": "Marché de Préfailles",
+  "time": "9h",
+  "place": "Salle du Conseil municipal, mairie, 17 Grande Rue",
   "town": "Préfailles",
   "type": "vielocale",
   "category": "Vente solidaire",
   "org": "Amicale des Petits Mousses",
-  "desc": "Vente de vin chaud de 8h30 à 13h au profit des projets de l'école; contact lespetitsmousses44770@gmail.com.",
-  "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
+  "desc": "Vin chaud, chocolat chaud, thé, café, jus de pommes de Noël et pain d'épices de 9h à 13h, au profit des enfants de l'école ; contact lespetitsmousses44770@gmail.com.",
+  "url": "https://www.prefailles.fr/agenda/animation-vin-chaud/",
   "free": false,
   "kids": false
  },
@@ -2478,6 +2387,22 @@
   "kids": false
  },
  {
+  "id": "2026-12-22-mc-fete-noel-ste-pazanne",
+  "title": "La Maison citoyenne fête Noël",
+  "date": "2026-12-22",
+  "end": "2026-12-23",
+  "time": "14h–18h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "fete",
+  "category": "Fête de Noël",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Deux après-midi pour fêter Noël à la Maison citoyenne, espace de vie sociale de la commune.",
+  "url": "https://www.sainte-pazanne.fr/agenda/la-mc-fete-noel/",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2026-12-22-noel-ferme-demoiselles-st-viaud",
   "title": "Noël à la ferme des Demoiselles des Champs",
   "date": "2026-12-22",
@@ -2777,6 +2702,21 @@
   "desc": "Le Père Noël et ses lutins clownesques de la Cie Sonjévéyés déambulent au Village de Noël ; le Père Noël arrive ce jour-là sur le Vieux Port avec la SNSM.",
   "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
   "free": true,
+  "kids": true
+ },
+ {
+  "id": "2026-12-23-tournoi-five-famille-brevin",
+  "title": "Tournoi de foot à 5 en famille",
+  "date": "2026-12-23",
+  "time": "18h–22h",
+  "place": "Salle du Ligua Five, 43 avenue des Frères Lumière",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "sport",
+  "category": "Tournoi",
+  "org": "Ligua Five",
+  "desc": "Tournoi de foot à cinq à jouer en famille (parent, enfant, oncle, neveu…), avec élection de la famille la plus footeuse ; 5 € par joueur, sur inscription auprès de l'organisateur.",
+  "url": "https://www.saint-brevin.com/tournois-five-famille.html",
+  "free": false,
   "kids": true
  },
  {
@@ -3136,6 +3076,21 @@
   "org": "Le Poche",
   "desc": "Seul-en-scène physique d'un ancien danseur devenu comédien, entre personnages, autodérision et chorégraphies ; 15 €, réduit 12 € ; réservation au Poche (sur place, par téléphone ou en ligne sur HelloAsso).",
   "url": "https://www.pornic.com/comedie-quelles-vies-pornic.html",
+  "free": false,
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-aperorun-pull-moche-prefailles",
+  "title": "ApéroRun spécial pull moche de Noël",
+  "date": "2026-12-27",
+  "time": "10h",
+  "place": "Bar L'Escale, 1 place du Marché",
+  "town": "Préfailles",
+  "type": "sport",
+  "category": "Course à pied",
+  "org": "Enduro'Pwaro",
+  "desc": "Course-apéro de Noël de 5,5 km en pull moche : rendez-vous au bar du centre-bourg, départ à 10h, puis apéritif convivial avec une consommation offerte par le bar ; inscription 4 €.",
+  "url": "https://www.pornic.com/aperorun-special-pull-moche-de-noel-a-prefailles-la-plaine-sur-mer.html",
   "free": false,
   "kids": false
  },
@@ -4473,6 +4428,21 @@
   "kids": true
  },
  {
+  "id": "2027-01-08-belote-tennis-table-st-cyr-villeneuve",
+  "title": "Concours de belote du Tennis de Table",
+  "date": "2027-01-08",
+  "time": "20h",
+  "place": "Salle polyvalente de Saint-Cyr-en-Retz",
+  "town": "Villeneuve-en-Retz",
+  "type": "jeux",
+  "category": "Belote",
+  "org": "Tennis de Table de Villeneuve-en-Retz",
+  "desc": "Inscriptions dès 19h, début des jeux à 20h précises ; 10 € par joueur (carte bancaire acceptée), un lot pour chaque participant, buvette et petite restauration.",
+  "url": "https://villeneuvenretz.fr/agenda/event-1688-concours-de-belote.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-01-09-atelier-motricite-libre-36-chauve",
   "ageMax": 6,
   "ageMin": 3,
@@ -4537,6 +4507,21 @@
   "url": "https://www.saint-brevin.com/tous-ensemble-au-cinema-avec-culture-relax.html",
   "free": false,
   "kids": true
+ },
+ {
+  "id": "2027-01-09-voeux-maire-bernerie",
+  "title": "Cérémonie des vœux du maire",
+  "date": "2027-01-09",
+  "time": "18h30",
+  "place": "Salle des fêtes, rue Jeanne d'Arc",
+  "town": "La Bernerie-en-Retz",
+  "type": "vielocale",
+  "category": "Vœux du maire",
+  "org": "Mairie de La Bernerie-en-Retz",
+  "desc": "Le maire et le conseil municipal invitent les habitants à revenir sur l'année écoulée et à découvrir les projets de la commune, autour d'un verre de l'amitié.",
+  "url": "https://mairie-labernerie.fr/evenement/ceremonie-des-voeux-du-maire-2027/",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-09-voeux-maire-corsept",
@@ -5031,6 +5016,21 @@
   ]
  },
  {
+  "id": "2027-01-16-vide-ta-carte-ste-pazanne",
+  "title": "JCC en fête : festival des cartes à collectionner",
+  "date": "2027-01-16",
+  "time": "",
+  "place": "Salle de l'Escale de Retz, allée de l'Escale",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Festival de jeux de cartes",
+  "org": "Association Joue Collectionne Coopère",
+  "desc": "1re édition : tournois Pokémon, Lorcana, One Piece et Magic (10 € par personne, sur HelloAsso), initiations, vide-grenier et échanges de cartes, peinture sur figurines (6 €), exposants, concours de dessin et tombola ; entrée libre.",
+  "url": "https://www.sainte-pazanne.fr/agenda/jcc-en-fete-1ere-edition/",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-16-cafe-debat-brevin",
   "title": "Café-débat citoyen",
   "date": "2027-01-16",
@@ -5057,21 +5057,6 @@
   "org": "Maison Pour Tous",
   "desc": "Grafitéria de vêtements pour enfants organisée par la Maison Pour Tous à la Maison des Jeunes.",
   "url": "https://www.saintpereenretz.fr/events/grafiteria-des-vetements-enfant-maison-pour-tous/",
-  "free": false,
-  "kids": true
- },
- {
-  "id": "2027-01-16-vide-ta-carte-ste-pazanne",
-  "title": "Vide ta carte : bourse aux cartes à collectionner",
-  "date": "2027-01-16",
-  "time": "10h–17h",
-  "place": "Salle de l'Escale de Retz, allée de l'Escale",
-  "town": "Sainte-Pazanne",
-  "type": "brocante",
-  "category": "Bourse aux cartes",
-  "org": "Association Joue Collectionne Coopère",
-  "desc": "Vente entre particuliers de cartes à collectionner (Pokémon, Magic, One Piece, Lorcana…) lors d'une journée autour des jeux de cartes ; emplacement vendeur 5 € la table, inscription par mail.",
-  "url": "https://vide-greniers.org/evenement/1045601",
   "free": false,
   "kids": true
  },
@@ -5153,6 +5138,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-17-belote-twirling-fresnay-villeneuve",
+  "title": "Concours de belote du Twirling Club",
+  "date": "2027-01-17",
+  "time": "14h30",
+  "place": "Salle polyvalente de Fresnay-en-Retz",
+  "town": "Villeneuve-en-Retz",
+  "type": "jeux",
+  "category": "Belote",
+  "org": "Twirling Club de Fresnay",
+  "desc": "Ouverture des portes à 13h30, début des jeux à 14h30 ; 10 € par personne, un lot pour tous les participants.",
+  "url": "https://villeneuvenretz.fr/agenda/event-1689-concours-de-belote-twirling.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-01-17-dansant-rault-brevin",
   "title": "Après-midi dansant avec l'orchestre Jean-Pierre Rault",
   "date": "2027-01-17",
@@ -5197,6 +5197,21 @@
   "org": "Service culturel de Saint-Brevin",
   "free": false,
   "ageMin": 10
+ },
+ {
+  "id": "2027-01-17-concert-nouvel-an-pazper-ste-pazanne",
+  "title": "Concert du Nouvel An du Paz&Per Orchestra",
+  "date": "2027-01-17",
+  "time": "15h30",
+  "place": "Église de Sainte-Pazanne",
+  "town": "Sainte-Pazanne",
+  "type": "spectacle",
+  "category": "Concert",
+  "org": "Paz&Per Orchestra",
+  "desc": "Concert de Nouvel An de l'orchestre Paz&Per à l'église ; participation libre.",
+  "url": "https://www.sainte-pazanne.fr/agenda/concert-de-nouvel-an-par-le-pazper-orchestra/",
+  "free": false,
+  "kids": false
  },
  {
   "id": "2027-01-17-mytho-perso-chaumes",
@@ -5719,6 +5734,21 @@
   "town": "Pornic",
   "type": "brocante",
   "url": "https://brocabrac.fr/44/pornic/1416818-vide-grenier"
+ },
+ {
+  "id": "2027-01-26-atelier-qualite-air-plaine",
+  "title": "Atelier : connaissez-vous la qualité de l'air dans votre maison ?",
+  "date": "2027-01-26",
+  "time": "18h30",
+  "place": "Salle du conseil, mairie, place du Fort Gentil",
+  "town": "La Plaine-sur-Mer",
+  "type": "atelier",
+  "category": "Environnement",
+  "org": "Que Choisir et Pornic agglo Pays de Retz",
+  "desc": "Mesurer soi-même le radon, connaître les autres polluants du logement et mieux respirer chez soi avec l'association Que Choisir ; un dosimètre offert à chaque participant ; gratuit.",
+  "url": "https://www.pornicagglo.fr/evenement/atelier-connaissez-vous-la-qualite-de-lair-dans-votre-maison/",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-27-dosimetres-radon-pornic",
@@ -6272,8 +6302,8 @@
   "id": "2027-02-04-conf-pen-duick-pornic",
   "category": "Conférence",
   "date": "2027-02-04",
-  "desc": "Gérard Petitpas retrace l'aventure des Pen Duick et d'Éric Tabarly, pour les passionnés de voile et d'histoire maritime.",
-  "free": false,
+  "desc": "Gérard Petitpas retrace l'aventure des Pen Duick et d'Éric Tabarly, pour les passionnés de voile et d'histoire maritime ; entrée libre.",
+  "free": true,
   "kids": false,
   "org": "Yacht Club de Pornic",
   "place": "Amphithéâtre Thomas Narcejac, 17 rue Rostislaw Loukianoff",
@@ -6281,7 +6311,7 @@
   "title": "Conférence : au cœur de l'épopée Pen Duick avec Éric Tabarly",
   "town": "Pornic",
   "type": "vielocale",
-  "url": "https://www.fest.fr/conference-au-coeur-de-l-epopee-pen-duick-avec-eric-tabarly-2695336.html"
+  "url": "https://www.pornic.fr/evenement/au-coeur-de-lepopee-pen-duick-avec-eric-tabarly/"
  },
  {
   "id": "2027-02-04-conseil-communautaire-pornic",
@@ -7390,6 +7420,22 @@
   "kids": false
  },
  {
+  "id": "2027-02-21-grand-mere-mythologiste-chaumes",
+  "title": "Conte et musique : « Ma grand-mère est mythologiste »",
+  "date": "2027-02-21",
+  "time": "16h",
+  "place": "Bibliothèque Le Marque-Page, 10 avenue Arthus-Princé, Chéméré",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Conte musical",
+  "org": "Bibliothèque Le Marque-Page",
+  "desc": "Duo conte et musique de Noémie Truffaut et Carmen Leroy (50 min), où les mythes aident une petite-fille à retrouver sa grand-mère dans le dédale d'un hôpital ; gratuit sur réservation, dès 8 ans, renseignements à la bibliothèque (02 40 21 30 37).",
+  "url": "https://www.pornic.com/ma-grand-mere-est-mythologsite-duo-conte-et-musique-chaumes-en-retz.html",
+  "free": true,
+  "kids": true,
+  "ageMin": 8
+ },
+ {
   "id": "2027-02-21-yoga-tim-eco-domaine-pornic",
   "title": "Yoga avec Tim à l'Éco-Domaine",
   "date": "2027-02-21",
@@ -7841,7 +7887,7 @@
   "type": "fete",
   "category": "Thé dansant",
   "org": "Kadanses A2 Events",
-  "desc": "Après-midi dansant pour les seniors avec une chanteuse professionnelle et des taxis danseurs (danse de salon, latino, disco, variétés) ; 5 €, 10 € pour les non-Pornicais, renseignements à la mairie de Pornic (02 40 82 31 11).",
+  "desc": "Après-midi dansant pour les seniors avec une chanteuse professionnelle et des taxis danseurs (danse de salon, latino, disco, variétés), boissons et goûter offerts ; tarif à confirmer auprès de la mairie de Pornic (02 40 82 31 11), préinscription obligatoire.",
   "url": "https://www.pornic.com/apres-midi-dansant-a-pornic-pornic.html",
   "free": false,
   "kids": false
@@ -8273,5 +8319,37 @@
   "url": "https://www.pornicagglo.fr/evenement/cine-clic-les-jours-dapres-3/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-03-17-cinefilou-patouille-momo-brevin",
+  "title": "Cinéfilou : Patouille et Momo, les contes de la forêt",
+  "date": "2027-03-17",
+  "time": "16h15",
+  "place": "Cinéjade, avenue des Frères-Lumière",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Cinéma jeune public",
+  "org": "Cinéjade",
+  "desc": "Film d'animation (35 min) où Patouille et Momo découvrent les trésors de la forêt au fil des saisons ; séance adaptée aux jeunes enfants, dès 3 ans, goûter proposé après la séance du mercredi ; 4,50 € la séance.",
+  "url": "https://www.saint-brevin.com/cinefilou-patouille-et-momo-les-contes-de-la-foret.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 3
+ },
+ {
+  "id": "2027-03-17-spectacle-fast-brevin",
+  "title": "Théâtre : Fast (Cie INTI)",
+  "date": "2027-03-17",
+  "time": "20h",
+  "place": "Salle Étoile de Jade, avenue Georges-Brassens",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Théâtre",
+  "org": "Ville de Saint-Brevin-les-Pins",
+  "desc": "Spectacle participatif entre enquête documentaire et récit intime sur la fast fashion et notre rapport à la consommation (1h10, dès 13 ans) ; 11 € plein, 6 € réduit ou abonné, service culturel 02 40 64 44 44.",
+  "url": "https://www.saint-brevin.fr/agenda/spectacle-fast/",
+  "free": false,
+  "kids": false,
+  "ageMin": 13
  }
 ]
