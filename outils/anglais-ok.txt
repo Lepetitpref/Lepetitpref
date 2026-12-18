@@ -81,7 +81,6 @@ In Pornic, the Théâtre St-Gilles bus stop is about # m from the SNCF station b
 In Pornic, the Théâtre St-Gilles coach stop is about # m from the SNCF station by the streets (≈ # min on foot, according to OpenStreetMap). Pirmil: coach stop south of the Loire; take tram # or # into central Nantes.
 In Préfailles, from the State's public data.
 Install Le Petit Préf
-Kite good from #h to #h · Saint-Brevin, Les Rochelets
 La Bernerie
 La Bernerie (Jeanne d'Arc)
 La Bernerie cinema (Jeanne d'Arc)
@@ -137,7 +136,6 @@ Promoting contemporary art and current music in the Pays de Retz
 Promoting the local fare of the Pays de Retz, especially calf's head in all its culinary forms.
 Protecting and defending the rights of residents of the OPA area – rue de Nantes and its side roads between the Ria Sud, the Chaudron roundabout and the Joli séjour roundabout.
 Protecting the Birochère site
-Pré-Vincent
 Préfailles and nearby cinemas
 Préfailles beaches
 Préfailles choir (the directory only gives personal contact details).
@@ -156,7 +154,6 @@ Préfailles → Pornic
 Préfailles → Saint-Nazaire
 Préfailles' long-standing club, open to holidaymakers through short memberships (week from €# adult, €# child).
 Préfailles, Place de la Gare →
-Pré‑Vincent
 Pétanque all year round, competitions
 Pétanque club affiliated to UFOLEP.
 Rehearsals every @J at #h, salle de la Birochère (town hall annexe, # ter rue Pierre Fleury, Pornic); simple audition (singing in tune), one or two rehearsals possible before joining.
@@ -221,9 +218,8 @@ What sells and gets built in Préfailles, from public data
 Wind, swell and water: Open-Meteo forecasts (Météo-France and European models), refreshed each time you open the page. Tides: harmonic calculation calibrated on the SHOM tide tables for Pornic. A guide only, not for navigation.
 Workshops on @J and @J, salle René Deffain
 Write to Le Petit Préf
-next: today #h–#h · Préfailles
+next: tomorrow #h–#h · Préfailles
 or VHF channel # (CROSS Étel)
-vent faible et rafaleux · # nds travers-face après #h
 © Le Petit Préf, all rights reserved.
 “Recreational shore fishing” size gauge from the Syndicat mixte de la Baie de Bourgneuf (valid in Loire-Atlantique and Vendée), @M #, and the Loire-Atlantique Département shore-fishing fact sheet. A guide only: the official regulations are what count (town hall, Affaires maritimes in Saint-Nazaire).
 €#.# per journey until # Jan #; €#.# to €#.# to Saint-Nazaire (Ycéo included) from # Jan #
