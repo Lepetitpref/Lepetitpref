@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-18T06:13:40+00:00",
+ "maj": "2026-12-18T10:47:29+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 66,
-  "aff": 1288,
+  "aff": 1289,
   "ctr": 0.051,
   "pos": 16.7
  },
@@ -174,8 +174,8 @@
   {
    "d": "2026-12-17",
    "clics": 4,
-   "aff": 60,
-   "pos": 6.9
+   "aff": 61,
+   "pos": 7.9
   }
  ],
  "pages_28j": [
@@ -722,8 +722,8 @@
   {
    "page": "/marees/",
    "clics": 0,
-   "aff": 91,
-   "pos": 64.7
+   "aff": 92,
+   "pos": 64.8
   },
   {
    "page": "/marees/la-bernerie/",
@@ -834,6 +834,12 @@
    "clics": 0,
    "aff": 4,
    "pos": 55.5
+  },
+  {
+   "q": "horaire maree pordic",
+   "clics": 0,
+   "aff": 2,
+   "pos": 55
   },
   {
    "q": "horaire maree pornic",
