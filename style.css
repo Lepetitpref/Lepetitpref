@@ -908,6 +908,8 @@ p a:not(.btn):not(.lnk),.row-meta a:not(.btn),.tips a,.textline a{text-decoratio
 .ag-dates input{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
 .ag-dates-n{margin:2px var(--gutter) 4px;font-size:14px;color:var(--muted)}
 .filters .ag-dates-n{margin:2px 12px 6px}
+.dp-until{position:relative}.dp-until input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0;padding:0}
+.ag-until{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:2px 12px 6px;font-size:15px;color:var(--muted)}
 /* barre de filtres teintée pour qu'elle ressorte (puces blanches dedans) */
 .filters:not(.solo){background:color-mix(in srgb,var(--sel2) 9%,var(--surface));border-color:color-mix(in srgb,var(--sel2) 30%,var(--line))}
 .filters:not(.solo) .chip:not([aria-pressed="true"]){background:var(--surface)}
