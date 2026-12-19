@@ -675,8 +675,8 @@ function vAgenda(){const t=today(),rg=whenRange(),a=rg?rg[0]:t,b=rg?rg[1]:"9999-
   const hiddenN=list.length-longs.length-shown;
   return `${pageHead("À faire",S.events===null?"":(()=>{const fd=faireDay(),nd=list.length-longs.length,dT=fd?(fd===t?"aujourd'hui":fd===addDays(t,1)?"demain":dlong(fd)):"";if(S.when==="dates"){const [du,au]=whenRange("dates");return `Agenda, du ${esc(dlong(du))} au ${esc(dlong(au))} : ${nd?`${nd} sortie${nd>1?"s":""}`:"aucune sortie datée"} ${zoneTxt()}`;}return S.when==="we"?`Agenda, ce week-end : ${nd?`${nd} sortie${nd>1?"s":""}`:"aucune sortie datée"} ${zoneTxt()}`:fd?`Agenda, ${esc(dT)} : ${nd?`${nd} sortie${nd>1?"s":""}`:"aucune sortie datée"} ${zoneTxt()}`:`Agenda : ${nd} sortie${nd>1?"s":""} à venir ${zoneTxt()}`;})())}
   ${segAC("agenda")}
-  <div class="filters">${frow("frow","Quand",W.filter(([k])=>k!=="we"||dow(t)!==0||S.when==="we").map(([k,l])=>k==="jour"?dayPick(S.when,"agday"):qchip(l,S.when===k,`data-act="when" data-v="${k}"`)).join(""))}
-   ${S.when==="jour"?`<div class="ag-until"><span>Le ${esc(dlong(S.agDay))}</span>${untilPick(null)}</div>`:S.when==="dates"?(()=>{const [du,au]=whenRange("dates");return `<div class="ag-until"><span>Du ${esc(dlong(du))} au</span>${untilPick(au)}</div>`;})():""}
+  <div class="filters">${frow("frow","Quand",W.filter(([k])=>k!=="we"||dow(t)!==0||S.when==="we").map(([k,l])=>k==="jour"?calBtn():qchip(l,S.when===k,`data-act="when" data-v="${k}"`)).join(""))}
+   
    ${frow("frow","Filtres",`${chipSel(S.etype==="tous"?"Toutes les sorties":(ETL[S.etype]||"Toutes les sorties"),S.etype,types.map(([k,l])=>[k,k==="tous"?"Toutes les sorties":l]),"etype","tous")}${zoneSel()}${chipSel((WHO2().find(w=>w[0]===S.who)||WHO2()[0])[1],S.who,WHO2(),"who","tous")}${chip("Gratuit",S.free,'data-act="free"')}`)}</div>
   <section class="sec" id="s-agenda" style="padding-top:8px">${S.err?`<p class="empty">${esc(S.err)}</p>`:S.events===null?loadingTxt:list.length?(longs.length?`<details class="ev-long"><summary><span class="ev-long-ic">${ic("cal","i-s")}</span><span class="ev-long-t"><b>En ce moment : expos et rendez-vous sur plusieurs semaines</b><small>${longs.length} en cours · toucher pour voir</small></span></summary><ul class="list">${longs.sort((x,y)=>(x.end||"").localeCompare(y.end||"")).map(e=>evRow(e,{lead:"none"})).join("")}</ul></details>`:"")
     +(dayBlocks||(faireDay()?`<p class="empty">Rien d'annoncé ${(()=>{const fd=faireDay();return fd===t?"aujourd'hui":fd===addDays(t,1)?"demain":"le "+esc(dlong(fd));})()} ${zoneTxt()}. </p><button type="button" class="btn-day" data-act="when" data-v="tout">Voir toutes les dates</button>`:""))+(hiddenN>0?`<button type="button" class="btn btn-quiet btn-block" data-act="more" data-v="agenda">Afficher les ${hiddenN} autres</button>`:"")
@@ -710,7 +710,36 @@ function dayPick(cur,chg,max){const t=today(),rg=(cur==="dates"&&S.du)?whenRange
   /* pas encore choisie : un toucher prend ce jour (aujourd'hui) ; choisie : un toucher ouvre le calendrier pour changer de jour */
   if(!on)return `<button type="button" class="chip chip-q day-pick" aria-pressed="false" data-act="dpday" data-v="${chg}|${d}">${ic("cal","i-s")}${esc(cap(dshort(d).replace(/ [^ ]+$/,"")))}<span class="dp-caret" aria-hidden="true">▾</span></button>`;
   return `<label class="chip chip-q chip-sel day-pick" ${on?'aria-pressed="true"':""}>${ic("cal","i-s")}${esc(cap(dshort(d).replace(/ [^ ]+$/,"")))}<span class="dp-caret" aria-hidden="true">▾</span><input type="date" data-chg="${chg}" value="${d}" min="${t}"${max?` max="${max}"`:""} aria-label="Jour : ${d===t?"aujourd'hui, ":""}${esc(dlong(d))}. Toucher pour changer"></label>`;}
-function untilPick(au){const st=S.when==="dates"?whenRange("dates")[0]:(S.agDay||today());return `<label class="chip chip-q day-pick dp-until${au?" chip-sel":""}" ${au?'aria-pressed="true"':""}>${ic("cal","i-s")}${au?esc(cap(dshort(au).replace(/ [^ ]+$/,""))):"Jusqu'au…"}<span class="dp-caret" aria-hidden="true">▾</span><input type="date" data-chg="agau" value="${au||""}" min="${addDays(st,1)}" aria-label="Voir plusieurs jours : choisir le dernier jour"></label>`;}
+/* Agenda : un seul bouton date ; il ouvre un calendrier où l'on touche le premier jour puis le dernier */
+function calBtn(){const t=today(),rg=S.when==="dates"&&S.du?whenRange("dates"):null,fd=faireDay(),on=!!rg||S.when==="auj"||S.when==="jour",d=on&&fd?fd:t;
+  const short=x=>cap(dshort(x).replace(/ [^ ]+$/,""));
+  const lab=rg?(rg[0]===rg[1]?short(rg[0]):`${short(rg[0])} → ${short(rg[1])}`):short(d);
+  return `<button type="button" class="chip chip-q day-pick${on?" chip-sel":""}" aria-pressed="${on}" data-act="calopen" aria-haspopup="dialog">${ic("cal","i-s")}${esc(lab)}<span class="dp-caret" aria-hidden="true">▾</span></button>`;}
+let CAL=null;
+function openCal(){const t=today(),rg=S.when==="dates"&&S.du?whenRange("dates"):null,fd=faireDay();
+  CAL={a:rg?rg[0]:(fd&&S.when!=="dem"?fd:null),b:rg?rg[1]:null};
+  closeOverlays();const v=document.createElement("div");v.id="cal";v.innerHTML=`<div class="scrim" data-c="close"></div><div class="sheet cal-sheet" role="dialog" aria-modal="true" aria-labelledby="calT"></div>`;
+  document.body.appendChild(v);document.body.classList.add("locked");pageInert(true);document.addEventListener("keydown",calKey);v.addEventListener("click",calClick);drawCal();
+  requestAnimationFrame(()=>{const x=v.querySelector(".cal-d.on")||v.querySelector(".cal-d:not([disabled])");if(x)x.focus({preventScroll:true});});}
+function closeCal(){const v=$("#cal");if(v)v.remove();document.removeEventListener("keydown",calKey);if(!$("#menu")&&!$("#who")){pageInert(false);document.body.classList.remove("locked");}}
+function calKey(e){if(e.key==="Escape")closeCal();}
+function drawCal(){const sh=$("#cal .sheet");if(!sh)return;const sc=sh.scrollTop,t=today(),{a,b}=CAL,end=addDays(t,120);
+  let html="";const d0=new Date(t+"T12:00:00");
+  for(let m=0;m<4;m++){const y=d0.getFullYear()+Math.floor((d0.getMonth()+m)/12),mo=(d0.getMonth()+m)%12,first=`${y}-${String(mo+1).padStart(2,"0")}-01`;
+    if(first>end)break;const off=(new Date(first+"T12:00:00").getDay()+6)%7,nd=new Date(y,mo+1,0).getDate();
+    let cells="";for(let i=0;i<off;i++)cells+=`<span></span>`;
+    for(let n=1;n<=nd;n++){const ds=`${first.slice(0,8)}${String(n).padStart(2,"0")}`,past=ds<t,ends=ds===a||ds===b,inr=a&&b&&ds>a&&ds<b;
+      cells+=`<button type="button" class="cal-d${ends?" on":""}${inr?" in":""}${ds===t?" now":""}${a&&b&&ds===a?" s":""}${a&&b&&ds===b?" e":""}" data-c="d" data-v="${ds}" ${past?"disabled":""} aria-pressed="${ends||inr}" aria-label="${esc(dlong(ds))}">${n}</button>`;}
+    html+=`<div class="cal-m"><h3>${cap(MOIS[mo])} ${y}</h3><div class="cal-w" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div><div class="cal-g">${cells}</div></div>`;}
+  const msg=!a?"Touchez un jour, ou le premier jour puis le dernier.":b?`Du ${esc(dlong(a))} au ${esc(dlong(b))}.`:`Le ${esc(dlong(a))}. Touchez un autre jour pour voir plusieurs jours.`;
+  sh.innerHTML=`<div class="sheet-top"><div class="sheet-grab"></div><div class="sheet-head"><h2 class="sheet-title" id="calT">Quels jours ?</h2><button type="button" class="icon-btn" data-c="close" aria-label="Fermer" style="margin-right:-10px">${ic("close")}</button></div><p class="sheet-sub" aria-live="polite">${msg}</p></div>
+   ${html}
+   <div class="sheet-actions"><button type="button" class="btn btn-primary btn-block" data-c="ok" ${a?"":"disabled"}>${!a?"Choisissez un jour":b?"Voir ces jours":"Voir ce jour"}</button></div>`;
+  sh.scrollTop=sc;}
+function calClick(e){const el=e.target.closest("[data-c]");if(!el)return;const k=el.dataset.c;
+  if(k==="close"){closeCal();return;}
+  if(k==="d"){const d=el.dataset.v;if(!CAL.a||CAL.b||d<CAL.a){CAL.a=d;CAL.b=null;}else if(d===CAL.a){CAL.b=null;}else CAL.b=d;drawCal();const x=$(`#cal [data-v="${d}"]`);if(x)x.focus({preventScroll:true});return;}
+  if(k==="ok"&&CAL.a){const {a,b}=CAL;closeCal();if(b){S.du=a;S.au=b;sset("pp-dates",JSON.stringify({du:a,au:b}));setFaire("dates");}else setFaire("jour",a);render();}}
 function datesRow(){const t=today(),[du,au]=whenRange("dates");return `<div class="frow ag-dates"><label>Du <input type="date" data-chg="adu" value="${du}" min="${t}"></label><label>au <input type="date" data-chg="aau" value="${au}" min="${du}"></label></div><p class="ag-dates-n">Ouvrez une sortie puis touchez « Ajouter au calendrier » pour la mettre dans votre téléphone.</p>`;}
 function soirRange(){const t=today(),w=S.soirWhen||"7j";return w==="jour"?whenRange("jour"):w==="soir"?[t,t]:w==="demain"?[addDays(t,1),addDays(t,1)]:w==="we"?defaultStay():w==="dates"?whenRange("dates"):[t,addDays(t,6)];}
 function vSoirees(){const t=today(),[a,b]=soirRange(),ld=S.events===null;
@@ -2234,7 +2263,7 @@ const ACT={
   fc:v=>fcSpot(v),
 
   trmap:(v,el)=>trMap(el),
-  dpday:v=>{const [c,d]=v.split("|");if(CHG[c])CHG[c](d);render();},
+  calopen:()=>openCal(),dpday:v=>{const [c,d]=v.split("|");if(CHG[c])CHG[c](d);render();},
   mcadre:v=>{S.mCadre=S.mCadre===v?null:v;render();},mmom:v=>{S.mMom=!v||S.mMom===v?null:v;if(S.mMom)S.openToday=false;render();},mgall:()=>{S.mgFew=!S.mgFew;render();},mfish:v=>{S.mWhere=v;sset("pp-mwhere",v);S.mk="poisson";S.mkSec="produits";render();requestAnimationFrame(()=>scrollUnder(document.getElementById("acsel")));},
   where20:()=>{S.where="20";sset("cf-where","20");render();},
   mwhere20:()=>{const w=S.where==="ici"?"10":S.where;S.mWhere=w;S.openToday=true;sset("pp-mwhere",w);},
@@ -2262,7 +2291,7 @@ const ACT={
     try{const u=URL.createObjectURL(new Blob([kml()],{type:"application/vnd.google-earth.kml+xml"}));const a=document.createElement("a");a.href=u;a.download="lepetitpref-carte.kml";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
       if(st)st.textContent="Fichier enregistré. Sur mymaps.google.com : Créer une carte → Importer → ce fichier. La carte apparaît ensuite dans Google Maps, onglet « Enregistrés ».";
     }catch(e){if(st)st.textContent="Téléchargement annulé.";}}};
-const CHG={base:v=>{ACT.base(v);},trA:v=>{if(!v)return;ppOnce("usage-trajet");const a=S.trA;S.trA=v;if(v===S.trB)S.trB=a&&a!==v?a:([ORIG,...TRDEST].find(x=>x!==v));if(v!==ORIG&&S.trB!==ORIG)S.trB=ORIG;},trB:v=>{if(!v)return;const b=S.trB;if(v===S.trA)S.trA=b&&b!==v?b:ORIG;S.trB=v;if(v!==ORIG&&S.trA!==ORIG)S.trA=ORIG;},trto:v=>{if(TRDEST.includes(v))S.trTo=v;},trday:v=>{if(v)S.trDay=v;},trafter:v=>{const m=/^(\d{1,2}):(\d{2})/.exec(v||"");S.trAfter=m?m[1].padStart(2,"0")+"h"+m[2]:null;},imy:v=>{S.imY=v;S.imN=3;},cday:v=>{if(v)setFaire("jour",v);},agday:v=>{if(!v)return;setFaire("jour",v);render();},agau:v=>{if(!v)return;S.du=S.when==="dates"&&S.du?S.du:(S.agDay||today());S.au=v<S.du?S.du:v;sset("pp-dates",JSON.stringify({du:S.du,au:S.au}));setFaire("dates");render();},soirday:v=>{if(!v)return;setFaire("jour",v);render();},adu:v=>{S.du=v;if(S.au&&S.au<v)S.au=v;sset("pp-dates",JSON.stringify({du:S.du,au:S.au}));},aau:v=>{S.au=v;sset("pp-dates",JSON.stringify({du:S.du,au:S.au}));},mwhere:v=>{S.mWhere=v;sset("pp-mwhere",v);},awhere:v=>{S.aWhere=v;sset("pp-awhere",v);},etype:v=>{S.etype=v;},where:v=>{S.where=v;sset("cf-where",v);},who:v=>{S.who=v;},cat:v=>{S.cat=v;},tday:v=>{if(v)S.merDay=v;}};
+const CHG={base:v=>{ACT.base(v);},trA:v=>{if(!v)return;ppOnce("usage-trajet");const a=S.trA;S.trA=v;if(v===S.trB)S.trB=a&&a!==v?a:([ORIG,...TRDEST].find(x=>x!==v));if(v!==ORIG&&S.trB!==ORIG)S.trB=ORIG;},trB:v=>{if(!v)return;const b=S.trB;if(v===S.trA)S.trA=b&&b!==v?b:ORIG;S.trB=v;if(v!==ORIG&&S.trA!==ORIG)S.trA=ORIG;},trto:v=>{if(TRDEST.includes(v))S.trTo=v;},trday:v=>{if(v)S.trDay=v;},trafter:v=>{const m=/^(\d{1,2}):(\d{2})/.exec(v||"");S.trAfter=m?m[1].padStart(2,"0")+"h"+m[2]:null;},imy:v=>{S.imY=v;S.imN=3;},cday:v=>{if(v)setFaire("jour",v);},agday:v=>{if(!v)return;setFaire("jour",v);render();},soirday:v=>{if(!v)return;setFaire("jour",v);render();},adu:v=>{S.du=v;if(S.au&&S.au<v)S.au=v;sset("pp-dates",JSON.stringify({du:S.du,au:S.au}));},aau:v=>{S.au=v;sset("pp-dates",JSON.stringify({du:S.du,au:S.au}));},mwhere:v=>{S.mWhere=v;sset("pp-mwhere",v);},awhere:v=>{S.aWhere=v;sset("pp-awhere",v);},etype:v=>{S.etype=v;},where:v=>{S.where=v;sset("cf-where",v);},who:v=>{S.who=v;},cat:v=>{S.cat=v;},tday:v=>{if(v)S.merDay=v;}};
 document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(!el||!el.closest("#main"))return;
   const f=ACT[el.dataset.act];if(!f)return;if(el.tagName==="BUTTON")e.preventDefault();f(el.dataset.v,el,e);});
 document.addEventListener("change",e=>{const el=e.target.closest("[data-chg]");if(!el||!el.closest("#main"))return;const f=CHG[el.dataset.chg];if(f){f(el.value);render();}});

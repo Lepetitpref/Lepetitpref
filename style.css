@@ -908,8 +908,6 @@ p a:not(.btn):not(.lnk),.row-meta a:not(.btn),.tips a,.textline a{text-decoratio
 .ag-dates input{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
 .ag-dates-n{margin:2px var(--gutter) 4px;font-size:14px;color:var(--muted)}
 .filters .ag-dates-n{margin:2px 12px 6px}
-.dp-until{position:relative}.dp-until input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0;padding:0}
-.ag-until{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:2px 12px 6px;font-size:15px;color:var(--muted)}
 /* barre de filtres teintée pour qu'elle ressorte (puces blanches dedans) */
 .filters:not(.solo){background:color-mix(in srgb,var(--sel2) 9%,var(--surface));border-color:color-mix(in srgb,var(--sel2) 30%,var(--line))}
 .filters:not(.solo) .chip:not([aria-pressed="true"]){background:var(--surface)}
@@ -1683,3 +1681,15 @@ button.cal-lnk{background:none;border:0;padding:0;font:inherit;font-size:14px;fo
 @media (max-width:520px){.times{grid-template-columns:1fr;gap:2px 0;margin-top:8px}.times .t-cin{font-size:14px}}
 .tr-note.tr-miss{padding:10px 12px;margin:10px 0 6px;font-size:15px;background:color-mix(in srgb,var(--warn) 9%,transparent);border-radius:10px}
 /* version du site */:root{--pp-v:"20261219-0650"}
+
+/* Calendrier de l'Agenda (premier jour, puis dernier) */
+.cal-m{margin:6px 0 14px}
+.cal-m h3{margin:6px 0 6px;font:500 17px/1.2 var(--font-text);color:var(--ink)}
+.cal-w,.cal-g{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.cal-w span{font-size:13px;color:var(--faint);padding:2px 0}
+.cal-d{min-height:44px;border:0;background:none;color:var(--ink);font:500 16px var(--font-text);border-radius:22px;cursor:pointer}
+.cal-d:disabled{color:var(--faint);opacity:.5;cursor:default}
+.cal-d.now{box-shadow:inset 0 0 0 1px var(--line-strong)}
+.cal-d.in{background:color-mix(in srgb,var(--sel2) 16%,transparent);border-radius:0}
+.cal-d.on{background:var(--sel2);color:#fff}
+.cal-d.on.s{border-radius:22px 0 0 22px}.cal-d.on.e{border-radius:0 22px 22px 0}
