@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-19T06:12:46+00:00",
+ "maj": "2026-12-19T10:17:37+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 73,
-  "aff": 1375,
+  "aff": 1379,
   "ctr": 0.053,
   "pos": 16.7
  },
@@ -180,8 +180,8 @@
   {
    "d": "2026-12-18",
    "clics": 7,
-   "aff": 81,
-   "pos": 13.8
+   "aff": 85,
+   "pos": 14.8
   }
  ],
  "pages_28j": [
@@ -194,8 +194,8 @@
   {
    "page": "/agenda/",
    "clics": 7,
-   "aff": 129,
-   "pos": 13.9
+   "aff": 130,
+   "pos": 14.1
   },
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
@@ -236,7 +236,7 @@
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
    "clics": 3,
-   "aff": 57,
+   "aff": 58,
    "pos": 5.1
   },
   {
@@ -314,8 +314,8 @@
   {
    "page": "/que-faire/",
    "clics": 1,
-   "aff": 60,
-   "pos": 23.4
+   "aff": 62,
+   "pos": 24.2
   },
   {
    "page": "/cinema/billie-a-la-croisee-des-mondes/",
@@ -1054,8 +1054,8 @@
   {
    "q": "que faire à préfailles",
    "clics": 0,
-   "aff": 25,
-   "pos": 27.0
+   "aff": 26,
+   "pos": 27.4
   },
   {
    "q": "événements pornic",
