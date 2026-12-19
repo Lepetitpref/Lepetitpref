@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T05:28:13.586Z",
+ "maj": "2026-12-19T05:42:15.829Z",
  "bulletin": {
   "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
   "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 19 décembre 2026 à 06H15 légales.",
@@ -50,14 +50,14 @@
   ],
   "prochain": "Prochain bulletin le samedi 19 décembre 2026, vers 12H30 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-19T05:28:21.770Z"
+  "lu": "2026-12-19T05:42:26.024Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-19 05:30",
-  "h13": 3,
-  "hmax": 4.3,
-  "t13": 7.8,
+  "heure": "2026-12-19 06:00",
+  "h13": 3.6,
+  "hmax": 5.5,
+  "t13": 8.2,
   "dir": null,
   "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
