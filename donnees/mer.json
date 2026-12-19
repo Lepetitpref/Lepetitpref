@@ -1,63 +1,73 @@
 {
- "maj": "2026-12-19T05:42:15.829Z",
+ "maj": "2026-12-19T12:31:44.759Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 19 décembre 2026 à 06H15 légales.",
-  "avis": "Avis de grand frais à fort coup de vent Nr 155",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 19 décembre 2026 à 12H30 légales.",
+  "avis": "Avis de grand frais à fort coup de vent Nr 155.",
   "sections": [
    {
-    "t": "Situation générale le samedi 19 décembre 2026 à 00H00 UTC, et évolution",
+    "t": "Situation générale le samedi 19 décembre 2026 à 06H00 UTC, et évolution",
     "l": [
-     "Dépression atlantique \"DIANE\" 958 hPa à l'ouest de l'Irlande, se décalant vers le sud-est, prévue 979 hPa sur la Manche ce soir et sur le nord de la France demain. Son thalweg associé traverse le Golfe de Gascogne et la Manche aujourd'hui."
+     "Dépression atlantique \"DIANE\" 958 hPa à l'ouest de l'Irlande, se décalant vers le sud-est, prévue 979 hPa sur la Manche ce soir et sur le nord de la France demain. Thalwegs associés traversant le Golfe de Gascogne et la Manche aujourd'hui et demain."
     ]
    },
    {
-    "t": "Observations le samedi 19 décembre 2026 à 03H00 UTC",
+    "t": "Observations le samedi 19 décembre 2026 à 09H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Ouest 31 nœuds, rafales 43 nœuds, clair ou peu nuageux, visibilité 5 milles. Belle Ile : vent Ouest 23 nœuds, rafales 49 nœuds, couvert, pluies ou bruines, visibilité 1 mille. Ile d'Yeu : vent Ouest 21 nœuds, rafales 39 nœuds, mer forte, très nuageux à couvert, visibilité 4 milles. Groix : vent Ouest 21 nœuds, rafales 39 nœuds, mer forte, couvert, pluies ou bruines, visibilité 2 milles. Pointe de Chemoulin : vent Ouest 27 nœuds, rafales 47 nœuds, mer agitée, couvert, pluies ou bruines, visibilité 3 milles."
+     "Pointe de Penmarc'h : vent Ouest-Sud-Ouest 33 nœuds, rafales 52 nœuds, averses et grains, visibilité 5 milles. Belle Ile : vent Ouest-Sud-Ouest 31 nœuds, rafales 45 nœuds, clair ou peu nuageux, visibilité 9 milles. Ile d'Yeu : vent Ouest 23 nœuds, rafales 39 nœuds, mer forte, nuageux avec éclaircies, visibilité 8 milles. Groix : vent Ouest-Sud-Ouest 27 nœuds, rafales 45 nœuds, mer très forte, nuageux avec éclaircies, visibilité 4 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 27 nœuds, rafales 37 nœuds."
     ]
    },
    {
-    "t": "Prévisions pour la journée du samedi 19 décembre",
+    "t": "Prévisions pour l'après-midi du samedi 19 décembre",
     "l": [
-     "VENT : Sud-Ouest 7 à 8, parfois 9 à l'ouest de Belle-Ile l'après-midi. Fortes rafales.",
-     "MER : très forte à grosse, croisée, devenant très grosse vers Penmarc'h l'après-midi.",
-     "HOULE : longue d'Ouest à Nord-Ouest 3 à 4 m, s'amplifiant 5 à 7 m du sud au nord l'après-midi, localement 8 à 9 m à l'ouest de Groix en fin de journée.",
-     "TEMPS : averses parfois orageuses.",
+     "VENT : Sud-Ouest 7 à 8, parfois 9 à l'ouest de Belle-Ile. Fortes rafales.",
+     "MER : très forte à grosse, croisée, devenant très grosse de Penmarc'h à Belle Ile.",
+     "HOULE : longue d'Ouest à Nord-Ouest s'amplifiant 5 à 7 m du sud au nord l'après-midi, localement 8 à 9 m à l'ouest de Groix en fin de journée.",
+     "TEMPS : averses, grains, parfois orageux.",
      "VISIBILITE : mauvaise sous averses."
     ]
    },
    {
     "t": "Prévisions pour la nuit du samedi 19 décembre au dimanche 20 décembre",
     "l": [
-     "VENT : Ouest à Sud-Ouest 7 à 8, virant Nord-Ouest par l'ouest en milieu de nuit. Fortes rafales.",
-     "MER : grosse, localement très grosse vers Penmarc'h.",
+     "VENT : secteur Ouest 5 à 6, localement 7 à 8 au sud de Noirmoutier au début, fraîchissant Nord-Ouest 6 à 7 en milieu de nuit, parfois 8. Fortes rafales.",
+     "MER : très forte à grosse, croisée, localement très grosse de Penmarc'h à Belle Ile.",
      "HOULE : longue d'Ouest 6 à 7 m, localement 8 m à l'ouest de Groix.",
      "TEMPS : pluie et averses orageuses.",
-     "VISIBILITE : moyenne à mauvaise sous précipitations."
+     "VISIBILITE : mauvaise sous précipitations."
     ]
    },
    {
-    "t": "Tendance pour la journée du dimanche 20 décembre",
+    "t": "Prévisions pour la journée du dimanche 20 décembre",
     "l": [
-     "VENT : Nord-Ouest 7 à 8. Fortes rafales.",
+     "VENT : Nord à Nord-Ouest 6 à 7, parfois 8. Fortes rafales.",
      "MER : grosse à très grosse, s'atténuant très forte à grosse l'après-midi.",
      "HOULE : longue d'Ouest à Nord-Ouest 7 à 8 m, s'atténuant 4 à 5 m l'après-midi.",
      "TEMPS : pluie et averses, parfois orageuses.",
      "VISIBILITE : moyenne à mauvaise sous précipitations."
     ]
+   },
+   {
+    "t": "Tendance pour la nuit du 20 au 21, et la journée du lundi 21 décembre",
+    "l": [
+     "VENT : Nord-Ouest 7 à 8, mollissant progressivement 4 à 5 en fin de nuit, revenant Ouest à Sud-Ouest 4 à 5 le matin, fraîchissant 5 à 6 à la mi-journée. Rafales.",
+     "MER : très forte à grosse, croisée, localement très grosse de Penmarc'h à Belle Ile, s'atténuant forte à grosse du rivage vers le large l'après-midi.",
+     "HOULE : Ouest à Nord-Ouest s'atténuant progressivement 1 à 3.5 m du rivage vers le large en fin de nuit, puis temporairement 1 à 2 m en journée.",
+     "TEMPS : averses ou pluie en journée.",
+     "VISIBILITE : mauvaise sous averses."
+    ]
    }
   ],
-  "prochain": "Prochain bulletin le samedi 19 décembre 2026, vers 12H30 légales",
+  "prochain": "Prochain bulletin le samedi 19 décembre 2026, vers 18H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-19T05:42:26.024Z"
+  "lu": "2026-12-19T12:31:55.050Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-19 06:00",
-  "h13": 3.6,
-  "hmax": 5.5,
-  "t13": 8.2,
+  "heure": "2026-12-19 12:30",
+  "h13": null,
+  "hmax": null,
+  "t13": null,
   "dir": null,
   "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
