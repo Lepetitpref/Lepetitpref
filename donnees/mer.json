@@ -1,30 +1,20 @@
 {
- "maj": "2026-12-19T12:31:44.759Z",
+ "maj": "2026-12-19T19:10:21.936Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 19 décembre 2026 à 12H30 légales.",
-  "avis": "Avis de grand frais à fort coup de vent Nr 155.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 19 décembre 2026 à 18H15 légales.",
+  "avis": "Avis de grand frais à fort coup de vent Nr 156.",
   "sections": [
    {
-    "t": "Situation générale le samedi 19 décembre 2026 à 06H00 UTC, et évolution",
+    "t": "Situation générale le samedi 19 décembre 2026 à 12H00 UTC, et évolution",
     "l": [
-     "Dépression atlantique \"DIANE\" 958 hPa à l'ouest de l'Irlande, se décalant vers le sud-est, prévue 979 hPa sur la Manche ce soir et sur le nord de la France demain. Thalwegs associés traversant le Golfe de Gascogne et la Manche aujourd'hui et demain."
+     "Dépression atlantique \"DIANE\" 968 hPa à l'ouest des Cornouailles, se décalant vers l' l'est, prévue 979 hPa sur la Manche cette nuit et sur le nord de la France demain. Thalwegs associés traversant le Golfe de Gascogne et la Manche cette nuit et demain."
     ]
    },
    {
-    "t": "Observations le samedi 19 décembre 2026 à 09H00 UTC",
+    "t": "Observations le samedi 19 décembre 2026 à 15H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Ouest-Sud-Ouest 33 nœuds, rafales 52 nœuds, averses et grains, visibilité 5 milles. Belle Ile : vent Ouest-Sud-Ouest 31 nœuds, rafales 45 nœuds, clair ou peu nuageux, visibilité 9 milles. Ile d'Yeu : vent Ouest 23 nœuds, rafales 39 nœuds, mer forte, nuageux avec éclaircies, visibilité 8 milles. Groix : vent Ouest-Sud-Ouest 27 nœuds, rafales 45 nœuds, mer très forte, nuageux avec éclaircies, visibilité 4 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 27 nœuds, rafales 37 nœuds."
-    ]
-   },
-   {
-    "t": "Prévisions pour l'après-midi du samedi 19 décembre",
-    "l": [
-     "VENT : Sud-Ouest 7 à 8, parfois 9 à l'ouest de Belle-Ile. Fortes rafales.",
-     "MER : très forte à grosse, croisée, devenant très grosse de Penmarc'h à Belle Ile.",
-     "HOULE : longue d'Ouest à Nord-Ouest s'amplifiant 5 à 7 m du sud au nord l'après-midi, localement 8 à 9 m à l'ouest de Groix en fin de journée.",
-     "TEMPS : averses, grains, parfois orageux.",
-     "VISIBILITE : mauvaise sous averses."
+     "Pointe de Penmarc'h : vent Sud-Sud-Ouest 27 nœuds, rafales 47 nœuds, couvert, pluies ou bruines, visibilité 6 milles. Belle Ile : vent Sud-Ouest 35 nœuds, rafales 54 nœuds, visibilité 4 milles. Ile d'Yeu : vent Ouest-Sud-Ouest 23 nœuds, rafales 43 nœuds, mer forte, très nuageux à couvert, visibilité 5 milles. Groix : vent Sud-Ouest 29 nœuds, rafales 49 nœuds, mer très forte, visibilité 4 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 41 nœuds, rafales 52 nœuds, mer forte, visibilité 3 milles."
     ]
    },
    {
@@ -50,7 +40,7 @@
    {
     "t": "Tendance pour la nuit du 20 au 21, et la journée du lundi 21 décembre",
     "l": [
-     "VENT : Nord-Ouest 7 à 8, mollissant progressivement 4 à 5 en fin de nuit, revenant Ouest à Sud-Ouest 4 à 5 le matin, fraîchissant 5 à 6 à la mi-journée. Rafales.",
+     "VENT : Nord-Ouest 7 à 8, mollissant progressivement 4 à 5 en fin de nuit, revenant Ouest à Sud-Ouest 4 à 5 le matin, fraîchissant Ouest à Nord-Ouest 5 à 6 à la mi-journée. Rafales.",
      "MER : très forte à grosse, croisée, localement très grosse de Penmarc'h à Belle Ile, s'atténuant forte à grosse du rivage vers le large l'après-midi.",
      "HOULE : Ouest à Nord-Ouest s'atténuant progressivement 1 à 3.5 m du rivage vers le large en fin de nuit, puis temporairement 1 à 2 m en journée.",
      "TEMPS : averses ou pluie en journée.",
@@ -58,13 +48,13 @@
     ]
    }
   ],
-  "prochain": "Prochain bulletin le samedi 19 décembre 2026, vers 18H15 légales",
+  "prochain": "Prochain bulletin le dimanche 20 décembre 2026, vers 06H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-19T12:31:55.050Z"
+  "lu": "2026-12-19T19:10:29.603Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-19 12:30",
+  "heure": "2026-12-19 19:30",
   "h13": null,
   "hmax": null,
   "t13": null,
