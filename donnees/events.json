@@ -16,22 +16,6 @@
   "url": "https://en.pornic.com/exhibition-antho-and-photography-pornic.html"
  },
  {
-  "id": "2026-10-16-expo-champignons-ste-pazanne",
-  "title": "Exposition « Cueillette de champignons »",
-  "date": "2026-10-16",
-  "time": "",
-  "place": "Bibliothèque municipale, 32 avenue de la Source",
-  "town": "Sainte-Pazanne",
-  "type": "expo",
-  "category": "Exposition",
-  "org": "Bibliothèque À Livre Ouvert",
-  "desc": "Œuvres de l'atelier « Des bouts de ficelles » du CAA de l'Adapeila, aux heures d'ouverture de la bibliothèque ; entrée libre.",
-  "url": "https://www.sainte-pazanne.fr/agenda/exposition/",
-  "free": true,
-  "kids": true,
-  "end": "2026-12-16"
- },
- {
   "id": "2026-11-04-petites-mains-compagnie-ateliers-brevin",
   "ageMax": 10,
   "ageMin": 3,
@@ -72,26 +56,6 @@
   "days": [
    3
   ]
- },
- {
-  "id": "2026-11-04-echecs-moutiers",
-  "ageMin": 5,
-  "category": "Échecs",
-  "date": "2026-11-04",
-  "desc": "Chaque mercredi en période scolaire (dernière séance de l'année le 16 décembre) : apprendre ou jouer avec un membre de Jade Échecs Pornic, dès 5 ans, débutants bienvenus, gratuit. Tél. 02 40 82 75 77.",
-  "end": "2026-12-16",
-  "kids": true,
-  "org": "Bibliothèque Raymond Devos / Jade Échecs Pornic",
-  "place": "Bibliothèque Raymond Devos",
-  "time": "16h–18h30",
-  "title": "Jeux d'échecs à la bibliothèque",
-  "town": "Les Moutiers-en-Retz",
-  "type": "atelier",
-  "url": "https://www.jds.fr/pornic/manifestations/jeux-d-echecs-1313430_A",
-  "days": [
-   3
-  ],
-  "free": true
  },
  {
   "id": "2026-11-07-p-tits-bouquineurs-heure-brevin",
@@ -250,22 +214,6 @@
   "town": "La Bernerie-en-Retz",
   "type": "expo",
   "url": "https://en.pornic.com/exposition-bicentenaire-de-la-photographie-la-bernerie-en-retz.html"
- },
- {
-  "id": "2026-12-04-expo-tricots-papier-brevin",
-  "title": "Exposition : Tricots et tissages de papier",
-  "date": "2026-12-04",
-  "end": "2026-12-16",
-  "time": "",
-  "place": "Médiathèque Jules Verne, 30 avenue Jules Verne",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "expo",
-  "category": "Exposition",
-  "org": "Médiathèque Jules Verne",
-  "desc": "Œuvres tricotées et tissées à partir de pages de livres par Frédérique Coquet, aux heures d'ouverture de la médiathèque ; entrée libre et gratuite.",
-  "url": "https://www.saint-brevin.com/expo-tricots-et-tissages-de-papier.html",
-  "free": true,
-  "kids": true
  },
  {
   "id": "2026-12-04-petite-foret-pere-noel-prefailles",
@@ -432,269 +380,6 @@
   "url": "https://www.saintpereenretz.fr/events/expo-maison-pour-tous/",
   "free": false,
   "kids": true
- },
- {
-  "id": "2026-12-16-racontees-ste-pazanne",
-  "title": "Les Racontées : lectures pour les 4-7 ans",
-  "date": "2026-12-16",
-  "time": "10h et 11h",
-  "place": "Bibliothèque À livre ouvert, 32 avenue de la Source",
-  "town": "Sainte-Pazanne",
-  "type": "spectacle",
-  "category": "Lecture enfants",
-  "org": "Bibliothèque À livre ouvert",
-  "desc": "Lectures animées en petit comité, ponctuées de surprises et de chansons, séances de 40 min à 10h ou 11h ; gratuit, réservation obligatoire en ligne auprès de la bibliothèque (02 40 02 69 13).",
-  "url": "https://www.pornic.com/les-racontees-lecture-pour-les-enfants-de-4-a-7-ans-ste-pazanne.html",
-  "free": true,
-  "kids": true,
-  "ageMin": 4,
-  "ageMax": 7
- },
- {
-  "id": "2026-12-16-rdv-histoires-plus-6-ans-moutiers",
-  "title": "Le Rendez-vous des histoires (plus de 6 ans)",
-  "date": "2026-12-16",
-  "time": "10h30",
-  "place": "Bibliothèque municipale, rue des Lutins",
-  "town": "Les Moutiers-en-Retz",
-  "type": "spectacle",
-  "category": "Lecture enfants",
-  "org": "Bibliothèque des Moutiers-en-Retz",
-  "desc": "Lectures d'histoires par les bénévoles de la bibliothèque pour les enfants de plus de 6 ans.",
-  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/le-rendez-vous-des-histoires-pour-les-plus-de-6-ans/",
-  "free": false,
-  "kids": true,
-  "ageMin": 6
- },
- {
-  "id": "2026-12-16-art-floral-noel-14h-st-michel",
-  "title": "Atelier d'art floral de Noël",
-  "date": "2026-12-16",
-  "time": "14h",
-  "place": "Salle Beauséjour, rue du Chevecier",
-  "town": "Saint-Michel-Chef-Chef",
-  "type": "atelier",
-  "category": "Atelier créatif",
-  "org": "Floretz44",
-  "desc": "Atelier de l'association Floretz44 : composer son décor de table de Noël, fleurs, végétaux et outils fournis (apporter protection de table, sécateur et ciseaux) ; 22 €, réservation obligatoire avant le 10 décembre à floretz44@gmail.com ; deux créneaux, 9h30 ou 14h.",
-  "url": "https://www.pornic.com/atelier-d-art-floral-noel-st-michel-chef-chef.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-16-temps-aidants-ste-pazanne",
-  "title": "Le temps des aidants",
-  "date": "2026-12-16",
-  "time": "14h30–16h30",
-  "place": "Maison Citoyenne, 47 rue de l'Hôtel de Ville",
-  "town": "Sainte-Pazanne",
-  "type": "vielocale",
-  "category": "Rencontre",
-  "org": "Maison citoyenne de Sainte-Pazanne",
-  "desc": "Un moment de pause pour les aidants, pour se retrouver et souffler autour d'un jeu, avec Retz'accueil et la plateforme Retz'pit ; entrée libre et gratuite.",
-  "url": "https://www.pornic.com/le-temps-des-aidants-ste-pazanne.html",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-16-atelier-noel-bibliotheque-st-hilaire",
-  "title": "Atelier de Noël à la bibliothèque",
-  "date": "2026-12-16",
-  "time": "14h30–18h",
-  "place": "Bibliothèque « Les Mots Passants »",
-  "town": "Saint-Hilaire-de-Chaléons",
-  "type": "atelier",
-  "category": "Bricolage de Noël",
-  "org": "Bibliothèque « Les Mots Passants »",
-  "desc": "Bricolage de Noël pour les enfants dès 4 ans ; gratuit, sur réservation sur le site de la bibliothèque.",
-  "url": "https://www.saint-hilaire-de-chaleons.fr/agenda/917995",
-  "free": true,
-  "kids": true,
-  "ageMin": 4
- },
- {
-  "id": "2026-12-16-atelier-origami-clion-pornic",
-  "title": "Atelier : déco de Noël et fleurs en origami",
-  "date": "2026-12-16",
-  "time": "14h–15h",
-  "place": "Épicerie associative Le Court-Circuit, Le Clion-sur-Mer",
-  "town": "Pornic",
-  "type": "atelier",
-  "category": "Atelier créatif",
-  "org": "Les Ateliers de Maia",
-  "desc": "Décorations, petits cadeaux et fleurs en origami à partir de papiers anciens et de cartes routières recyclés, boisson chaude offerte, dès 7 ans ; 10 €, réservation obligatoire auprès des Ateliers de Maia (office de tourisme ou formulaire en ligne).",
-  "url": "https://www.pornic.com/atelier-deco-de-noel-et-fleurs-en-origami-pornic.html",
-  "free": false,
-  "kids": true,
-  "ageMin": 7
- },
- {
-  "id": "2026-12-16-atelier-tisane-eco-domaine-pornic",
-  "title": "Atelier : je compose ma tisane",
-  "date": "2026-12-16",
-  "time": "14h–16h",
-  "place": "Éco-Domaine La Fontaine, chemin des Noëlles",
-  "town": "Pornic",
-  "type": "atelier",
-  "category": "Atelier plantes",
-  "org": "Éco-Domaine La Fontaine",
-  "desc": "Visite du jardin et du séchoir avec une paysanne herboriste, puis composition de son propre mélange de tisane à emporter ; 35 €, 2 à 8 personnes, réservation obligatoire.",
-  "url": "https://www.pornic.com/atelier-je-compose-ma-tisane-a-l-eco-domaine-la-fontaine-pornic.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-16-mercredi-bricole-carte-planter-pornic",
-  "title": "Atelier « Mon mercredi bricole » : carte à planter",
-  "date": "2026-12-16",
-  "time": "14h–16h",
-  "place": "Les Hameaux Bio (Biocoop), espace La Friche, 1 rue du Traité de Lisbonne, zone de l'Europe",
-  "town": "Pornic",
-  "type": "atelier",
-  "category": "Atelier enfants",
-  "org": "Les Ateliers de Maia",
-  "desc": "Fabrication d'une carte ensemencée à offrir pour les fêtes, qui se plante après lecture, avec Camille des Ateliers de Maia ; dès 5 ans, 10 € l'atelier, réservation, boisson chaude offerte.",
-  "url": "https://www.pornic.com/atelier-mon-mercredi-bricole-carte-a-planter-a-glisser-sous-le-sapin-pornic.html",
-  "free": false,
-  "kids": true,
-  "ageMin": 5
- },
- {
-  "id": "2026-12-16-exploration-creative-villeneuve",
-  "title": "Exploration créative dès 8 ans : création de Noël",
-  "date": "2026-12-16",
-  "time": "14h–16h30",
-  "place": "Atelier Fantaisie Retz'Créative, 2 rue du Petit Chemin, Bourgneuf",
-  "town": "Villeneuve-en-Retz",
-  "type": "atelier",
-  "category": "Atelier créatif",
-  "org": "Retz'Créative",
-  "desc": "Atelier de 2h30 dès 8 ans pour créer une décoration ou un cadeau de Noël, matériel et boisson compris ; 30 €, 5 places, sur réservation.",
-  "url": "https://www.pornic.com/exploration-creative-des-8-ans-villeneuve-en-retz.html",
-  "free": false,
-  "kids": true,
-  "ageMin": 8
- },
- {
-  "id": "2026-12-16-marche-noel-sableaux-brevin",
-  "title": "Marché de Noël de la résidence des Sableaux",
-  "date": "2026-12-16",
-  "time": "14h–18h",
-  "place": "Résidence autonomie Les Sableaux, 23 avenue des Sableaux",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "fete",
-  "category": "Marché de Noël",
-  "org": "Résidence autonomie Les Sableaux",
-  "desc": "Stands de créateurs locaux (broderie, tricot, vannerie, artisanat) et coin gourmand avec vin chaud et crêpes maison ; entrée libre, tél. 02 40 27 14 84.",
-  "url": "https://www.saint-brevin.com/marche-de-noel-aux-sableaux.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-16-emission-tele-abris-jade-brevin",
-  "title": "Assistez à l'enregistrement d'une émission télévisée",
-  "date": "2026-12-16",
-  "time": "15h",
-  "place": "Foyer de vie Les Abris de Jade, 57 avenue de Bodon",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "category": "Émission télé",
-  "org": "Communauté de communes Sud Estuaire",
-  "desc": "Un vrai plateau télé installé aux Abris de Jade pour une émission préparée avec les résidents, projet de l'association Coucou Bazar et du vidéaste Valentin Ferré ; entrée libre et gratuite.",
-  "url": "https://www.saint-brevin.com/assistez-a-lemission-televisee.html",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-16-a-vous-de-jouer-brevin",
-  "title": "À vous de jouer ! Après-midi jeux de société",
-  "date": "2026-12-16",
-  "time": "15h–17h",
-  "place": "Médiathèque Jules Verne, 30 avenue Jules Verne",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "jeux",
-  "category": "Jeux de société",
-  "org": "Médiathèque Jules Verne",
-  "desc": "Rendez-vous mensuel du mercredi pour découvrir des jeux de société, seul, en famille ou entre amis ; entrée libre et gratuite, tout public.",
-  "url": "https://www.saint-brevin.com/a-vous-de-jouer.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-16-atelier-feutrine-brevin",
-  "title": "Atelier feutrine : décorations",
-  "date": "2026-12-16",
-  "time": "16h–17h30",
-  "category": "Atelier feutrine",
-  "desc": "Travailler la feutrine pour réaliser de jolies décorations, dès 7 ans ; 28 € fournitures incluses, réservation au 09 88 59 54 26 ou sur place.",
-  "url": "https://www.saint-brevin.com/atelier-feutrine.html",
-  "kids": true,
-  "town": "Saint-Brevin-les-Pins",
-  "type": "atelier",
-  "org": "L'Aiguille des Pins",
-  "place": "272 avenue de Mindin",
-  "free": false,
-  "ageMin": 7
- },
- {
-  "id": "2026-12-16-atelier-arbres-fruitiers-pornic",
-  "title": "Atelier : entretenir ses arbres fruitiers",
-  "date": "2026-12-16",
-  "time": "16h–18h",
-  "place": "Éco-Domaine La Fontaine",
-  "town": "Pornic",
-  "type": "atelier",
-  "category": "Atelier jardin",
-  "org": "Éco-Domaine La Fontaine",
-  "desc": "Atelier pratique pour apprendre à soigner et tailler ses arbres fruitiers ; 25 €, sur réservation.",
-  "url": "https://www.pornic.com/atelier-prendre-soin-de-ses-arbres-fruitiers-pornic.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-16-quartier-dans-la-ville-brevin",
-  "title": "Un quartier dans la ville : rencontre avec les élus",
-  "date": "2026-12-16",
-  "time": "18h",
-  "place": "Salle de l'Estuaire, 1 allée de la Loire",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "vielocale",
-  "category": "Réunion publique",
-  "org": "Ville de Saint-Brevin-les-Pins",
-  "desc": "Première des rencontres publiques de quartier avec les élus (actualité de la ville, questions, projets) ; ouverte à tous, quel que soit le quartier, questions possibles à l'avance sur le site de la Ville.",
-  "url": "https://www.saint-brevin.fr/agenda/un-quartier-dans-la-ville/",
-  "free": true,
-  "kids": false
- },
- {
-  "id": "2026-12-16-semaine-musicale-noel-pornic",
-  "title": "Semaine musicale de Noël : ensembles et Parcours Découverte",
-  "date": "2026-12-16",
-  "time": "18h",
-  "place": "Salle Belle-Île, École municipale de musique, place de la Marne",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Concert d'élèves",
-  "org": "École municipale de musique de Pornic",
-  "desc": "Accordéons, ensemble traditionnel, orchestre, saxophones, flûtes et les plus jeunes élèves du Parcours Découverte ; entrée libre.",
-  "url": "https://www.pornic.fr/evenement/la-semaine-musicale-de-noel/",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-16-art-floral-noel-st-michel",
-  "title": "Atelier d'art floral de Noël",
-  "date": "2026-12-16",
-  "time": "9h30",
-  "place": "Salle Beauséjour, rue du Chevecier",
-  "town": "Saint-Michel-Chef-Chef",
-  "type": "atelier",
-  "category": "Atelier créatif",
-  "org": "Floretz44",
-  "desc": "Atelier de l'association Floretz44 : composer son décor de table de Noël, fleurs, végétaux et outils fournis (apporter protection de table, sécateur et ciseaux) ; 22 €, réservation obligatoire avant le 10 décembre à floretz44@gmail.com ; deux créneaux, 9h30 ou 14h.",
-  "url": "https://www.pornic.com/atelier-d-art-floral-noel-st-michel-chef-chef.html",
-  "free": false,
-  "kids": false
  },
  {
   "id": "2026-12-17-bebes-lecteurs-st-hilaire",
@@ -881,22 +566,6 @@
   "desc": "Après-midi et soirée de Noël : chants, arrivée du Père Noël à 15h30 sur le char du Comité de la Mi-Carême, goûter, récital de l'école de musique à 18h, tombola à 19h15 et musique à 19h30.",
   "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
   "free": false,
-  "kids": true
- },
- {
-  "id": "2026-12-19-noel-feerique-pornic",
-  "title": "Un Noël à Pornic : le Village de Noël",
-  "date": "2026-12-18",
-  "end": "2026-12-27",
-  "time": "14h–20h",
-  "place": "Esplanade de la Ria",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "Village de Noël",
-  "org": "Ville de Pornic",
-  "desc": "Village de Noël sur le Vieux Port : patinoire et jeux en bois en accès libre, poneys (5 €) et calèche (3 €), trampoline, ateliers, spectacles et DJ set chaque soir dès 19h ; 14h–18h le 24, fermé le 25.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": true,
   "kids": true
  },
  {
@@ -1187,6 +856,22 @@
   "kids": false
  },
  {
+  "id": "2026-12-19-jeu-vitrines-noel-prefailles",
+  "title": "Le jeu des vitrines de Noël",
+  "date": "2026-12-19",
+  "end": "2026-12-30",
+  "time": "",
+  "place": "Commerces du centre-bourg",
+  "town": "Préfailles",
+  "type": "jeux",
+  "category": "Jeu de Noël",
+  "org": "Pref'Eco, association des commerçants de Préfailles",
+  "desc": "Jeu du « juste prix » dans les vitrines décorées des commerçants du centre-bourg, tous les jours : on estime la valeur des vitrines, le bulletin de participation est remis chez les commerçants participants pour un achat de plus de 3 € ; pour petits et grands.",
+  "url": "https://www.pornic.com/le-jeu-des-vitrines-de-noel-a-prefailles-prefailles.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-19-vacances-bibliotheque-ste-pazanne",
   "title": "Activités des vacances à la bibliothèque",
   "date": "2026-12-19",
@@ -1402,21 +1087,6 @@
   "url": "https://www.saint-brevin.com/ateliers-parents-enfants.html"
  },
  {
-  "id": "2026-12-19-fanfare-kafi-pornic",
-  "title": "Fanfare Kafi : Bazar Thérapie",
-  "date": "2026-12-19",
-  "time": "14h et 16h30",
-  "place": "Esplanade de la Ria",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Fanfare",
-  "org": "Ville de Pornic",
-  "desc": "La fanfare Kafi lance les animations du Village de Noël : cuivres, percussions et guitare aux sonorités métissées.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": false,
-  "kids": true
- },
- {
   "id": "2026-12-19-vannerie-ecofolies-ste-pazanne",
   "title": "Atelier vannerie de Noël à la ferme",
   "date": "2026-12-19",
@@ -1459,6 +1129,36 @@
   "org": "L'écrin de la belle étoile",
   "desc": "Nourrissage des lamas, atelier créatif avec leur laine pour décorer le sapin, goûter de Noël et passage du Père Noël dans cette ferme de camélidés ; 15 € par enfant, réservation obligatoire auprès de l'éleveur, prévoir bottes et vêtements chauds.",
   "url": "https://www.pornic.com/fetons-noel-avec-les-lamas-et-les-chamelles-a-l-ecrin-de-la-belle-etoile-st-michel-chef-chef.html",
+  "free": false,
+  "kids": true
+ },
+ {
+  "id": "2026-12-19-maquillage-artistique-relais-pornic",
+  "title": "Maquillage artistique (Un Noël à Pornic)",
+  "date": "2026-12-19",
+  "time": "14h–17h30",
+  "place": "Relais Saint-Gilles, 7 rue Fernand de Mun",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Les maquilleurs de Graines d'Arts 44 transforment les visages des petits et des grands ; atelier maintenu à l'abri au Relais Saint-Gilles malgré le report du village ; gratuit.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": true,
+  "kids": true
+ },
+ {
+  "id": "2026-12-19-serigraphie-la-ventura-relais-pornic",
+  "title": "Atelier de sérigraphie de Noël (La Ventura)",
+  "date": "2026-12-19",
+  "time": "14h–17h30",
+  "place": "Relais Saint-Gilles, 7 rue Fernand de Mun",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Initiation à la sérigraphie manuelle pour créer un visuel de Noël à offrir ; atelier maintenu au Relais Saint-Gilles ; accessible à tous, sur inscription à evenements@pornic.fr.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
   "free": false,
   "kids": true
  },
@@ -1594,21 +1294,6 @@
   "kids": true
  },
  {
-  "id": "2026-12-19-palmarius-feu-pornic",
-  "title": "Palmarius, spectacle de feu",
-  "date": "2026-12-19",
-  "time": "18h",
-  "place": "Plage de la Noëveillard",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Spectacle de feu",
-  "org": "Ville de Pornic",
-  "desc": "Danse, jonglerie, feu et pyrotechnie sur des airs classiques par Pyronix Production, dans le cadre d'Un Noël à Pornic.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": false,
-  "kids": true
- },
- {
   "id": "2026-12-19-challans-comedy-club-chope-pornic",
   "title": "Soirée humour avec le Challans Comedy Club",
   "date": "2026-12-19",
@@ -1652,22 +1337,6 @@
   "url": "https://www.pornic.com/comedie-ailleurs-pornic.html",
   "free": false,
   "kids": false
- },
- {
-  "id": "2026-12-19-dj-set-barbe-bleue-pornic",
-  "title": "DJ set du collectif Barbe Bleue",
-  "date": "2026-12-19",
-  "end": "2026-12-23",
-  "time": "19h",
-  "place": "Esplanade de la Ria",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "DJ set de Noël",
-  "org": "Ville de Pornic",
-  "desc": "Chaque soir à partir de 19h pendant les fêtes, le collectif Barbe Bleue passe des disques en plein air sur l'esplanade de la Ria ; gratuit, tout public.",
-  "url": "https://www.pornic.com/dj-set-par-le-collectif-barbe-bleue-pornic.html",
-  "free": true,
-  "kids": true
  },
  {
   "id": "2026-12-19-festi-noel-st-cyr-villeneuve",
@@ -1777,6 +1446,22 @@
   "kids": true
  },
  {
+  "id": "2026-12-19-noel-feerique-pornic",
+  "title": "Un Noël à Pornic : le Village de Noël",
+  "date": "2026-12-20",
+  "end": "2026-12-27",
+  "time": "14h–20h",
+  "place": "Esplanade de la Ria",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "Village de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Village de Noël sur le Vieux Port : patinoire et jeux en bois en accès libre, poneys (5 €) et calèche (3 €), trampoline, ateliers, spectacles et DJ set chaque soir dès 19h ; ouverture décalée au dimanche 20 décembre à 14h en raison de la météo ; 14h–18h le 24, fermé le 25.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-20-solstice-hiver-paimboeuf",
   "title": "Fête du Solstice d'hiver et feu d'artifice",
   "date": "2026-12-20",
@@ -1867,6 +1552,21 @@
   "kids": true
  },
  {
+  "id": "2026-12-20-photobooth-sassy-swinger-pornic",
+  "title": "Photobooth de Noël et chorale Les Sassy Swinger",
+  "date": "2026-12-20",
+  "time": "16h–19h",
+  "place": "Ville Haute, sur le marché",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "Animation de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Photo souvenir de Noël en famille ou entre amis, avec les chants de Noël de la chorale Les Sassy Swinger.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2026-12-20-chalets-gourmands-st-viaud",
   "title": "Chalets gourmands de Noël et crèche flottante",
   "date": "2026-12-20",
@@ -1925,6 +1625,22 @@
   "desc": "Déambulation de cerfs et de biches géants par la Cie Remue-Ménage, des arches du château jusqu'au Village de Noël.",
   "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
   "free": false,
+  "kids": true
+ },
+ {
+  "id": "2026-12-19-dj-set-barbe-bleue-pornic",
+  "title": "DJ set du collectif Barbe Bleue",
+  "date": "2026-12-20",
+  "end": "2026-12-23",
+  "time": "19h",
+  "place": "Esplanade de la Ria",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "DJ set de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Chaque soir à partir de 19h pendant les fêtes, le collectif Barbe Bleue passe des disques en plein air sur l'esplanade de la Ria (à partir du dimanche 20 décembre, report météo) ; gratuit, tout public.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": true,
   "kids": true
  },
  {
@@ -2108,6 +1824,21 @@
   "ageMin": 4
  },
  {
+  "id": "2026-12-21-atelier-vitrail-tiffany-pornic",
+  "title": "Atelier : suspension en vitrail Tiffany",
+  "date": "2026-12-21",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Réaliser sa propre suspension en verre selon la technique Tiffany avec une artisane vitrailliste (Vitrail Ad Vitrum Aeternam) ; tous publics, enfants accompagnés d'un adulte, sur inscription.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-21-noel-ferme-demoiselles-st-viaud",
   "title": "Noël à la ferme des Demoiselles des Champs",
   "date": "2026-12-21",
@@ -2264,6 +1995,21 @@
   "free": true,
   "kids": true,
   "ageMin": 6
+ },
+ {
+  "id": "2026-12-22-atelier-vitrail-tiffany-pornic",
+  "title": "Atelier : suspension en vitrail Tiffany",
+  "date": "2026-12-22",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Réaliser sa propre suspension en verre selon la technique Tiffany avec une artisane vitrailliste (Vitrail Ad Vitrum Aeternam) ; tous publics, enfants accompagnés d'un adulte, sur inscription.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-22-apres-midi-dansant-clion",
@@ -2533,6 +2279,51 @@
   "free": false,
   "kids": true,
   "ageMin": 5
+ },
+ {
+  "id": "2026-12-23-atelier-braille-ria-pornic",
+  "title": "Atelier : carte de vœux en braille",
+  "date": "2026-12-23",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Initiation ludique au braille avec l'association Les Copains de Micka pour créer sa carte de vœux en relief ; tous publics, enfants accompagnés d'un adulte, sur inscription, 10 participants par atelier.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": false,
+  "kids": true
+ },
+ {
+  "id": "2026-12-23-maquillage-artistique-ria-pornic",
+  "title": "Maquillage artistique (Un Noël à Pornic)",
+  "date": "2026-12-23",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Les maquilleurs de Graines d'Arts 44 transforment les visages des petits et des grands au Village de Noël ; gratuit.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": true,
+  "kids": true
+ },
+ {
+  "id": "2026-12-23-serigraphie-la-ventura-ria-pornic",
+  "title": "Atelier de sérigraphie de Noël (La Ventura)",
+  "date": "2026-12-23",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Initiation à la sérigraphie manuelle pour créer un visuel de Noël à offrir ; accessible à tous, sur inscription à evenements@pornic.fr.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2026-12-23-pr-paillette-15h-brevin",
@@ -2862,6 +2653,36 @@
   "free": false,
   "kids": true,
   "ageMin": 5
+ },
+ {
+  "id": "2026-12-26-atelier-braille-ria-pornic",
+  "title": "Atelier : carte de vœux en braille",
+  "date": "2026-12-26",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Initiation ludique au braille avec l'association Les Copains de Micka pour créer sa carte de vœux en relief ; tous publics, enfants accompagnés d'un adulte, sur inscription, 10 participants par atelier.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": false,
+  "kids": true
+ },
+ {
+  "id": "2026-12-26-maquillage-artistique-ria-pornic",
+  "title": "Maquillage artistique (Un Noël à Pornic)",
+  "date": "2026-12-26",
+  "time": "14h–17h30",
+  "place": "Village de Noël, esplanade de la Ria",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier de Noël",
+  "org": "Ville de Pornic",
+  "desc": "Les maquilleurs de Graines d'Arts 44 transforment les visages des petits et des grands au Village de Noël ; gratuit.",
+  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2026-12-26-atelier-boule-graisse-oiseaux-eco-domaine-pornic",
@@ -4170,6 +3991,21 @@
   "url": "https://www.fest.fr/repair-cafe-de-pornic-2664914.html"
  },
  {
+  "id": "2027-01-05-repair-cafe-ste-pazanne",
+  "title": "Repair Café",
+  "date": "2027-01-05",
+  "time": "18h–20h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Repair Café",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Des bricoleurs bénévoles aident à réparer petits appareils, vêtements, bijoux ou vélos plutôt que de les jeter ; entrée libre, consommation de courtoisie, fournitures éventuellement payantes.",
+  "url": "https://www.pornic.com/repair-cafe-ste-pazanne.html",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-01-06-saisons-hanabi-brevin",
   "title": "Les Saisons Hanabi : films japonais en avant-première",
   "date": "2027-01-06",
@@ -4186,6 +4022,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-06-atelier-gateaux-ste-pazanne",
+  "title": "Viens faire des gâteaux",
+  "date": "2027-01-06",
+  "time": "10h30–11h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Atelier pâtisserie",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Atelier pâtisserie aux recettes plus légères pour le goûter du café, offert l'après-midi aux enfants participants ; entrée libre et gratuite, enfants accompagnés d'un adulte.",
+  "url": "https://www.pornic.com/viens-faire-des-gateaux-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-06-conte-petits-lecteurs-bernerie",
   "category": "Lecture enfants",
   "date": "2027-01-06",
@@ -4199,6 +4050,22 @@
   "town": "La Bernerie-en-Retz",
   "type": "atelier",
   "url": "https://en.pornic.com/conte-special-petits-lecteurs-du-mercredi-la-bernerie-en-retz.html"
+ },
+ {
+  "id": "2027-01-06-atelier-crochet-ste-pazanne",
+  "title": "Atelier aiguilles et crochet (débutants)",
+  "date": "2027-01-06",
+  "time": "15h–17h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Atelier",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Apprendre les bases du crochet pour se lancer ensuite seul ; gratuit, dès 6 ans, réservation obligatoire auprès de la Maison citoyenne.",
+  "url": "https://www.pornic.com/atelier-aiguilles-et-crochet-ste-pazanne.html",
+  "free": true,
+  "kids": true,
+  "ageMin": 6
  },
  {
   "id": "2027-01-06-cinefilou-gruffalo-brevin",
@@ -4262,6 +4129,22 @@
   "url": "https://en.pornic.com/repair-cafe-de-tharon-pornic.html"
  },
  {
+  "id": "2027-01-07-soiree-jeux-ste-pazanne",
+  "title": "Soirée jeux de société",
+  "date": "2027-01-07",
+  "time": "20h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Grande soirée autour des jeux de plateau avec les conseils des animateurs ; accès libre et gratuit, conseillé à partir de 16 ans.",
+  "url": "https://www.pornic.com/soiree-jeux-de-societe-ste-pazanne-1.html",
+  "free": true,
+  "kids": false,
+  "ageMin": 16
+ },
+ {
   "id": "2027-01-08-voeux-municipalite-paimboeuf",
   "title": "Vœux de la municipalité",
   "date": "2027-01-08",
@@ -4304,6 +4187,21 @@
   "desc": "Film de Bernard Bruel, présenté sur scène par le réalisateur, du lac Titicaca au salar d'Uyuni, de Potosi à Sucre et La Paz, avec ALTAIR Conférences ; billetterie sur place.",
   "url": "https://www.pornic.fr/evenement/bolivie-cultures-et-traditions/",
   "free": false,
+  "kids": false
+ },
+ {
+  "id": "2027-01-08-apero-espagnol-ste-pazanne",
+  "title": "Apéro discussion en espagnol",
+  "date": "2027-01-08",
+  "time": "18h30–19h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "vielocale",
+  "category": "Apéro langues",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Discussion libre en espagnol autour d'un verre, guidée par un ou deux animateurs, tous niveaux ; ouvert à tous sans adhésion, consommation de courtoisie demandée.",
+  "url": "https://www.pornic.com/apero-discussion-en-espagnol-ste-pazanne.html",
+  "free": true,
   "kids": false
  },
  {
@@ -4741,6 +4639,37 @@
   "ageMin": 60
  },
  {
+  "id": "2027-01-12-visite-interieur-chateau-pornic",
+  "title": "Visite guidée : dans l'intimité du château de Pornic",
+  "date": "2027-01-12",
+  "time": "15h–16h30",
+  "place": "Château de Pornic (billets à l'office de tourisme, place de la Gare)",
+  "town": "Pornic",
+  "type": "expo",
+  "category": "Visite guidée",
+  "org": "Office de tourisme intercommunal de Pornic",
+  "desc": "Visite de l'intérieur du château (salon, salle à manger, bibliothèque, chambre de la tour) et de son histoire balnéaire ; 10 € ; dès 10 ans, une cinquantaine de marches, château non chauffé ; inscription obligatoire à l'office de tourisme (02 40 82 04 40).",
+  "url": "https://www.pornic.com/visite-guidee-dans-l-intimite-du-chateau-de-pornic-pornic.html",
+  "free": false,
+  "kids": false,
+  "ageMin": 10
+ },
+ {
+  "id": "2027-01-13-atelier-gateaux-ste-pazanne",
+  "title": "Viens faire des gâteaux",
+  "date": "2027-01-13",
+  "time": "10h30–11h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Atelier pâtisserie",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Atelier pâtisserie aux recettes plus légères pour le goûter du café, offert l'après-midi aux enfants participants ; entrée libre et gratuite, enfants accompagnés d'un adulte.",
+  "url": "https://www.pornic.com/viens-faire-des-gateaux-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-13-code-route-seniors-chemere",
   "title": "Code de la route : seniors, restez mobiles !",
   "date": "2027-01-13",
@@ -4846,6 +4775,22 @@
   "kids": false
  },
  {
+  "id": "2027-01-14-soiree-jeux-ste-pazanne",
+  "title": "Soirée jeux de société",
+  "date": "2027-01-14",
+  "time": "20h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Grande soirée autour des jeux de plateau avec les conseils des animateurs ; accès libre et gratuit, conseillé à partir de 16 ans.",
+  "url": "https://www.pornic.com/soiree-jeux-de-societe-ste-pazanne-1.html",
+  "free": true,
+  "kids": false,
+  "ageMin": 16
+ },
+ {
   "id": "2027-01-14-spectacle-mister-fred-connexions-pornic",
   "category": "Magie / mentalisme",
   "date": "2027-01-14",
@@ -4887,6 +4832,36 @@
   "org": "CCAS de Préfailles",
   "desc": "Atelier gratuit de prévention pour bien vieillir (activité physique adaptée), de 10h à 11h30; inscription en mairie au 02 40 21 60 37.",
   "url": "https://www.prefailles.fr/medias/2026/10/Prefinfos-novembre-decembre-2026.pdf",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-01-15-contes-pacha-ste-pazanne",
+  "title": "Soirée contes avec les Pacha",
+  "date": "2027-01-15",
+  "time": "18h–20h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "spectacle",
+  "category": "Contes",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Soirée conviviale mensuelle de contes avec les Pacha et l'Habitat inclusif ; gratuit, tout public, réservation conseillée.",
+  "url": "https://www.pornic.com/contes-avec-les-pacha-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
+  "id": "2027-01-15-voeux-maire-st-pere",
+  "title": "Cérémonie des vœux du maire",
+  "date": "2027-01-15",
+  "time": "19h",
+  "place": "Salle de la Bergerie",
+  "town": "Saint-Père-en-Retz",
+  "type": "vielocale",
+  "category": "Vœux",
+  "org": "Mairie de Saint-Père-en-Retz",
+  "desc": "La maire et le conseil municipal invitent les habitants à la cérémonie des vœux 2027.",
+  "url": "https://www.saintpereenretz.fr/voeux-population/",
   "free": true,
   "kids": false
  },
@@ -5078,6 +5053,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-16-visite-bains-sources-pornic",
+  "title": "Visite guidée : Pornic, bains, sources et plaisirs d'antan",
+  "date": "2027-01-16",
+  "time": "15h–16h",
+  "place": "Départ devant le bar Le Phare (entrée de la thalasso), Pornic",
+  "town": "Pornic",
+  "type": "nature",
+  "category": "Visite guidée",
+  "org": "Office de tourisme intercommunal de Pornic",
+  "desc": "Une heure avec un guide de la source ferrugineuse de Malmy aux bains de mer du XIXe siècle et à l'ancien casino de Gourmalon ; 8 € adulte, 6 € 13-17 ans, 4,50 € 4-12 ans, gratuit moins de 4 ans ; inscription obligatoire à l'office de tourisme (02 40 82 04 40).",
+  "url": "https://www.pornic.com/visite-guidee-pornic-bains-sources-et-plaisirs-d-antan-pornic.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-01-16-retz-plique-st-pere",
   "title": "Théâtre de La Retz'Plique",
   "date": "2027-01-16",
@@ -5231,6 +5221,22 @@
   "kids": false
  },
  {
+  "id": "2027-01-18-maison-renovation-corsept",
+  "title": "Exposition : La maison de la rénovation",
+  "date": "2027-01-18",
+  "end": "2027-01-22",
+  "time": "",
+  "place": "Mairie de Corsept",
+  "town": "Corsept",
+  "type": "expo",
+  "category": "Exposition",
+  "org": "Communauté de communes Sud Estuaire",
+  "desc": "Exposition itinérante d'« Habiter demain » sur les étapes d'un projet de rénovation, les travaux et les aides, aux horaires d'ouverture de la mairie ; ouvert à tous, gratuit.",
+  "url": "https://www.saint-brevin.fr/agenda/habiter-demain-decouvrez-et-experimentez-des-solutions-pour-un-logement-plus-sain/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-01-18-cine-clic-mariage-orange-pornic",
   "title": "Ciné CLIC : Mariage au goût d'orange",
   "date": "2027-01-18",
@@ -5277,6 +5283,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-19-conf-air-radon-brevin",
+  "title": "Conférence : qualité de l'air et risque radon",
+  "date": "2027-01-19",
+  "time": "18h30",
+  "place": "Salle des Dunes, 17 avenue Jules Verne",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "vielocale",
+  "category": "Conférence",
+  "org": "Communauté de communes Sud Estuaire",
+  "desc": "L'ARS et Que Choisir Ensemble présentent les polluants de l'air intérieur et le radon, avec dosimètre offert ; entrée libre, ouvert aux habitants du Sud Estuaire (« Habiter demain »), renseignements au 02 40 64 45 89.",
+  "url": "https://www.saint-brevin.fr/agenda/habiter-demain-decouvrez-et-experimentez-des-solutions-pour-un-logement-plus-sain/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-01-20-festival-telerama-cinejade-brevin",
   "title": "Festival Cinéma Télérama",
   "date": "2027-01-20",
@@ -5291,6 +5312,52 @@
   "url": "https://www.saint-brevin.com/festival-cinema-telerama.html",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-01-20-atelier-gateaux-ste-pazanne",
+  "title": "Viens faire des gâteaux",
+  "date": "2027-01-20",
+  "time": "10h30–11h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Atelier pâtisserie",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Atelier pâtisserie aux recettes plus légères pour le goûter du café, offert l'après-midi aux enfants participants ; entrée libre et gratuite, enfants accompagnés d'un adulte.",
+  "url": "https://www.pornic.com/viens-faire-des-gateaux-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
+  "id": "2027-01-20-atelier-lessive-lierre-pornic",
+  "title": "Atelier : fabriquer une lessive au lierre",
+  "date": "2027-01-20",
+  "time": "14h30–15h30",
+  "place": "Siège de Pornic agglo Pays de Retz, 2 rue du Docteur Ange Guépin",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier environnement",
+  "org": "Pornic agglo Pays de Retz",
+  "desc": "Apprendre à fabriquer une lessive écologique au lierre et parler des micropolluants des produits ménagers ; gratuit, sur inscription (02 51 74 07 16), apporter un contenant.",
+  "url": "https://www.pornicagglo.fr/evenement/atelier-fabrication-dune-lessive-au-lierre-2/",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-01-20-atelier-crochet-ste-pazanne",
+  "title": "Atelier aiguilles et crochet (débutants)",
+  "date": "2027-01-20",
+  "time": "15h–17h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Atelier",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Apprendre les bases du crochet pour se lancer ensuite seul ; gratuit, dès 6 ans, réservation obligatoire auprès de la Maison citoyenne.",
+  "url": "https://www.pornic.com/atelier-aiguilles-et-crochet-ste-pazanne.html",
+  "free": true,
+  "kids": true,
+  "ageMin": 6
  },
  {
   "id": "2027-01-20-conf-consul-niboyet-pornic",
@@ -5353,6 +5420,22 @@
   "kids": false
  },
  {
+  "id": "2027-01-21-soiree-jeux-ste-pazanne",
+  "title": "Soirée jeux de société",
+  "date": "2027-01-21",
+  "time": "20h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Grande soirée autour des jeux de plateau avec les conseils des animateurs ; accès libre et gratuit, conseillé à partir de 16 ans.",
+  "url": "https://www.pornic.com/soiree-jeux-de-societe-ste-pazanne-1.html",
+  "free": true,
+  "kids": false,
+  "ageMin": 16
+ },
+ {
   "id": "2027-01-22-dosimetres-radon-ste-pazanne",
   "title": "Qualité de l'air et radon : distribution gratuite de dosimètres",
   "date": "2027-01-22",
@@ -5383,21 +5466,6 @@
   "kids": false
  },
  {
-  "id": "2027-01-22-reunion-quartier-moutiers",
-  "title": "Réunion de quartier (Les Jaunais, Prigny, Les Forges…)",
-  "date": "2027-01-22",
-  "time": "18h",
-  "place": "Salle Jean Varnier, 31b rue de Prigny",
-  "town": "Les Moutiers-en-Retz",
-  "type": "vielocale",
-  "category": "Réunion publique",
-  "org": "Mairie des Moutiers-en-Retz",
-  "desc": "Échange avec les élus pour les quartiers Les Jaunais, L'Ouche Jacquette, Jean Varnier, Maisons Neuves, Prigny, Les Courtes, Les Forges, La Fradouillère et La Boutique ; entrée libre.",
-  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/reunion-de-quartier-2/",
-  "free": true,
-  "kids": false
- },
- {
   "id": "2027-01-22-soiree-pyjama-mediatheque-pornic",
   "title": "Nuits de la lecture : soirée pyjama à la médiathèque",
   "date": "2027-01-22",
@@ -5412,6 +5480,21 @@
   "free": true,
   "kids": true,
   "ageMin": 6
+ },
+ {
+  "id": "2027-01-22-apero-allemand-ste-pazanne",
+  "title": "Apéro discussion en allemand",
+  "date": "2027-01-22",
+  "time": "18h30–19h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "vielocale",
+  "category": "Apéro langues",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Discussion libre en allemand autour d'un verre, guidée par un ou deux animateurs, tous niveaux ; ouvert à tous sans adhésion, consommation de courtoisie demandée.",
+  "url": "https://www.pornic.com/apero-discussion-en-allemand-ste-pazanne.html",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-22-nuits-lecture-enfants-bernerie",
@@ -5429,6 +5512,21 @@
   "kids": true,
   "ageMin": 6,
   "ageMax": 12
+ },
+ {
+  "id": "2027-01-22-reunion-quartier-moutiers",
+  "title": "Réunion de quartier (Les Jaunais, Prigny, Les Forges…)",
+  "date": "2027-01-22",
+  "time": "19h",
+  "place": "Salle Jean Varnier, 31b rue de Prigny",
+  "town": "Les Moutiers-en-Retz",
+  "type": "vielocale",
+  "category": "Réunion publique",
+  "org": "Mairie des Moutiers-en-Retz",
+  "desc": "Échange avec les élus pour les quartiers Les Jaunais, L'Ouche Jacquette, Jean Varnier, Maisons Neuves, Prigny, Les Courtes, Les Forges, La Fradouillère et La Boutique ; entrée libre.",
+  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/reunion-de-quartier-2/",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-22-soiree-fitness-st-michel",
@@ -5707,6 +5805,21 @@
   "kids": true
  },
  {
+  "id": "2027-01-24-concert-nouvel-an-st-pere",
+  "title": "Concert du Nouvel An du Paz & Per Orchestra",
+  "date": "2027-01-24",
+  "time": "15h30–17h",
+  "place": "Église de Saint-Père-en-Retz",
+  "town": "Saint-Père-en-Retz",
+  "type": "spectacle",
+  "category": "Concert",
+  "org": "Entente musicale Paz & Per",
+  "desc": "Œuvres classiques (Mozart, Bach, Puccini, Strauss) arrangées pour orchestre d'harmonie ; entrée libre, placement libre.",
+  "url": "https://www.saint-brevin.com/concert-du-nouvel-an.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-24-yoga-tim-eco-domaine-pornic",
   "title": "Yoga avec Tim à l'Éco-Domaine",
   "date": "2027-01-24",
@@ -5735,6 +5848,38 @@
   "town": "Pornic",
   "type": "brocante",
   "url": "https://brocabrac.fr/44/pornic/1416818-vide-grenier"
+ },
+ {
+  "id": "2027-01-25-maison-renovation-brevin",
+  "title": "Exposition : La maison de la rénovation",
+  "date": "2027-01-25",
+  "end": "2027-01-30",
+  "time": "",
+  "place": "Hôtel de Ville",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "expo",
+  "category": "Exposition",
+  "org": "Communauté de communes Sud Estuaire",
+  "desc": "Exposition itinérante d'« Habiter demain » sur les étapes d'un projet de rénovation, les travaux et les aides, aux horaires d'ouverture de la mairie ; ouvert à tous, gratuit.",
+  "url": "https://www.saint-brevin.fr/agenda/habiter-demain-decouvrez-et-experimentez-des-solutions-pour-un-logement-plus-sain/",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-01-26-visite-interieur-chateau-pornic",
+  "title": "Visite guidée : dans l'intimité du château de Pornic",
+  "date": "2027-01-26",
+  "time": "15h–16h30",
+  "place": "Château de Pornic (billets à l'office de tourisme, place de la Gare)",
+  "town": "Pornic",
+  "type": "expo",
+  "category": "Visite guidée",
+  "org": "Office de tourisme intercommunal de Pornic",
+  "desc": "Visite de l'intérieur du château (salon, salle à manger, bibliothèque, chambre de la tour) et de son histoire balnéaire ; 10 € ; dès 10 ans, une cinquantaine de marches, château non chauffé ; inscription obligatoire à l'office de tourisme (02 40 82 04 40).",
+  "url": "https://www.pornic.com/visite-guidee-dans-l-intimite-du-chateau-de-pornic-pornic.html",
+  "free": false,
+  "kids": false,
+  "ageMin": 10
  },
  {
   "id": "2027-01-26-soiree-jeux-mediatheque-plaine",
@@ -5767,6 +5912,36 @@
   "kids": false
  },
  {
+  "id": "2027-01-26-atelier-biosources-st-pere",
+  "title": "Atelier : confort d'été et d'hiver, les matériaux biosourcés",
+  "date": "2027-01-26",
+  "time": "18h30–20h30",
+  "place": "Salles annexes de la mairie, rue du Bois Roux",
+  "town": "Saint-Père-en-Retz",
+  "type": "atelier",
+  "category": "Atelier habitat",
+  "org": "Communauté de communes Sud Estuaire",
+  "desc": "Atelier ludique animé par Citémétrie pour repérer les déperditions de chaleur et découvrir les isolants biosourcés ; gratuit, sur inscription (cc-sudestuaire.fr/habiter-demain).",
+  "url": "https://www.saint-brevin.fr/agenda/habiter-demain-decouvrez-et-experimentez-des-solutions-pour-un-logement-plus-sain/",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-01-27-atelier-gateaux-ste-pazanne",
+  "title": "Viens faire des gâteaux",
+  "date": "2027-01-27",
+  "time": "10h30–11h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "atelier",
+  "category": "Atelier pâtisserie",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Atelier pâtisserie aux recettes plus légères pour le goûter du café, offert l'après-midi aux enfants participants ; entrée libre et gratuite, enfants accompagnés d'un adulte.",
+  "url": "https://www.pornic.com/viens-faire-des-gateaux-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-27-dosimetres-radon-pornic",
   "title": "Qualité de l'air et radon : distribution de dosimètres",
   "date": "2027-01-27",
@@ -5796,6 +5971,21 @@
   "free": false,
   "kids": true,
   "ageMin": 3
+ },
+ {
+  "id": "2027-01-27-balade-thermique-paimboeuf",
+  "title": "Balade thermique : repérer les pertes de chaleur",
+  "date": "2027-01-27",
+  "time": "18h30–20h30",
+  "place": "CCSE, 6 boulevard Dumesnildot",
+  "town": "Paimbœuf",
+  "type": "atelier",
+  "category": "Balade habitat",
+  "org": "Communauté de communes Sud Estuaire",
+  "desc": "Parcours avec une caméra thermique animé par Citémétrie pour repérer ponts thermiques et défauts d'isolation, puis échange sur les aides à la rénovation ; gratuit, sur inscription (cc-sudestuaire.fr/habiter-demain).",
+  "url": "https://www.saint-brevin.fr/agenda/habiter-demain-decouvrez-et-experimentez-des-solutions-pour-un-logement-plus-sain/",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-28-bebes-lecteurs-st-hilaire",
@@ -5861,6 +6051,22 @@
   "kids": false
  },
  {
+  "id": "2027-01-28-soiree-jeux-ste-pazanne",
+  "title": "Soirée jeux de société",
+  "date": "2027-01-28",
+  "time": "20h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Grande soirée autour des jeux de plateau avec les conseils des animateurs ; accès libre et gratuit, conseillé à partir de 16 ans.",
+  "url": "https://www.pornic.com/soiree-jeux-de-societe-ste-pazanne-1.html",
+  "free": true,
+  "kids": false,
+  "ageMin": 16
+ },
+ {
   "id": "2027-01-29-cine-conf-canada-pornic",
   "title": "Ciné-conférence : Canada, terre des grands espaces",
   "date": "2027-01-29",
@@ -5876,6 +6082,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-29-visite-bains-sources-pornic",
+  "title": "Visite guidée : Pornic, bains, sources et plaisirs d'antan",
+  "date": "2027-01-29",
+  "time": "15h–16h",
+  "place": "Départ devant le bar Le Phare (entrée de la thalasso), Pornic",
+  "town": "Pornic",
+  "type": "nature",
+  "category": "Visite guidée",
+  "org": "Office de tourisme intercommunal de Pornic",
+  "desc": "Une heure avec un guide de la source ferrugineuse de Malmy aux bains de mer du XIXe siècle et à l'ancien casino de Gourmalon ; 8 € adulte, 6 € 13-17 ans, 4,50 € 4-12 ans, gratuit moins de 4 ans ; inscription obligatoire à l'office de tourisme (02 40 82 04 40).",
+  "url": "https://www.pornic.com/visite-guidee-pornic-bains-sources-et-plaisirs-d-antan-pornic.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-01-29-michel-maurice-bernerie",
   "category": "Rencontre",
   "date": "2027-01-29",
@@ -5887,6 +6108,21 @@
   "type": "expo",
   "url": "https://mairie-labernerie.fr/evenement/rencontre-avec-michel-maurice/",
   "org": "Bibliothèque de La Bernerie"
+ },
+ {
+  "id": "2027-01-29-apero-anglais-ste-pazanne",
+  "title": "Apéro discussion en anglais",
+  "date": "2027-01-29",
+  "time": "18h30–19h30",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "vielocale",
+  "category": "Apéro langues",
+  "org": "Maison citoyenne de Sainte-Pazanne",
+  "desc": "Discussion libre en anglais autour d'un verre, guidée par un ou deux animateurs, tous niveaux ; ouvert à tous sans adhésion, consommation de courtoisie demandée.",
+  "url": "https://www.pornic.com/apero-discussion-en-anglais-ste-pazanne-1.html",
+  "free": true,
+  "kids": false
  },
  {
   "id": "2027-01-29-soiree-jeux-double-6-chaumes",
@@ -5903,6 +6139,22 @@
   "free": true,
   "kids": true,
   "ageMin": 8
+ },
+ {
+  "id": "2027-01-29-croque-note-brevin",
+  "title": "Croque Note : scène ouverte et repas partagé",
+  "date": "2027-01-29",
+  "time": "19h",
+  "place": "Salle Boby Lapointe, 108 avenue Maréchal Joffre",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Scène ouverte",
+  "org": "École intercommunale de musique",
+  "desc": "Rendez-vous pour musiciens amateurs adultes et grands ados qui montent sur scène pour la première fois, avec plats apportés et partagés ; entrée libre, dès 16 ans.",
+  "url": "https://www.saint-brevin.com/croque-note.html",
+  "free": true,
+  "kids": false,
+  "ageMin": 16
  },
  {
   "id": "2027-01-29-voeux-pornic-agglo-chaumes",
@@ -6791,21 +7043,6 @@
   "kids": false
  },
  {
-  "id": "2027-02-12-reunion-quartier-moutiers",
-  "title": "Réunion de quartier (Coëff Barreau, Les Sables, Lyarne…)",
-  "date": "2027-02-12",
-  "time": "18h",
-  "place": "Salle Jean Varnier, 31b rue de Prigny",
-  "town": "Les Moutiers-en-Retz",
-  "type": "vielocale",
-  "category": "Réunion publique",
-  "org": "Mairie des Moutiers-en-Retz",
-  "desc": "Échange avec les élus pour les quartiers Coëff Barreau (Dinet), Les Sables, Le Quartrais, La Croix, Lancastria, Lyarne et Le Collet ; entrée libre.",
-  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/reunion-de-quartier-3/",
-  "free": true,
-  "kids": false
- },
- {
   "id": "2027-02-12-mambo-latino-canotier-brevin",
   "title": "Soirée latino El Mambo Latino",
   "date": "2027-02-12",
@@ -6818,6 +7055,21 @@
   "desc": "Soirée latino avec stages de danse au Canotier ; programme à venir, inscription par mail à contact@le-canotier.net.",
   "url": "https://www.le-canotier.net/évènement/2027-02-12-soiree-latino-el-mambo-latino/",
   "free": false,
+  "kids": false
+ },
+ {
+  "id": "2027-02-12-reunion-quartier-moutiers",
+  "title": "Réunion de quartier (Coëff Barreau, Les Sables, Lyarne…)",
+  "date": "2027-02-12",
+  "time": "19h",
+  "place": "Salle Jean Varnier, 31b rue de Prigny",
+  "town": "Les Moutiers-en-Retz",
+  "type": "vielocale",
+  "category": "Réunion publique",
+  "org": "Mairie des Moutiers-en-Retz",
+  "desc": "Échange avec les élus pour les quartiers Coëff Barreau (Dinet), Les Sables, Le Quartrais, La Croix, Lancastria, Lyarne et Le Collet ; entrée libre.",
+  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/reunion-de-quartier-3/",
+  "free": true,
   "kids": false
  },
  {
@@ -6928,6 +7180,22 @@
   "kids": true,
   "ageMin": 0,
   "ageMax": 6
+ },
+ {
+  "id": "2027-02-13-visite-interieur-chateau-pornic",
+  "title": "Visite guidée : dans l'intimité du château de Pornic",
+  "date": "2027-02-13",
+  "time": "15h–16h30",
+  "place": "Château de Pornic (billets à l'office de tourisme, place de la Gare)",
+  "town": "Pornic",
+  "type": "expo",
+  "category": "Visite guidée",
+  "org": "Office de tourisme intercommunal de Pornic",
+  "desc": "Visite de l'intérieur du château (salon, salle à manger, bibliothèque, chambre de la tour) et de son histoire balnéaire ; 10 € ; dès 10 ans, une cinquantaine de marches, château non chauffé ; inscription obligatoire à l'office de tourisme (02 40 82 04 40).",
+  "url": "https://www.pornic.com/visite-guidee-dans-l-intimite-du-chateau-de-pornic-pornic.html",
+  "free": false,
+  "kids": false,
+  "ageMin": 10
  },
  {
   "id": "2027-02-13-fais-pas-ta-cocotte-chauve",
@@ -7157,6 +7425,21 @@
   "desc": "Visite du jardin et du séchoir avec une paysanne herboriste, puis composition de son propre mélange de tisane à emporter ; 35 €, 2 à 8 personnes, réservation obligatoire.",
   "url": "https://www.pornic.com/atelier-je-compose-ma-tisane-a-l-eco-domaine-la-fontaine-pornic.html",
   "free": false,
+  "kids": false
+ },
+ {
+  "id": "2027-02-17-fresque-de-l-eau-pornic",
+  "title": "Atelier participatif : la Fresque de l'eau",
+  "date": "2027-02-17",
+  "time": "14h–17h",
+  "place": "Siège de Pornic agglo Pays de Retz, 2 rue du Docteur Ange Guépin",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier environnement",
+  "org": "Pornic agglo Pays de Retz",
+  "desc": "Atelier collectif pour comprendre les cycles de l'eau et l'effet des usages humains et du climat ; gratuit, 8 places, sur inscription (02 51 74 07 16).",
+  "url": "https://www.pornicagglo.fr/evenement/atelier-participatif-fresque-de-leau-2/",
+  "free": true,
   "kids": false
  },
  {
@@ -7755,6 +8038,21 @@
   "kids": false
  },
  {
+  "id": "2027-02-27-atelier-four-solaire-arthon-chaumes",
+  "title": "Atelier : construire un four solaire",
+  "date": "2027-02-27",
+  "time": "10h–12h",
+  "place": "Espace de vie sociale Arthon Animation Rurale, 5 place de l'Église, Arthon",
+  "town": "Chaumes-en-Retz",
+  "type": "atelier",
+  "category": "Atelier",
+  "org": "Arthon Animation Rurale",
+  "desc": "Matinée pour découvrir comment construire soi-même un four solaire, avant des ateliers de construction et un achat groupé des matériaux ; gratuit.",
+  "url": "https://www.chaumesenretz.fr/agenda/atelier-construction-dun-four-solaire/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-02-27-salon-mariage-estuaire-brevin",
   "title": "Salon du Mariage de l'Estuaire",
   "date": "2027-02-27",
@@ -7769,6 +8067,23 @@
   "url": "https://www.jds.fr/saint-nazaire/foires-et-salons/foires/salon-du-mariage-de-l-estuaire-1686890_A",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-02-27-mini-races-atlantic-trail-moutiers",
+  "title": "Mini-races de l'Atlantic'Trail (courses enfants)",
+  "date": "2027-02-27",
+  "time": "11h",
+  "place": "Les Moutiers-en-Retz",
+  "town": "Les Moutiers-en-Retz",
+  "type": "sport",
+  "category": "Course enfants",
+  "org": "Atlantic'Trail",
+  "desc": "Courses pour les enfants de 3 à 11 ans (de 50 m à 800 m selon l'année de naissance) ; accueil et retrait des dossards de 10h à 10h45, premier départ à 11h, médailles à l'arrivée.",
+  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/fuga-atlantictrail-2027/",
+  "free": false,
+  "kids": true,
+  "ageMin": 3,
+  "ageMax": 11
  },
  {
   "id": "2027-02-27-quiz-musical-plaine",
@@ -8154,6 +8469,21 @@
   "kids": false
  },
  {
+  "id": "2027-03-10-micropolluants-pornic",
+  "title": "Atelier : micropolluants, késako ?",
+  "date": "2027-03-10",
+  "time": "14h30–16h30",
+  "place": "Siège de Pornic agglo Pays de Retz, 2 rue du Docteur Ange Guépin",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Atelier environnement",
+  "org": "Pornic agglo Pays de Retz",
+  "desc": "Comprendre ce que sont les micropolluants, où on les trouve et comment les éviter au quotidien ; gratuit, 15 places, sur inscription (02 51 74 07 16).",
+  "url": "https://www.pornicagglo.fr/evenement/micropolluants-kesako-2/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-03-10-conf-violences-femmes-pornic",
   "title": "Conférence : la lutte contre les violences faites aux femmes",
   "date": "2027-03-10",
@@ -8307,6 +8637,40 @@
   "free": true,
   "kids": true,
   "ageMin": 6
+ },
+ {
+  "id": "2027-03-13-cafe-debat-brevin",
+  "title": "Café-débat citoyen : Liberté, égalité… fraternité ?",
+  "date": "2027-03-13",
+  "time": "10h30–12h30",
+  "place": "Maison des associations, 31 avenue Jules-Verne",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "vielocale",
+  "category": "Café-débat",
+  "org": "Amicale laïque de Saint-Brevin",
+  "desc": "Café-débat en tables rondes sur la fraternité, ouvert à tous et libre d'accès.",
+  "url": "https://www.saint-brevin.com/cafe-debat.html",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-03-13-100-famille-aquajade-brevin",
+  "title": "100 % famille à Aquajade",
+  "date": "2027-03-13",
+  "end": "2027-04-17",
+  "days": [
+   6
+  ],
+  "time": "10h–13h",
+  "place": "Complexe aquatique Aquajade, parc d'activités de la Guerche",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "sport",
+  "category": "Piscine en famille",
+  "org": "Complexe aquatique Aquajade",
+  "desc": "Chaque samedi de 10h à 13h, un créneau réservé aux familles à la piscine ; infos au 02 40 82 99 70, tarif non précisé.",
+  "url": "https://www.saint-brevin.com/100-famille-a-aquajade.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2027-03-13-yoga-tim-eco-domaine-pornic",
@@ -8506,5 +8870,35 @@
   "free": false,
   "kids": false,
   "ageMin": 14
+ },
+ {
+  "id": "2027-03-19-reunion-quartier-moutiers",
+  "title": "Réunion de quartier (Les Fresches, L'Hermitage, Centre Bourg…)",
+  "date": "2027-03-19",
+  "time": "19h",
+  "place": "Salle Jean Varnier, 31b rue de Prigny",
+  "town": "Les Moutiers-en-Retz",
+  "type": "vielocale",
+  "category": "Réunion publique",
+  "org": "Mairie des Moutiers-en-Retz",
+  "desc": "Échange avec les élus pour les quartiers Les Fresches, L'Hermitage, Les Plantes Débarquées, Pré Vincent et Centre Bourg ; entrée libre.",
+  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/reunion-de-quartier-4/",
+  "free": true,
+  "kids": false
+ },
+ {
+  "id": "2027-03-19-politique-autruche-canotier-brevin",
+  "title": "Comédie : La politique de l'autruche",
+  "date": "2027-03-19",
+  "time": "20h30",
+  "place": "Le Canotier, 7 avenue des Frères Lumière",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Comédie",
+  "org": "Le Canotier",
+  "desc": "Comédie de quiproquos entre un Parisien qui veut reconquérir son ex et une Creusoise venue avec un œuf d'autruche ; 19 € en prévente ou en ligne, 22 € sur place, placement libre, réservation au 02 52 80 00 75.",
+  "url": "https://www.le-canotier.net/évènement/la-politique-de-lautruche-comedie/",
+  "free": false,
+  "kids": false
  }
 ]
