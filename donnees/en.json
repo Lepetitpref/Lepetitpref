@@ -192,6 +192,11 @@
   "Toutes les soirées": "All evening events",
   "Sources : mairies, offices de tourisme, associations.": "Sources: town halls, tourist offices, local associations.",
   "Agenda, activités ou ciné": "What's on, activities or cinema",
+  "Quels jours ?": "Which days?",
+  "Touchez un jour, ou le premier jour puis le dernier.": "Tap a day, or the first day then the last.",
+  "Choisissez un jour": "Choose a day",
+  "Voir ces jours": "Show these days",
+  "Voir ce jour": "Show this day",
   "Quand": "When",
   "Type d'activité": "Type of activity",
   "Filtres": "Filters",
@@ -3216,6 +3221,10 @@
   [
    "^Du (.+) au (.+)$",
    "From $1 to $2"
+  ],
+  [
+   "^Le (.+)\\. Touchez un autre jour pour voir plusieurs jours\\.$",
+   "$1. Tap another day to see several days."
   ],
   [
    "^Afficher les (\\d+) autres$",
