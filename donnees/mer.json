@@ -1,63 +1,63 @@
 {
- "maj": "2026-12-18T22:11:48.458Z",
+ "maj": "2026-12-19T05:28:13.586Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du vendredi 18 décembre 2026 à 18H15 légales.",
-  "avis": "Avis de grand frais à fort coup de vent Nr 154",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 19 décembre 2026 à 06H15 légales.",
+  "avis": "Avis de grand frais à fort coup de vent Nr 155",
   "sections": [
    {
-    "t": "Situation générale le vendredi 18 décembre 2026 à 12H00 UTC, et évolution",
+    "t": "Situation générale le samedi 19 décembre 2026 à 00H00 UTC, et évolution",
     "l": [
-     "Dépression atlantique \"DIANE\" prévue 957 hPa à l'ouest de l'Irlande cette nuit, se décalant vers le sud-est, prévue 975 hPa sur Manche Ouest samedi soir. Son thalweg associé est prévu traverser le Golfe de Gascogne et la Manche cette nuit et samedi matin."
+     "Dépression atlantique \"DIANE\" 958 hPa à l'ouest de l'Irlande, se décalant vers le sud-est, prévue 979 hPa sur la Manche ce soir et sur le nord de la France demain. Son thalweg associé traverse le Golfe de Gascogne et la Manche aujourd'hui."
     ]
    },
    {
-    "t": "Observations le vendredi 18 décembre 2026 à 15H00 UTC",
+    "t": "Observations le samedi 19 décembre 2026 à 03H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Ouest-Sud-Ouest 17 nœuds. Belle Ile : vent Ouest 12 nœuds, rafales 27 nœuds, clair ou peu nuageux, visibilité 8 milles. Ile d'Yeu : vent Ouest 12 nœuds, mer agitée, nuageux avec éclaircies, visibilité 10 milles. Groix : vent Ouest-Sud-Ouest 14 nœuds, mer agitée, clair ou peu nuageux, visibilité 9 milles. Pointe de Chemoulin : vent Ouest-Nord-Ouest 12 nœuds, mer agitée, nuageux avec éclaircies, visibilité 8 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour la nuit du vendredi 18 décembre au samedi 19 décembre",
-    "l": [
-     "VENT : fraîchissant Sud à Sud-Ouest 6 à 7 par le nord, puis Ouest à Sud-Ouest parfois 8 en milieu de nuit. Fortes rafales.",
-     "MER : forte à très forte, croisée, devenant très forte à grosse à l'ouest de Groix en fin de nuit.",
-     "HOULE : longue d'Ouest à Nord-Ouest 2.5 à 4 m, s'atténuant 1.5 à 3 m en seconde partie de nuit.",
-     "TEMPS : pluie et averses, parfois orageuses en seconde partie de nuit.",
-     "VISIBILITE : mauvaise sous précipitations."
+     "Pointe de Penmarc'h : vent Ouest 31 nœuds, rafales 43 nœuds, clair ou peu nuageux, visibilité 5 milles. Belle Ile : vent Ouest 23 nœuds, rafales 49 nœuds, couvert, pluies ou bruines, visibilité 1 mille. Ile d'Yeu : vent Ouest 21 nœuds, rafales 39 nœuds, mer forte, très nuageux à couvert, visibilité 4 milles. Groix : vent Ouest 21 nœuds, rafales 39 nœuds, mer forte, couvert, pluies ou bruines, visibilité 2 milles. Pointe de Chemoulin : vent Ouest 27 nœuds, rafales 47 nœuds, mer agitée, couvert, pluies ou bruines, visibilité 3 milles."
     ]
    },
    {
     "t": "Prévisions pour la journée du samedi 19 décembre",
     "l": [
-     "VENT : Ouest à Sud-Ouest 7 à 8, parfois 9 l'après-midi. Fortes rafales.",
-     "MER : très forte à grosse, croisée, devenant grosse à très grosse l'après-midi.",
-     "HOULE : longue d'Ouest à Nord-Ouest s'amplifiant 3 à 4 m, puis Ouest 5 à 7 m du sud au nord l'après-midi, localement 8 à 9 m à l'ouest de Groix en fin de journée.",
+     "VENT : Sud-Ouest 7 à 8, parfois 9 à l'ouest de Belle-Ile l'après-midi. Fortes rafales.",
+     "MER : très forte à grosse, croisée, devenant très grosse vers Penmarc'h l'après-midi.",
+     "HOULE : longue d'Ouest à Nord-Ouest 3 à 4 m, s'amplifiant 5 à 7 m du sud au nord l'après-midi, localement 8 à 9 m à l'ouest de Groix en fin de journée.",
      "TEMPS : averses parfois orageuses.",
      "VISIBILITE : mauvaise sous averses."
     ]
    },
    {
-    "t": "Tendance pour la nuit du 19 au 20, et la journée du dimanche 20 décembre",
+    "t": "Prévisions pour la nuit du samedi 19 décembre au dimanche 20 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 6 à 7, virant Nord-Ouest en milieu de nuit, parfois 8 vers Penmarc'h. Rafales.",
+     "VENT : Ouest à Sud-Ouest 7 à 8, virant Nord-Ouest par l'ouest en milieu de nuit. Fortes rafales.",
+     "MER : grosse, localement très grosse vers Penmarc'h.",
+     "HOULE : longue d'Ouest 6 à 7 m, localement 8 m à l'ouest de Groix.",
+     "TEMPS : pluie et averses orageuses.",
+     "VISIBILITE : moyenne à mauvaise sous précipitations."
+    ]
+   },
+   {
+    "t": "Tendance pour la journée du dimanche 20 décembre",
+    "l": [
+     "VENT : Nord-Ouest 7 à 8. Fortes rafales.",
      "MER : grosse à très grosse, s'atténuant très forte à grosse l'après-midi.",
-     "HOULE : longue d'Ouest à Nord-Ouest 7 à 9 m, s'atténuant 4 à 6 m l'après-midi.",
-     "TEMPS : pluie et averses, parfois orageuses en soirée.",
+     "HOULE : longue d'Ouest à Nord-Ouest 7 à 8 m, s'atténuant 4 à 5 m l'après-midi.",
+     "TEMPS : pluie et averses, parfois orageuses.",
      "VISIBILITE : moyenne à mauvaise sous précipitations."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le samedi 19 décembre 2026, vers 06H15 légales",
+  "prochain": "Prochain bulletin le samedi 19 décembre 2026, vers 12H30 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-18T22:11:56.431Z"
+  "lu": "2026-12-19T05:28:21.770Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-18 22:30",
-  "h13": 2.1,
-  "hmax": 4,
-  "t13": 7.1,
+  "heure": "2026-12-19 05:30",
+  "h13": 3,
+  "hmax": 4.3,
+  "t13": 7.8,
   "dir": null,
   "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
