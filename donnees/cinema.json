@@ -1,218 +1,5 @@
 [
  {
-  "id": "2026-12-19-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-19",
-  "times": [
-   "13h45",
-   "15h45"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-19-toiles-de-retz-avengers-doomsday",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-19",
-  "times": [
-   "13h30",
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-19-toiles-de-retz-avengers-doomsday-vost",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-19",
-  "times": [
-   "17h50"
-  ],
-  "version": "VOST",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-19-toiles-de-retz-camembert",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Camembert",
-  "date": "2026-12-19",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-19-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-19",
-  "times": [
-   "17h",
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-19-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-19",
-  "times": [
-   "17h20",
-   "20h45"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-19-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-19",
-  "times": [
-   "14h",
-   "18h10"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-19-cinejade-avengers-doomsday",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-19",
-  "times": [
-   "14h",
-   "17h",
-   "20h05"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-19-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-19",
-  "times": [
-   "15h55"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-19-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-19",
-  "times": [
-   "17h",
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-19-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-19",
-  "times": [
-   "14h",
-   "20h05"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-19-jeanne-darc-moulin",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Moulin",
-  "date": "2026-12-19",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-19-saint-joseph-mon-fils-president",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Mon fils président",
-  "date": "2026-12-19",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-19-saint-joseph-senegal-du-sol-au-ciel",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Sénégal du sol au ciel",
-  "date": "2026-12-19",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Documentaire · en présence du réalisateur",
-  "kids": false
- },
- {
-  "id": "2026-12-19-saint-michel-camembert",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Camembert",
-  "date": "2026-12-19",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-19-saint-michel-gabin",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Gabin",
-  "date": "2026-12-19",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
-  "id": "2026-12-19-atlantique-jupiter",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Jupiter",
-  "date": "2026-12-19",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
   "id": "2026-12-20-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -301,18 +88,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-20-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-20",
-  "times": [
-   "17h45"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
   "id": "2026-12-20-toiles-de-retz-dune-troisieme-partie-vost",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Dune : Troisième partie",
@@ -321,6 +96,18 @@
    "13h30"
   ],
   "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-20-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-20",
+  "times": [
+   "17h45"
+  ],
+  "version": "VF",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
@@ -710,18 +497,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-21-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-21",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
   "id": "2026-12-21-cinejade-dune-troisieme-partie-vost",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Dune : Troisième partie",
@@ -730,6 +505,18 @@
    "11h"
   ],
   "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-21",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
@@ -2021,6 +1808,18 @@
   "kids": false
  },
  {
+  "id": "2026-12-28-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-28",
+  "times": [
+   "13h20"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
   "id": "2026-12-28-cinejade-dune-troisieme-partie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Dune : Troisième partie",
@@ -2030,18 +1829,6 @@
    "20h05"
   ],
   "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-28-cinejade-dune-troisieme-partie-vost",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-28",
-  "times": [
-   "13h20"
-  ],
-  "version": "VOST",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
