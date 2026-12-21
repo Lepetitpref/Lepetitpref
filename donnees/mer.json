@@ -1,30 +1,20 @@
 {
- "maj": "2026-12-21T10:54:00.872Z",
+ "maj": "2026-12-21T21:10:13.997Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du lundi 21 décembre 2026 à 12H30 légales.",
-  "avis": "Avis de grand frais Nr 159",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du lundi 21 décembre 2026 à 18H15 légales.",
+  "avis": "Avis de grand frais Nr 160",
   "sections": [
    {
-    "t": "Situation générale le lundi 21 décembre 2026 à 06H00 UTC, et évolution",
+    "t": "Situation générale le lundi 21 décembre 2026 à 12H00 UTC, et évolution",
     "l": [
-     "Perturbation atlantique à l'ouest de l'Irlande, traversant le Golfe de Gascogne et la Manche en journée, prévue en Mer du Nord demain matin. Nouvelle dorsale prévue se renforcer 1020 à 1025 hPa sur le Golfe de Gascogne demain après-midi."
+     "Perturbation atlantique à l'ouest de l'Irlande, traversant le Golfe de Gascogne et la Manche, prévue en Mer du Nord demain matin. Nouvelle dorsale prévue se renforcer 1020 à 1025 hPa sur le Golfe de Gascogne demain après-midi."
     ]
    },
    {
-    "t": "Observations le lundi 21 décembre 2026 à 09H00 UTC",
+    "t": "Observations le lundi 21 décembre 2026 à 15H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Sud-Ouest 19 nœuds, couvert, pluies ou bruines, visibilité 6 milles. Belle Ile : vent Ouest-Sud-Ouest 14 nœuds, couvert, pluies ou bruines, visibilité 6 milles. Ile d'Yeu : vent Ouest 12 nœuds, mer agitée, couvert, pluies ou bruines, visibilité 5 milles. Groix : vent Sud-Ouest 17 nœuds, mer peu agitée, brouillard, visibilité 2 milles. Pointe de Chemoulin : vent Sud-Sud-Ouest 8 nœuds, mer peu agitée, visibilité 4 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour l'après-midi du lundi 21 décembre",
-    "l": [
-     "VENT : fraîchissant Sud-Ouest 5 à 6 au début, puis virant Nord-Ouest en fin d'après-midi, parfois 7 à la fin. Rafales.",
-     "MER : agitée à forte.",
-     "HOULE : longue d'Ouest 2 à 2.5 m.",
-     "TEMPS : pluie, puis averses en fin d'après-midi.",
-     "VISIBILITE : mauvaise sous précipitations."
+     "Pointe de Penmarc'h : vent Ouest 23 nœuds, couvert, pluies ou bruines, visibilité 5 milles. Belle Ile : vent Ouest 16 nœuds, rafales 35 nœuds, très nuageux à couvert, visibilité 4 milles. Ile d'Yeu : vent Sud-Ouest 14 nœuds, rafales 25 nœuds, mer agitée, couvert, pluies ou bruines, visibilité 1 mille. Groix : vent Ouest 14 nœuds, rafales 27 nœuds, mer peu agitée, très nuageux à couvert, visibilité 3 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 23 nœuds, mer agitée, couvert, pluies ou bruines, visibilité 1 mille."
     ]
    },
    {
@@ -50,7 +40,7 @@
    {
     "t": "Tendance pour la nuit du 22 au 23, et la journée du mercredi 23 décembre",
     "l": [
-     "VENT : Nord à Nord-Ouest 3 à 4 , parfois 5, revenant Sud-Ouest en fin de nuit, puis virant Ouest à Nord-Ouest 3 à 4 par l'ouest en matinée.",
+     "VENT : Nord à Nord-Ouest 3 à 4, parfois 5 au début, revenant temporairement Sud-Ouest en fin de nuit-début de matinée.",
      "MER : agitée à forte, devenant agitée en matinée, mais forte vers Penmarc'h.",
      "HOULE : longue d'Ouest 2 à 3 m, s’atténuant 1 à 1.5 m en matinée.",
      "TEMPS : devenant pluvieux en milieu de nuit, puis ensoleillé l'après-midi.",
@@ -58,18 +48,18 @@
     ]
    }
   ],
-  "prochain": "Prochain bulletin le lundi 21 décembre 2026, vers 18H15 légales",
+  "prochain": "Prochain bulletin le mardi 22 décembre 2026, vers 06H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-21T10:54:24.591Z"
+  "lu": "2026-12-21T21:10:23.592Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-21 06:00",
-  "h13": null,
-  "hmax": null,
-  "t13": null,
-  "dir": null,
-  "eau": null,
+  "heure": "2026-12-21 21:00",
+  "h13": 2.2,
+  "hmax": 3.4,
+  "t13": 6.8,
+  "dir": 255,
+  "eau": 12.3,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
  }
 }
