@@ -1,315 +1,5 @@
 [
  {
-  "id": "2026-12-20-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-20",
-  "times": [
-   "11h",
-   "15h45"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-20-toiles-de-retz-avengers-doomsday",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-20",
-  "times": [
-   "17h05",
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-billie-a-la-croisee-des-mondes",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-20",
-  "times": [
-   "10h45",
-   "16h35"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-20-toiles-de-retz-camembert",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Camembert",
-  "date": "2026-12-20",
-  "times": [
-   "13h40"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-20",
-  "times": [
-   "14h10",
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-claude",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Claude",
-  "date": "2026-12-20",
-  "times": [
-   "18h55"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-du-fioul-dans-les-arteres",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Du fioul dans les artères",
-  "date": "2026-12-20",
-  "times": [
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Drame, Romance",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-dune-troisieme-partie-vost",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-20",
-  "times": [
-   "13h30"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-20",
-  "times": [
-   "17h45"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-20-toiles-de-retz-petits-contes-sous-la-neige",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Petits contes sous la neige",
-  "date": "2026-12-20",
-  "times": [
-   "10h30"
-  ],
-  "version": "VF",
-  "genre": "Animation",
-  "kids": true
- },
- {
-  "id": "2026-12-20-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-20",
-  "times": [
-   "11h15",
-   "15h25"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-20-cinejade-avengers-doomsday",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-20",
-  "times": [
-   "17h15",
-   "20h10"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-20-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-20",
-  "times": [
-   "13h10",
-   "17h50"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-20-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-20",
-  "times": [
-   "17h15",
-   "20h20"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-20-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-20",
-  "times": [
-   "11h15",
-   "15h55"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-20-cinejade-demain-je-tombe-amoureux",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Demain je tombe amoureux",
-  "date": "2026-12-20",
-  "times": [
-   "13h40"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-20-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-20",
-  "times": [
-   "14h",
-   "20h10"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-20-cinejade-paper-tiger",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Paper Tiger",
-  "date": "2026-12-20",
-  "times": [
-   "11h15"
-  ],
-  "version": "VOST",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-20-jeanne-darc-club-kid",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Club Kid",
-  "date": "2026-12-20",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie dramatique · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-20-jeanne-darc-il-faut-bruler-maman",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-20",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-20-saint-joseph-demain-je-tombe-amoureux",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Demain je tombe amoureux",
-  "date": "2026-12-20",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-20-saint-joseph-la-bataille-de-gaulle-partie-2-j-ecris-ton-nom",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-  "date": "2026-12-20",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-20-saint-michel-comment-braquer-une-banque",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Comment braquer une banque",
-  "date": "2026-12-20",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Action, Thriller, Policier",
-  "kids": false
- },
- {
-  "id": "2026-12-20-saint-michel-le-pole-express",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Le Pôle Express",
-  "date": "2026-12-20",
-  "times": [
-   "16h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Aventure, Famille · dès 6 ans · ciné-goûter",
-  "kids": true
- },
- {
-  "id": "2026-12-20-atlantique-il-faut-bruler-maman",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Il faut brûler Maman",
-  "date": "2026-12-20",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
   "id": "2026-12-21-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -497,18 +187,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-21-cinejade-dune-troisieme-partie-vost",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-21",
-  "times": [
-   "11h"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
   "id": "2026-12-21-cinejade-dune-troisieme-partie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Dune : Troisième partie",
@@ -517,6 +195,18 @@
    "17h"
   ],
   "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-21-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-21",
+  "times": [
+   "11h"
+  ],
+  "version": "VOST",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
@@ -1808,18 +1498,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-28-cinejade-dune-troisieme-partie-vost",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-28",
-  "times": [
-   "13h20"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
   "id": "2026-12-28-cinejade-dune-troisieme-partie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Dune : Troisième partie",
@@ -1829,6 +1507,18 @@
    "20h05"
   ],
   "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-28",
+  "times": [
+   "13h20"
+  ],
+  "version": "VOST",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
@@ -2392,6 +2082,30 @@
   "kids": false
  },
  {
+  "id": "2027-01-04-jeanne-darc-coup-de-coeur-surprise-1-afcae-janvier-2027",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Coup de coeur surprise 1 AFCAE Janvier 2027",
+  "date": "2027-01-04",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Film surprise",
+  "kids": false
+ },
+ {
+  "id": "2027-01-06-jeanne-darc-congo-boy",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Congo Boy",
+  "date": "2027-01-06",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
   "id": "2027-01-06-saint-michel-billie-a-la-croisee-des-mondes",
   "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
   "film": "Billie, à la croisée des mondes",
@@ -2404,6 +2118,18 @@
   "kids": true
  },
  {
+  "id": "2027-01-07-jeanne-darc-gabin",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Gabin",
+  "date": "2027-01-07",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
+ },
+ {
   "id": "2027-01-07-saint-michel-changer-l-eau-des-fleurs",
   "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
   "film": "Changer l'eau des fleurs",
@@ -2413,6 +2139,18 @@
   ],
   "version": "VF",
   "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-08-jeanne-darc-du-fioul-dans-les-arteres",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Du fioul dans les artères",
+  "date": "2027-01-08",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame, Romance",
   "kids": false
  },
  {
@@ -2428,6 +2166,18 @@
   "kids": false
  },
  {
+  "id": "2027-01-09-jeanne-darc-jupiter",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Jupiter",
+  "date": "2027-01-09",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Drame",
+  "kids": false
+ },
+ {
   "id": "2027-01-09-saint-michel-changer-l-eau-des-fleurs",
   "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
   "film": "Changer l'eau des fleurs",
@@ -2438,6 +2188,30 @@
   "version": "VF",
   "genre": "Drame",
   "kids": false
+ },
+ {
+  "id": "2027-01-10-jeanne-darc-fatherland",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Fatherland",
+  "date": "2027-01-10",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-10-jeanne-darc-wildwood-la-prophetie-de-la-foret",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "Wildwood : La Prophétie de la forêt",
+  "date": "2027-01-10",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Aventure, Fantastique",
+  "kids": true
  },
  {
   "id": "2027-01-10-saint-michel-mariage-au-gout-d-orange",
@@ -2473,6 +2247,18 @@
   ],
   "version": "VF",
   "genre": "Biopic",
+  "kids": false
+ },
+ {
+  "id": "2027-01-13-jeanne-darc-15-18",
+  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
+  "film": "15/18",
+  "date": "2027-01-13",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame · interdit aux moins de 12 ans",
   "kids": false
  },
  {
