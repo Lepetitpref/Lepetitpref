@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-21T06:12:54+00:00",
+ "maj": "2026-12-21T12:19:09+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 89,
-  "aff": 1802,
+  "aff": 1807,
   "ctr": 0.049,
   "pos": 14.3
  },
@@ -192,8 +192,8 @@
   {
    "d": "2026-12-20",
    "clics": 6,
-   "aff": 207,
-   "pos": 6.5
+   "aff": 212,
+   "pos": 6.8
   }
  ],
  "pages_28j": [
@@ -272,13 +272,13 @@
   {
    "page": "/cinema/asterix-le-royaume-de-nubie/",
    "clics": 2,
-   "aff": 20,
+   "aff": 21,
    "pos": 4.5
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
    "clics": 2,
-   "aff": 68,
+   "aff": 70,
    "pos": 6.4
   },
   {
@@ -362,8 +362,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 42,
-   "pos": 29.0
+   "aff": 43,
+   "pos": 30
   },
   {
    "page": "/que-faire/",
