@@ -1,29 +1,29 @@
 {
- "maj": "2026-12-21T05:42:24.681Z",
+ "maj": "2026-12-21T10:54:00.872Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du lundi 21 décembre 2026 à 06H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du lundi 21 décembre 2026 à 12H30 légales.",
   "avis": "Avis de grand frais Nr 159",
   "sections": [
    {
-    "t": "Situation générale le lundi 21 décembre 2026 à 00H00 UTC, et évolution",
+    "t": "Situation générale le lundi 21 décembre 2026 à 06H00 UTC, et évolution",
     "l": [
-     "Dorsale des Açores 1015 à 1020 hPa s'étendant jusqu'au Golfe de Gascogne, s'affaissant en matinée. Perturbation atlantique à l'ouest de l'Irlande, se décalant sud-est, et prévue traverser le Golfe de Gascogne et la Manche en journée. Nouvelle dorsale prévue se renforcer 1020 à 1025 hPa sur le Golfe de Gascogne mardi après-midi."
+     "Perturbation atlantique à l'ouest de l'Irlande, traversant le Golfe de Gascogne et la Manche en journée, prévue en Mer du Nord demain matin. Nouvelle dorsale prévue se renforcer 1020 à 1025 hPa sur le Golfe de Gascogne demain après-midi."
     ]
    },
    {
-    "t": "Observations le lundi 21 décembre 2026 à 03H00 UTC",
+    "t": "Observations le lundi 21 décembre 2026 à 09H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Nord-Ouest 19 nœuds, nuageux avec éclaircies, visibilité 8 milles. Belle Ile : vent Nord-Ouest 16 nœuds, rafales 27 nœuds, clair ou peu nuageux, visibilité 5 milles. Ile d'Yeu : vent Nord-Nord-Ouest 14 nœuds, rafales 25 nœuds, mer forte, très nuageux à couvert, visibilité 10 milles. Groix : vent Nord-Ouest 16 nœuds, rafales 27 nœuds, mer peu agitée, clair ou peu nuageux, visibilité 8 milles. Pointe de Chemoulin : vent Ouest-Nord-Ouest 12 nœuds, rafales 23 nœuds, mer agitée, très nuageux à couvert, visibilité 10 milles."
+     "Pointe de Penmarc'h : vent Sud-Ouest 19 nœuds, couvert, pluies ou bruines, visibilité 6 milles. Belle Ile : vent Ouest-Sud-Ouest 14 nœuds, couvert, pluies ou bruines, visibilité 6 milles. Ile d'Yeu : vent Ouest 12 nœuds, mer agitée, couvert, pluies ou bruines, visibilité 5 milles. Groix : vent Sud-Ouest 17 nœuds, mer peu agitée, brouillard, visibilité 2 milles. Pointe de Chemoulin : vent Sud-Sud-Ouest 8 nœuds, mer peu agitée, visibilité 4 milles."
     ]
    },
    {
-    "t": "Prévisions pour la journée du lundi 21 décembre",
+    "t": "Prévisions pour l'après-midi du lundi 21 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 3 à 5, fraîchissant Sud-Ouest 5 à 6 à la mi-journée puis virant Nord-Ouest l'après-midi, parfois 7 à la fin. Rafales.",
+     "VENT : fraîchissant Sud-Ouest 5 à 6 au début, puis virant Nord-Ouest en fin d'après-midi, parfois 7 à la fin. Rafales.",
      "MER : agitée à forte.",
-     "HOULE : Ouest à Nord-Ouest 2.5 à 3.5 m, s'atténuant Ouest 1.5 à 2.5 m l'après-midi.",
-     "TEMPS : pluie le matin, averses en fin d'après-midi.",
+     "HOULE : longue d'Ouest 2 à 2.5 m.",
+     "TEMPS : pluie, puis averses en fin d'après-midi.",
      "VISIBILITE : mauvaise sous précipitations."
     ]
    },
@@ -31,26 +31,36 @@
     "t": "Prévisions pour la nuit du lundi 21 décembre au mardi 22 décembre",
     "l": [
      "VENT : Nord-Ouest 5 à 6, parfois 7. Rafales.",
-     "MER : agitée à forte, localement très forte et croisée vers Penmarc'h.",
-     "HOULE : Ouest à Nord-Ouest 2 à 3 m, jusqu'à 3.5 m vers Penmarc'h en fin de nuit.",
+     "MER : agitée à forte, devenant localement très forte et croisée de Penmarc'h à Belle-île en début de nuit.",
+     "HOULE : longue d'Ouest à Nord-Ouest 2 à 3 m, jusqu'à 3.5 m vers Penmarc'h en fin de nuit.",
      "TEMPS : averses.",
-     "VISIBILITE : moyenne à mauvaise sous précipitations."
+     "VISIBILITE : moyenne à mauvaise sous averses."
     ]
    },
    {
-    "t": "Tendance pour la journée du mardi 22 décembre",
+    "t": "Prévisions pour la journée du mardi 22 décembre",
     "l": [
      "VENT : Nord-Ouest 5 à 6, mollissant 4 à 5 l'après-midi. Rafales.",
      "MER : agitée à forte, localement très forte vers Penmarc'h.",
-     "HOULE : Ouest à Nord-Ouest 2.5 à 3.5 m, jusqu'à 4 vers Penmarc'h.",
-     "TEMPS : averses éparses le matin, ensoleillé l'après-midi.",
+     "HOULE : longue d'Ouest à Nord-Ouest 2 à 3 m, jusqu'à 3.5 m vers Penmarc'h.",
+     "TEMPS : averses le matin, éclaircies l'après-midi.",
      "VISIBILITE : bonne, localement moyenne sous averses."
+    ]
+   },
+   {
+    "t": "Tendance pour la nuit du 22 au 23, et la journée du mercredi 23 décembre",
+    "l": [
+     "VENT : Nord à Nord-Ouest 3 à 4 , parfois 5, revenant Sud-Ouest en fin de nuit, puis virant Ouest à Nord-Ouest 3 à 4 par l'ouest en matinée.",
+     "MER : agitée à forte, devenant agitée en matinée, mais forte vers Penmarc'h.",
+     "HOULE : longue d'Ouest 2 à 3 m, s’atténuant 1 à 1.5 m en matinée.",
+     "TEMPS : devenant pluvieux en milieu de nuit, puis ensoleillé l'après-midi.",
+     "VISIBILITE : moyenne sous pluie."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le lundi 21 décembre 2026, vers 12H30 légales",
+  "prochain": "Prochain bulletin le lundi 21 décembre 2026, vers 18H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-21T05:42:34.996Z"
+  "lu": "2026-12-21T10:54:24.591Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
