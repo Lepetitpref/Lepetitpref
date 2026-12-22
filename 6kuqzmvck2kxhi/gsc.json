@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-22T06:12:41+00:00",
+ "maj": "2026-12-22T12:03:50+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 91,
-  "aff": 2032,
-  "ctr": 0.045,
-  "pos": 13.6
+  "aff": 2049,
+  "ctr": 0.044,
+  "pos": 13.5
  },
  "jours": [
   {
@@ -198,7 +198,7 @@
   {
    "d": "2026-12-21",
    "clics": 2,
-   "aff": 222,
+   "aff": 239,
    "pos": 7.5
   }
  ],
@@ -212,7 +212,7 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 8,
-   "aff": 82,
+   "aff": 83,
    "pos": 5.0
   },
   {
@@ -260,8 +260,8 @@
   {
    "page": "/cinema/dune-troisieme-partie/",
    "clics": 3,
-   "aff": 165,
-   "pos": 6.0
+   "aff": 166,
+   "pos": 6
   },
   {
    "page": "/evenement/2026-12-18-noel-le-clion-pornic/",
@@ -272,8 +272,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 136,
-   "pos": 19.6
+   "aff": 137,
+   "pos": 19.5
   },
   {
    "page": "/cinema/asterix-le-royaume-de-nubie/",
@@ -302,8 +302,8 @@
   {
    "page": "/cinema/la-bataille-de-gaulle-partie-2-j-ecris-ton-nom/",
    "clics": 1,
-   "aff": 7,
-   "pos": 3.7
+   "aff": 10,
+   "pos": 4.1
   },
   {
    "page": "/cinema/leo-le-chant-des-oceans/",
@@ -368,8 +368,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 47,
-   "pos": 27.8
+   "aff": 49,
+   "pos": 27.9
   },
   {
    "page": "/que-faire/",
@@ -392,8 +392,8 @@
   {
    "page": "/cinema/claude/",
    "clics": 0,
-   "aff": 6,
-   "pos": 5.8
+   "aff": 7,
+   "pos": 6.1
   },
   {
    "page": "/cinema/comment-braquer-une-banque/",
@@ -409,6 +409,12 @@
   },
   {
    "page": "/cinema/il-faut-bruler-maman/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 6
+  },
+  {
+   "page": "/cinema/kill-bill-the-whole-bloody-affair/",
    "clics": 0,
    "aff": 1,
    "pos": 6
@@ -708,6 +714,12 @@
    "pos": 2
   },
   {
+   "page": "/evenement/2026-12-19-vacances-bibliotheque-ste-pazanne/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 3
+  },
+  {
    "page": "/evenement/2026-12-19-vannerie-ecofolies-ste-pazanne/",
    "clics": 0,
    "aff": 1,
@@ -780,28 +792,16 @@
    "pos": 8
   },
   {
+   "page": "/evenement/2026-12-23-feu-artifice-noel-pornic/",
+   "clics": 0,
+   "aff": 5,
+   "pos": 6.4
+  },
+  {
    "page": "/evenement/2026-12-23-poney-sainte-marie/",
    "clics": 0,
    "aff": 2,
    "pos": 3.5
-  },
-  {
-   "page": "/evenement/2026-12-23-pr-paillette-brevin/",
-   "clics": 0,
-   "aff": 3,
-   "pos": 7
-  },
-  {
-   "page": "/evenement/2026-12-23-stage-pole-dance-plaine/",
-   "clics": 0,
-   "aff": 2,
-   "pos": 7.5
-  },
-  {
-   "page": "/evenement/2026-12-24-atelier-cadeau-bois-tambouille-pornic/",
-   "clics": 0,
-   "aff": 1,
-   "pos": 11
   }
  ],
  "recherches_28j": [
@@ -1054,8 +1054,8 @@
   {
    "q": "plage prefailles",
    "clics": 0,
-   "aff": 3,
-   "pos": 96
+   "aff": 4,
+   "pos": 87.2
   },
   {
    "q": "pornic marée",
