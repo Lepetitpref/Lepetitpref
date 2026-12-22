@@ -1,324 +1,5 @@
 [
  {
-  "id": "2026-12-21-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-21",
-  "times": [
-   "15h50"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-21-toiles-de-retz-avengers-doomsday",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-21",
-  "times": [
-   "17h15"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-21-toiles-de-retz-avengers-doomsday-vost",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-21",
-  "times": [
-   "20h10"
-  ],
-  "version": "VOST",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-21-toiles-de-retz-billie-a-la-croisee-des-mondes",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-21",
-  "times": [
-   "13h55"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-21-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-21",
-  "times": [
-   "17h40",
-   "20h45"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-21-toiles-de-retz-claude",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Claude",
-  "date": "2026-12-21",
-  "times": [
-   "17h55"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-21-toiles-de-retz-du-fioul-dans-les-arteres",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Du fioul dans les artères",
-  "date": "2026-12-21",
-  "times": [
-   "13h40"
-  ],
-  "version": "VF",
-  "genre": "Drame, Romance",
-  "kids": false
- },
- {
-  "id": "2026-12-21-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-21",
-  "times": [
-   "14h",
-   "20h35"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-21-toiles-de-retz-a-la-poursuite-de-laffreunard",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "À la poursuite de l’Affreunard",
-  "date": "2026-12-21",
-  "times": [
-   "16h20"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille",
-  "kids": true
- },
- {
-  "id": "2026-12-21-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-21",
-  "times": [
-   "14h",
-   "18h10",
-   "20h40"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-21-cinejade-avengers-doomsday",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-21",
-  "times": [
-   "14h",
-   "20h05"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-21-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-21",
-  "times": [
-   "11h15",
-   "15h55"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-21-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-21",
-  "times": [
-   "16h10",
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-21-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-21",
-  "times": [
-   "18h45"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-21-cinejade-demain-je-tombe-amoureux",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Demain je tombe amoureux",
-  "date": "2026-12-21",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-21-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-21",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-21-cinejade-dune-troisieme-partie-vost",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-21",
-  "times": [
-   "11h"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-21-cinejade-un-bon-petit-soldat",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Un bon petit soldat",
-  "date": "2026-12-21",
-  "times": [
-   "11h15"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-21-jeanne-darc-la-pampa",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "La Pampa",
-  "date": "2026-12-21",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-21-saint-joseph-congo-boy",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Congo Boy",
-  "date": "2026-12-21",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-21-saint-joseph-demain-je-tombe-amoureux",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Demain je tombe amoureux",
-  "date": "2026-12-21",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-21-saint-joseph-jupiter",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Jupiter",
-  "date": "2026-12-21",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-21-saint-michel-la-bataille-de-gaulle-partie-1-l-age-de-fer",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
-  "date": "2026-12-21",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-21-saint-michel-scrooge",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Scrooge",
-  "date": "2026-12-21",
-  "times": [
-   "15h30"
-  ],
-  "version": "VF",
-  "genre": "Fantastique, Drame, Aventure",
-  "kids": false
- },
- {
-  "id": "2026-12-21-atlantique-la-bataille-de-gaulle-partie-1-l-age-de-fer",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "La Bataille de Gaulle - partie 1 : L'Âge de Fer",
-  "date": "2026-12-21",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-21-atlantique-scrooge",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Scrooge",
-  "date": "2026-12-21",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Fantastique, Drame, Aventure",
-  "kids": false
- },
- {
   "id": "2026-12-22-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -627,6 +308,116 @@
   "kids": true
  },
  {
+  "id": "2026-12-23-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-23",
+  "times": [
+   "16h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-23",
+  "times": [
+   "13h55",
+   "20h10"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-23",
+  "times": [
+   "17h10"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-claude",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Claude",
+  "date": "2026-12-23",
+  "times": [
+   "13h35"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-23",
+  "times": [
+   "17h50"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-dune-troisieme-partie-vost",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-23",
+  "times": [
+   "20h35"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-gruffalo-de-pere-en-fils",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Gruffalo, de père en fils",
+  "date": "2026-12-23",
+  "times": [
+   "16h25"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille · dès 4 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-23",
+  "times": [
+   "13h45",
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-23-toiles-de-retz-mariage-au-gout-d-orange",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2026-12-23",
+  "times": [
+   "18h05"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
   "id": "2026-12-23-cinejade-asterix-le-royaume-de-nubie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -811,6 +602,90 @@
   "kids": false
  },
  {
+  "id": "2026-12-24-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-24",
+  "times": [
+   "13h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-24-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-24",
+  "times": [
+   "13h40"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-24-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-24",
+  "times": [
+   "17h10"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-24-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-24",
+  "times": [
+   "16h55"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-24-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-24",
+  "times": [
+   "16h30"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-24-toiles-de-retz-gruffalo-de-pere-en-fils",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Gruffalo, de père en fils",
+  "date": "2026-12-24",
+  "times": [
+   "15h45"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille · dès 4 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-24-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-24",
+  "times": [
+   "13h50"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
   "id": "2026-12-24-cinejade-asterix-le-royaume-de-nubie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -946,6 +821,78 @@
   "kids": true
  },
  {
+  "id": "2026-12-25-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-25",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-25-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-25",
+  "times": [
+   "20h45"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-25-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-25",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-25-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-25",
+  "times": [
+   "17h30"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-25-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-25",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-25-toiles-de-retz-mariage-au-gout-d-orange",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2026-12-25",
+  "times": [
+   "17h50"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
   "id": "2026-12-25-cinejade-asterix-le-royaume-de-nubie",
   "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -1064,6 +1011,94 @@
   "version": "VF",
   "genre": "Comédie dramatique",
   "kids": false
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-26",
+  "times": [
+   "13h50",
+   "20h10"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-26",
+  "times": [
+   "16h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-26",
+  "times": [
+   "13h35",
+   "17h45"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-26",
+  "times": [
+   "17h",
+   "20h35"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-26",
+  "times": [
+   "18h25",
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-mariage-au-gout-d-orange",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2026-12-26",
+  "times": [
+   "13h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2026-12-26-toiles-de-retz-a-la-poursuite-de-laffreunard",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "À la poursuite de l’Affreunard",
+  "date": "2026-12-26",
+  "times": [
+   "16h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille",
+  "kids": true
  },
  {
   "id": "2026-12-26-cinejade-asterix-le-royaume-de-nubie",
@@ -1236,6 +1271,108 @@
   "version": "VF",
   "genre": "Drame, Historique",
   "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-27",
+  "times": [
+   "11h",
+   "16h35"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-27",
+  "times": [
+   "14h",
+   "17h20"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-27",
+  "times": [
+   "10h40",
+   "17h35",
+   "20h35"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-27",
+  "times": [
+   "20h20"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-dune-troisieme-partie-vost",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-27",
+  "times": [
+   "13h30"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-27",
+  "times": [
+   "10h50",
+   "13h40"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-mariage-au-gout-d-orange",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2026-12-27",
+  "times": [
+   "18h35",
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-a-la-poursuite-de-laffreunard",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "À la poursuite de l’Affreunard",
+  "date": "2026-12-27",
+  "times": [
+   "16h15"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille",
+  "kids": true
  },
  {
   "id": "2026-12-27-cinejade-asterix-le-royaume-de-nubie",
@@ -1433,6 +1570,116 @@
   ],
   "version": "VF",
   "genre": "Thriller, Judiciaire, Historique",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-28",
+  "times": [
+   "16h10"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-28",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-28",
+  "times": [
+   "15h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-28",
+  "times": [
+   "14h",
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-28",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-dune-troisieme-partie-vost",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-28",
+  "times": [
+   "18h10"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-fatherland",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Fatherland",
+  "date": "2026-12-28",
+  "times": [
+   "13h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-28",
+  "times": [
+   "13h35",
+   "17h50"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-mariage-au-gout-d-orange",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2026-12-28",
+  "times": [
+   "21h10"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
   "kids": false
  },
  {
@@ -1637,7 +1884,7 @@
   "film": "Congo Boy",
   "date": "2026-12-28",
   "times": [
-   "20h"
+   "20h30"
   ],
   "version": "VOST",
   "genre": "Drame",
@@ -1653,6 +1900,107 @@
   ],
   "version": "VF",
   "genre": "Thriller, Historique",
+  "kids": false
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-asterix-le-royaume-de-nubie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-29",
+  "times": [
+   "16h25"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-avengers-doomsday",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-29",
+  "times": [
+   "10h20",
+   "17h25"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-avengers-doomsday-vost",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-29",
+  "times": [
+   "13h50"
+  ],
+  "version": "VOST",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-billie-a-la-croisee-des-mondes",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-29",
+  "times": [
+   "10h40",
+   "18h40"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-changer-l-eau-des-fleurs",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-29",
+  "times": [
+   "10h30",
+   "14h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-29",
+  "times": [
+   "16h55",
+   "20h10"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-29",
+  "times": [
+   "13h40",
+   "20h35"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-29-toiles-de-retz-mariage-au-gout-d-orange",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2026-12-29",
+  "times": [
+   "21h"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
   "kids": false
  },
  {
