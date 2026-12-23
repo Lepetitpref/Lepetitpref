@@ -90,26 +90,6 @@
   "kids": true
  },
  {
-  "id": "2026-11-28-marche-noel-createurs-paimboeuf",
-  "title": "Marché de Noël de créateurs",
-  "date": "2026-11-28",
-  "time": "10h–19h",
-  "place": "Camping de l'Estuaire, 1 chemin de l'Estuaire",
-  "town": "Paimbœuf",
-  "type": "fete",
-  "category": "Marché de Noël",
-  "org": "Camping de l'Estuaire",
-  "desc": "Boutique éphémère de créations artisanales (couture, illustrations pour enfants, carterie) les samedis et dimanches, bar avec boissons chaudes, vin chaud et crêpes l'après-midi ; entrée libre.",
-  "url": "https://www.saint-brevin.com/marche-de-noel-de-createurs.html",
-  "free": true,
-  "kids": true,
-  "end": "2026-12-20",
-  "days": [
-   0,
-   6
-  ]
- },
- {
   "id": "2026-11-28-petites-mains-compagnie-apres-midi-brevin",
   "ageMax": 10,
   "ageMin": 3,
@@ -209,22 +189,6 @@
   "desc": "Le traîneau du Père Noël stationne sur la place au milieu des illuminations, à voir en famille lors d'une promenade, tous les jours ; renseignements en mairie au 02 40 82 72 05.",
   "url": "https://www.pornic.com/illuminations-aux-moutiers-en-retz.html",
   "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-05-expo-aquarelle-sculpture-bd-moutiers",
-  "title": "Exposition : aquarelle, sculpture et dédicaces BD",
-  "date": "2026-12-05",
-  "end": "2026-12-20",
-  "time": "10h",
-  "place": "Salle d'exposition, 13 place de l'Église Madame",
-  "town": "Les Moutiers-en-Retz",
-  "type": "expo",
-  "category": "Exposition art",
-  "org": "Jean-Pierre Deleville, Patricia Arnaud et Jean-Marie Michaud",
-  "desc": "Aquarelles, sculptures et modelages, illustrations de bande dessinée avec rencontre et dédicaces de l'illustrateur ; ouvert 10h-12h30 et 14h30-18h30, fermé les 17 et 18 décembre.",
-  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/exposition-aquarelle-sculpture-et-modelage-dedicaces-bd-cours-de-dessin/",
-  "free": false,
   "kids": true
  },
  {
@@ -363,22 +327,6 @@
   "ageMin": 9
  },
  {
-  "id": "2026-12-18-futsal-u11-pornic",
-  "category": "Tournoi futsal jeunes",
-  "date": "2026-12-18",
-  "desc": "29e édition : trois jours de futsal U11, de 9h à 18h; entrée gratuite, buvette et restauration sur place.",
-  "end": "2026-12-20",
-  "free": true,
-  "kids": true,
-  "org": "Pornic Foot",
-  "place": "Complexe sportif du Val Saint-Martin, rue Jules Ferry",
-  "time": "9h",
-  "title": "Tournoi futsal U11 de Pornic Foot",
-  "town": "Pornic",
-  "type": "sport",
-  "url": "https://www.pornic.com/tournoi-futsal-pornic-foot-u11-pornic.html"
- },
- {
   "id": "2026-12-19-exitime-vacances-noel-pornic",
   "title": "Vacances de Noël chez Exitime : escape games et quiz kids",
   "date": "2026-12-19",
@@ -394,22 +342,6 @@
   "free": false,
   "kids": true,
   "ageMin": 8
- },
- {
-  "id": "2026-12-19-expo-vente-noel-galerie-brevin",
-  "title": "Expo-vente de Noël de la galerie De Zéro à l'infini",
-  "date": "2026-12-19",
-  "end": "2026-12-20",
-  "time": "",
-  "place": "Galerie De Zéro à l'infini, 270 avenue de Mindin",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "expo",
-  "category": "Exposition-vente",
-  "org": "Galerie d'art De Zéro à l'infini",
-  "desc": "Œuvres des artistes adhérents de la galerie (dessin, peinture, photographie) exposées et en vente, au moins de 10h à 12h30 ; entrée libre.",
-  "url": "https://www.saint-brevin.com/expo-vente-de-noel.html",
-  "free": true,
-  "kids": false
  },
  {
   "id": "2026-12-19-jeu-vitrines-noel-prefailles",
@@ -521,36 +453,6 @@
   "ageMin": 6
  },
  {
-  "id": "2026-12-20-dansant-noel-damien-roy-brevin",
-  "category": "Thé dansant",
-  "date": "2026-12-20",
-  "desc": "Après-midi dansant (ouverture des portes 13h30, début 14h30); entrée 14 €, réservation au 02 52 80 00 75.",
-  "free": false,
-  "kids": false,
-  "org": "Le Canotier",
-  "place": "Le Canotier, 7 avenue des Frères Lumière",
-  "time": "14h30",
-  "title": "Après-midi dansant avec l'orchestre Damien Roy",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "fete",
-  "url": "https://www.le-canotier.net/évènement/2026-12-20-apres-midi-dansant-orchestre-damien-roy/"
- },
- {
-  "id": "2026-12-20-noel-lamas-st-michel",
-  "title": "Fêtons Noël avec les lamas et les chamelles",
-  "date": "2026-12-20",
-  "time": "14h–17h",
-  "place": "L'écrin de la belle étoile, La Croix de la Mouraudière",
-  "town": "Saint-Michel-Chef-Chef",
-  "type": "atelier",
-  "category": "Noël à la ferme",
-  "org": "L'écrin de la belle étoile",
-  "desc": "Nourrissage des lamas, atelier créatif avec leur laine pour décorer le sapin, goûter de Noël et passage du Père Noël dans cette ferme de camélidés ; 15 € par enfant, réservation obligatoire auprès de l'éleveur, prévoir bottes et vêtements chauds.",
-  "url": "https://www.pornic.com/fetons-noel-avec-les-lamas-et-les-chamelles-a-l-ecrin-de-la-belle-etoile-st-michel-chef-chef.html",
-  "free": false,
-  "kids": true
- },
- {
   "id": "2026-12-19-noel-feerique-pornic",
   "title": "Un Noël à Pornic : le Village de Noël",
   "date": "2026-12-20",
@@ -564,172 +466,6 @@
   "desc": "Village de Noël sur le Vieux Port : patinoire et jeux en bois en accès libre, poneys (5 €) et calèche (3 €), trampoline, ateliers, spectacles et DJ set chaque soir dès 19h ; ouverture décalée au dimanche 20 décembre à 14h en raison de la météo ; 14h–18h le 24, fermé le 25.",
   "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
   "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-20-solstice-hiver-paimboeuf",
-  "title": "Fête du Solstice d'hiver et feu d'artifice",
-  "date": "2026-12-20",
-  "time": "15h",
-  "place": "Le Hangar, quai Sadi-Carnot",
-  "town": "Paimbœuf",
-  "type": "fete",
-  "category": "Noël",
-  "org": "Ville de Paimbœuf",
-  "desc": "Dès 15h au Hangar : groupes musicaux, artisans locaux, photo avec le Père Noël, vin chaud, marrons et gourmandises offerts par la municipalité ; vers 18h déambulation vers le quai Éole et feu d'artifice à 18h30 (annulable si la météo est mauvaise) ; gratuit.",
-  "url": "https://www.paimboeuf.fr/public/tools/editor/files/PAIMBLOfil/2026/Num%C3%A9ro%20104_WEB.pdf",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-20-dinde-novembre-brevin",
-  "title": "Théâtre : Une Dinde en Novembre",
-  "date": "2026-12-20",
-  "time": "15h30",
-  "place": "Maison des Jeunes – Espace Boby-Lapointe, 108 avenue Maréchal Joffre",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "category": "Théâtre",
-  "org": "Association Ça Troupe énormément",
-  "desc": "Comédie familiale de Stéphane Mézille jouée par sept comédiens amateurs; 8 €, 5 € pour les moins de 12 ans, billetterie en ligne, par téléphone ou sur place.",
-  "url": "https://www.saint-brevin.com/theatre-une-dinde-en-novembre.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-20-pere-noel-tharon",
-  "category": "Fête",
-  "date": "2026-12-20",
-  "desc": "Reportée du samedi 19 au dimanche 20 décembre, sous réserve de la météo : arrivée du Père Noël par la mer après le feu d'artifice (vers 17h45-18h), spectacle Equestrescène, goûter et maquillage offerts aux enfants, vin chaud ; gratuit ; repli au parking de l'ancienne poste (avenue Ernest Chevrier) en cas de mauvais temps.",
-  "free": true,
-  "kids": true,
-  "place": "Parking du Grand Escalier, boulevard de l'Océan",
-  "time": "15h30",
-  "title": "Arrivée du Père Noël à Tharon-Plage",
-  "town": "Saint-Michel-Chef-Chef",
-  "type": "fete",
-  "url": "https://www.pornic.com/arrivee-du-pere-noel-a-tharon-plage-st-michel-chef-chef.html",
-  "org": "Association des commerçants et artisans de Tharon-Plage / Saint-Michel-Chef-Chef"
- },
- {
-  "id": "2026-12-20-ailleurs-poche-pornic",
-  "title": "Humour : « Ailleurs » de Romain Oliviero",
-  "date": "2026-12-20",
-  "time": "16h",
-  "place": "Café-théâtre Le Poche, 1 place des Halles",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Café-théâtre",
-  "org": "Le Poche",
-  "desc": "Seul-en-scène : de l'animateur pour enfants au cavalier cascadeur du Puy du Fou, une galerie de personnages trop sûrs d'eux ; 15 €, réduit 12 € ; réservation au Poche (sur place, par téléphone ou en ligne sur HelloAsso).",
-  "url": "https://www.pornic.com/comedie-ailleurs-pornic.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-20-chaudron-contes-pornic",
-  "title": "Un chaudron des contes",
-  "date": "2026-12-20",
-  "time": "16h",
-  "place": "Esplanade de la Ria",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Contes",
-  "org": "Ville de Pornic",
-  "desc": "Tour de contes pour tous les âges par la conteuse Anne Tessier, au Village de Noël.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": false,
-  "kids": true
- },
- {
-  "id": "2026-12-20-quiz-pulls-moches-villa-cosare-bernerie",
-  "title": "Dimanche animé : apéro quiz et pulls moches de Noël",
-  "date": "2026-12-20",
-  "time": "16h",
-  "place": "Villa Cosare, rue de la Corderie",
-  "town": "La Bernerie-en-Retz",
-  "type": "jeux",
-  "category": "Animation du dimanche",
-  "org": "Restaurant Villa Cosare",
-  "desc": "Apéro quiz au restaurant Villa Cosare, un verre offert au pull de Noël le plus improbable. Dès 16h et jusqu'au soir, goûter puis apéritif et tapas ; ouvert à tous ; 02 51 18 42 59.",
-  "url": "https://www.pornic.com/les-dimanches-animes-de-villa-cosare-la-bernerie-en-retz.html",
-  "free": false,
-  "kids": true
- },
- {
-  "id": "2026-12-20-photobooth-sassy-swinger-pornic",
-  "title": "Photobooth de Noël et chorale Les Sassy Swinger",
-  "date": "2026-12-20",
-  "time": "16h–19h",
-  "place": "Ville Haute, sur le marché",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "Animation de Noël",
-  "org": "Ville de Pornic",
-  "desc": "Photo souvenir de Noël en famille ou entre amis, avec les chants de Noël de la chorale Les Sassy Swinger.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-20-chalets-gourmands-st-viaud",
-  "title": "Chalets gourmands de Noël et crèche flottante",
-  "date": "2026-12-20",
-  "time": "16h–20h",
-  "place": "Lac de Saint-Viaud",
-  "town": "Saint-Viaud",
-  "type": "fete",
-  "category": "Noël",
-  "org": "Commune et associations de Saint-Viaud",
-  "desc": "Chalets gourmands tenus par les associations de 16h à 20h, près de la crèche flottante illuminée sur le lac ; entrée libre.",
-  "url": "https://www.saint-brevin.com/les-chalets-gourmands-de-noel.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-20-apres-midi-latino-brevin",
-  "category": "Danse latino",
-  "date": "2026-12-20",
-  "desc": "Stage de bachata fusion à 16h (7 €), puis soirée dansante gratuite avec DJ de 17h à 21h ; proposé par l'association Jade Danse.",
-  "free": false,
-  "kids": false,
-  "org": "Association Jade Danse",
-  "place": "Jade Bowling, avenue des Frères Lumière",
-  "time": "16h–21h",
-  "title": "Après-midi Latino",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "fete",
-  "url": "https://www.saint-brevin.fr/agenda/apres-midi-latino/"
- },
- {
-  "id": "2026-12-20-bossu-notre-dame-brevin",
-  "title": "Spectacle : Le Bossu de Notre-Dame",
-  "date": "2026-12-20",
-  "time": "17h",
-  "place": "Salle Étoile de Jade, avenue Georges Brassens",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "spectacle",
-  "category": "Théâtre musical",
-  "org": "Ville de Saint-Brevin-les-Pins",
-  "desc": "Version drôle et moderne du roman de Victor Hugo par le Théâtre 100 noms, mêlant théâtre, commedia dell'arte et comédie musicale (1h20, dès 5 ans) ; gratuit sur réservation, annoncé complet.",
-  "url": "https://www.saint-brevin.com/spectacle-le-bossu-de-notre-dame.html",
-  "free": true,
-  "kids": true,
-  "ageMin": 5
- },
- {
-  "id": "2026-12-20-parade-amoureuse-pornic",
-  "title": "La Parade amoureuse",
-  "date": "2026-12-20",
-  "time": "18h",
-  "place": "Départ des Arches du Château vers l'esplanade de la Ria",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Spectacle de rue",
-  "org": "Ville de Pornic",
-  "desc": "Déambulation de cerfs et de biches géants par la Cie Remue-Ménage, des arches du château jusqu'au Village de Noël.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": false,
   "kids": true
  },
  {
@@ -747,21 +483,6 @@
   "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
   "free": true,
   "kids": true
- },
- {
-  "id": "2026-12-20-voitures-retro-prefailles",
-  "category": "Voitures anciennes",
-  "date": "2026-12-20",
-  "desc": "Rassemblement mensuel des amateurs de voitures anciennes de 9h30 à 12h30, cimaise de l'avenue de la Plage; entrée libre.",
-  "free": true,
-  "kids": true,
-  "org": "Mairie de Préfailles",
-  "place": "Place du marché, avenue de la Plage Éric Tabarly",
-  "time": "9h30",
-  "title": "Rassemblement de voitures rétro",
-  "town": "Préfailles",
-  "type": "expo",
-  "url": "https://www.pornic.com/rassemblement-de-voitures-retro-prefailles.html"
  },
  {
   "id": "2026-12-21-expo-peinture-galerie-brevin",
@@ -1400,6 +1121,22 @@
   "ageMin": 7
  },
  {
+  "id": "2026-12-23-promenade-noel-evasion-pornic",
+  "title": "Promenade de Noël à bord de l'Évasion 3",
+  "date": "2026-12-23",
+  "end": "2026-12-24",
+  "time": "14h45–15h15 et 15h45–16h15",
+  "place": "Vieux-Port",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "Sortie en mer",
+  "org": "Évasion Pornic-Noirmoutier",
+  "desc": "Balade de 30 minutes dans le Vieux-Port avec le Père Noël, photo devant le château, goûter et boisson offerts ; 12 € (12 ans et plus), 9 € (2-11 ans), gratuit moins de 2 ans, réservation obligatoire sur evasion-pornic-noirmoutier.fr.",
+  "url": "https://www.pornic.com/promenade-de-noel-a-bord-de-l-evasion-3-pornic.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2026-12-23-atelier-deco-nature-tambouille-pornic",
   "title": "Atelier : déco de Noël 100 % nature",
   "date": "2026-12-23",
@@ -1774,21 +1511,6 @@
   "kids": true
  },
  {
-  "id": "2026-12-26-visite-port-ville-haute-pornic",
-  "category": "Visite guidée",
-  "date": "2026-12-26",
-  "desc": "Visite express pendant les vacances pour relier le port à la ville haute en 45 minutes; réservation à l'office de tourisme ou en ligne.",
-  "free": false,
-  "kids": true,
-  "org": "Office de tourisme intercommunal de Pornic",
-  "place": "Pornic centre (réservation à l'office de tourisme)",
-  "time": "11h–12h",
-  "title": "Visite guidée : du port à la ville haute en 45 minutes",
-  "town": "Pornic",
-  "type": "nature",
-  "url": "https://en.pornic.com/guided-tour-pornic-from-the-harbour-to-the-upper-town-in-45-minutes-flat-pornic.html"
- },
- {
   "id": "2026-12-26-atelier-suspension-noel-jardin-retz-pornic",
   "title": "Atelier parent-enfant : suspension de Noël",
   "date": "2026-12-26",
@@ -2048,6 +1770,21 @@
   "url": "https://www.pornic.com/deambulation-la-parade-nocturne-noel-feerique-a-pornic-pornic.html",
   "free": true,
   "kids": true
+ },
+ {
+  "id": "2026-12-27-dimanches-bernie-pornic",
+  "title": "Les dimanches du Bernie : édition entre deux fêtes",
+  "date": "2026-12-27",
+  "time": "22h",
+  "place": "Bernie Café, port de la Noëveillard",
+  "town": "Pornic",
+  "type": "spectacle",
+  "category": "Soirée DJ",
+  "org": "Bernie Café",
+  "desc": "Deux DJ sets (Karim Karim, Brixi Elysse) de 22h à 2h, précédés d'un happy hour de 18h à 22h (pinte 6 €, soft 2 €) ; renseignements 02 40 82 25 35.",
+  "url": "https://www.pornic.com/les-dimanches-du-bernie-pornic.html",
+  "free": false,
+  "kids": false
  },
  {
   "id": "2026-12-28-collecte-sapins-ste-pazanne",
@@ -3279,6 +3016,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-07-jeux-bonne-compagnie-ste-pazanne",
+  "title": "Jeux en bonne compagnie",
+  "date": "2027-01-07",
+  "time": "14h–17h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne L'élémentaire",
+  "desc": "Après-midi jeux de société et de cartes (Scrabble, belote, Triomino…), tout public, entrée libre et gratuite.",
+  "url": "https://www.pornic.com/jeux-en-bonne-compagnie-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-07-repair-cafe-tharon",
   "category": "Repair café",
   "date": "2027-01-07",
@@ -3292,6 +3044,21 @@
   "town": "Saint-Michel-Chef-Chef",
   "type": "atelier",
   "url": "https://en.pornic.com/repair-cafe-de-tharon-pornic.html"
+ },
+ {
+  "id": "2027-01-07-voyage-oceans-noirot-pornic",
+  "title": "Ciné-rencontre : « Voyage à travers les océans » avec Didier Noirot",
+  "date": "2027-01-07",
+  "time": "20h",
+  "place": "Ciné Toiles de Retz, 1 rue du Chaudron",
+  "town": "Pornic",
+  "type": "spectacle",
+  "category": "Cinéma documentaire",
+  "org": "Ciné Toiles de Retz",
+  "desc": "Documentaire de Didier Noirot, présent à la séance : 50 ans d'explorations sous-marines, des pôles aux tropiques ; réservation en ligne, renseignements 02 72 92 31 70.",
+  "url": "https://www.pornic.com/voyage-a-travers-les-oceans-pornic.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2027-01-07-soiree-jeux-ste-pazanne",
@@ -3428,6 +3195,22 @@
   "url": "https://villeneuvenretz.fr/agenda/event-1688-concours-de-belote.html",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-01-09-expo-novarese-paimboeuf",
+  "title": "Exposition d'Antonina Novarese : gravure, dessin et illustration",
+  "date": "2027-01-09",
+  "end": "2027-01-31",
+  "time": "",
+  "place": "Centre socioculturel Mireille Moyon, 33 boulevard Dumesnildot",
+  "town": "Paimbœuf",
+  "type": "expo",
+  "category": "Exposition",
+  "org": "Centre socioculturel Mireille Moyon",
+  "desc": "Gravures, dessins et illustrations d'une artiste plasticienne d'origine ukrainienne installée près de Nantes, un univers poétique et coloré tourné vers la nature ; entrée libre et gratuite, renseignements au 02 40 27 51 77.",
+  "url": "https://www.saint-brevin.com/exposition-d-antonina-novarese.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2027-01-09-atelier-motricite-libre-36-chauve",
@@ -3739,6 +3522,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-10-fest-deiz-galette-pornic",
+  "title": "Fest-Deiz de la galette du Cercle Celtique",
+  "date": "2027-01-10",
+  "time": "14h–19h",
+  "place": "Espace culturel du Val Saint-Martin, rue Jules Ferry",
+  "town": "Pornic",
+  "type": "fete",
+  "category": "Danses bretonnes",
+  "org": "Cercle Celtique de Pornic",
+  "desc": "Après-midi de danses bretonnes avec Retz-Majeur, les duos Cudennec-David et Daniélo-Droual et Galenn, part de galette offerte ; 8 €, réservation sur HelloAsso, contact@cercleceltiquepornic.fr.",
+  "url": "https://www.pornic.com/fest-deiz-de-la-galette-pornic.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-01-10-dimanche-ludo-apres-midi-corsept",
   "title": "Dimanche Ludo",
   "date": "2027-01-10",
@@ -3880,6 +3678,38 @@
   "ageMin": 10
  },
  {
+  "id": "2027-01-12-brevelles-fitness-brevin",
+  "title": "Brev'Elles : Fluo, Fitness et Frangipane",
+  "date": "2027-01-12",
+  "time": "18h15",
+  "place": "Saint-Brevin-les-Pins (lieu communiqué à l'inscription)",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "sport",
+  "category": "Fitness",
+  "org": "Ville de Saint-Brevin-les-Pins (dispositif Brev'Elles)",
+  "desc": "Séance de fitness et de renforcement musculaire ouverte à toutes, animée par trois coachs, suivie d'une galette des rois ; tenue fluo ou blanche, tapis et bouteille d'eau, sur inscription (places limitées) auprès du service des sports de la Ville.",
+  "url": "https://www.saint-brevin.fr/agenda/brevelles-fluo-fitness-et-frangipane/",
+  "free": false,
+  "kids": false
+ },
+ {
+  "id": "2027-01-13-rdv-histoires-moutiers",
+  "title": "Le Rendez-Vous des Histoires (2-6 ans)",
+  "date": "2027-01-13",
+  "time": "10h30",
+  "place": "Bibliothèque municipale, rue des Lutins",
+  "town": "Les Moutiers-en-Retz",
+  "type": "atelier",
+  "category": "Lecture enfants",
+  "org": "Bibliothèque municipale des Moutiers-en-Retz",
+  "desc": "Les bénévoles de la bibliothèque lisent des histoires aux enfants de 2 à 6 ans.",
+  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/le-rendez-vous-des-histoires-pour-les-enfants-de-2-a-6-ans/",
+  "free": false,
+  "kids": true,
+  "ageMin": 2,
+  "ageMax": 6
+ },
+ {
   "id": "2027-01-13-atelier-gateaux-ste-pazanne",
   "title": "Viens faire des gâteaux",
   "date": "2027-01-13",
@@ -3968,6 +3798,21 @@
   "url": "https://www.saint-hilaire-de-chaleons.fr/agenda/942225",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-01-14-jeux-bonne-compagnie-ste-pazanne",
+  "title": "Jeux en bonne compagnie",
+  "date": "2027-01-14",
+  "time": "14h–17h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne L'élémentaire",
+  "desc": "Après-midi jeux de société et de cartes (Scrabble, belote, Triomino…), tout public, entrée libre et gratuite.",
+  "url": "https://www.pornic.com/jeux-en-bonne-compagnie-ste-pazanne.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2027-01-14-cine-clic-mariage-orange-st-michel",
@@ -4676,6 +4521,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-21-jeux-bonne-compagnie-ste-pazanne",
+  "title": "Jeux en bonne compagnie",
+  "date": "2027-01-21",
+  "time": "14h–17h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne L'élémentaire",
+  "desc": "Après-midi jeux de société et de cartes (Scrabble, belote, Triomino…), tout public, entrée libre et gratuite.",
+  "url": "https://www.pornic.com/jeux-en-bonne-compagnie-ste-pazanne.html",
+  "free": true,
+  "kids": true
+ },
+ {
   "id": "2027-01-21-repair-cafe-chemere-chaumes",
   "title": "Repair Café de Chéméré",
   "date": "2027-01-21",
@@ -5213,6 +5073,22 @@
   "kids": false
  },
  {
+  "id": "2027-01-27-rdv-histoires-moutiers",
+  "title": "Le Rendez-Vous des Histoires (plus de 6 ans)",
+  "date": "2027-01-27",
+  "time": "10h30",
+  "place": "Bibliothèque municipale, rue des Lutins",
+  "town": "Les Moutiers-en-Retz",
+  "type": "atelier",
+  "category": "Lecture enfants",
+  "org": "Bibliothèque municipale des Moutiers-en-Retz",
+  "desc": "Les bénévoles de la bibliothèque lisent des histoires aux enfants de plus de 6 ans.",
+  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/le-rendez-vous-des-histoires-pour-les-plus-de-6-ans/",
+  "free": false,
+  "kids": true,
+  "ageMin": 6
+ },
+ {
   "id": "2027-01-27-atelier-gateaux-ste-pazanne",
   "title": "Viens faire des gâteaux",
   "date": "2027-01-27",
@@ -5320,6 +5196,21 @@
   "url": "https://www.saintpereenretz.fr/events/the-dansant-club-de-lamitie-2/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-01-28-jeux-bonne-compagnie-ste-pazanne",
+  "title": "Jeux en bonne compagnie",
+  "date": "2027-01-28",
+  "time": "14h–17h",
+  "place": "Maison citoyenne, 47 rue de l'Hôtel de Ville",
+  "town": "Sainte-Pazanne",
+  "type": "jeux",
+  "category": "Jeux de société",
+  "org": "Maison citoyenne L'élémentaire",
+  "desc": "Après-midi jeux de société et de cartes (Scrabble, belote, Triomino…), tout public, entrée libre et gratuite.",
+  "url": "https://www.pornic.com/jeux-en-bonne-compagnie-ste-pazanne.html",
+  "free": true,
+  "kids": true
  },
  {
   "id": "2027-01-28-blandine-lehout-pornic",
@@ -7051,6 +6942,21 @@
   "kids": true
  },
  {
+  "id": "2027-02-20-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-02-20",
+  "time": "20h30",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-02-21-fais-pas-ta-cocotte-chauve",
   "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
   "date": "2027-02-21",
@@ -7080,6 +6986,21 @@
   "url": "https://www.le-canotier.net/évènement/2027-02-21-apres-midi-dansant-orchestre-cecile-dominique-moisan/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-02-21-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-02-21",
+  "time": "15h",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2027-02-21-comedie-roses-de-retz-pornic",
@@ -7463,6 +7384,21 @@
   "ageMin": 8
  },
  {
+  "id": "2027-02-27-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-02-27",
+  "time": "20h30",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-02-27-yoga-tim-eco-domaine-pornic",
   "title": "Yoga avec Tim à l'Éco-Domaine",
   "date": "2027-02-27",
@@ -7491,6 +7427,21 @@
   "url": "https://www.le-canotier.net/évènement/2027-02-28-apres-midi-dansant-orchestre-accord-en-folie/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-02-28-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-02-28",
+  "time": "15h",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2027-02-28-vie-parisienne-treteaux-st-pere",
@@ -7678,6 +7629,21 @@
   "kids": false
  },
  {
+  "id": "2027-03-06-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-03-06",
+  "time": "20h30",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-03-07-dimanche-ludo-corsept",
   "title": "Dimanche Ludo",
   "date": "2027-03-07",
@@ -7751,6 +7717,21 @@
   "desc": "Les bénévoles ouvrent la ludothèque pour jouer en famille ou entre amis l'après-midi (15h–18h, aussi le matin de 10h à 12h) ; entrée libre et gratuite.",
   "url": "https://www.saint-brevin.com/dimanche-ludo.html",
   "free": true,
+  "kids": true
+ },
+ {
+  "id": "2027-03-07-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-03-07",
+  "time": "15h",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
   "kids": true
  },
  {
@@ -8019,6 +8000,21 @@
   "kids": true
  },
  {
+  "id": "2027-03-13-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-03-13",
+  "time": "20h30",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-03-13-yoga-tim-eco-domaine-pornic",
   "title": "Yoga avec Tim à l'Éco-Domaine",
   "date": "2027-03-13",
@@ -8062,6 +8058,21 @@
   "url": "https://www.le-canotier.net/évènement/2027-03-14-apres-midi-dansant-orchestre-aurelie-gusto/",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-03-14-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-03-14",
+  "time": "15h",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
  },
  {
   "id": "2027-03-14-vide-grenier-amicale-fresnay-villeneuve",
@@ -8325,6 +8336,21 @@
   "ageMin": 8
  },
  {
+  "id": "2027-03-20-trop-bons-trop-cons-arthon-chaumes",
+  "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
+  "date": "2027-03-20",
+  "time": "20h30",
+  "place": "Théâtre de l'Étoile, 51 rue de l'Église, Arthon-en-Retz",
+  "town": "Chaumes-en-Retz",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "L'Arlequin Comédie",
+  "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
+  "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
   "id": "2027-03-21-stella-maris-pornic",
   "title": "Spectacle très jeune public : Stella Maris",
   "date": "2027-03-21",
@@ -8385,5 +8411,20 @@
   "url": "https://www.saint-brevin.fr/agenda/marche-et-course-solidaires-mars-bleu/",
   "free": false,
   "kids": true
+ },
+ {
+  "id": "2027-03-23-conf-universite-nantes-pornic",
+  "title": "Conférence : Nantes, une université au service du Duché de Bretagne",
+  "date": "2027-03-23",
+  "time": "18h",
+  "place": "Espace culturel du Val Saint-Martin, rue Jules Ferry",
+  "town": "Pornic",
+  "type": "expo",
+  "category": "Conférence histoire",
+  "org": "Pornic Histoire",
+  "desc": "Conférence de Philippe Josserand, dernier rendez-vous du cycle du 1er trimestre de Pornic Histoire ; gratuit pour les adhérents, 5 € sinon ; asso.pornic.histoire@gmail.com ou 02 51 74 54 42.",
+  "url": "https://www.pornic.com/conference-nantes-une-universite-au-service-du-duche-de-bretagne-pornic.html",
+  "free": false,
+  "kids": false
  }
 ]

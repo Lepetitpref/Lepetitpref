@@ -1,313 +1,5 @@
 [
  {
-  "id": "2026-12-22-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-22",
-  "times": [
-   "11h",
-   "16h05"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-22-toiles-de-retz-avengers-doomsday",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-22",
-  "times": [
-   "20h25"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-billie-a-la-croisee-des-mondes",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-22",
-  "times": [
-   "10h45",
-   "16h45"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-22-toiles-de-retz-camembert",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Camembert",
-  "date": "2026-12-22",
-  "times": [
-   "19h05"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-22",
-  "times": [
-   "13h55",
-   "18h05"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-claude",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Claude",
-  "date": "2026-12-22",
-  "times": [
-   "13h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-du-fioul-dans-les-arteres",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Du fioul dans les artères",
-  "date": "2026-12-22",
-  "times": [
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Drame, Romance",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-22",
-  "times": [
-   "10h30",
-   "17h15"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-fatherland",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Fatherland",
-  "date": "2026-12-22",
-  "times": [
-   "21h10"
-  ],
-  "version": "VOST",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-un-peu-avant-minuit",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Un peu avant minuit",
-  "date": "2026-12-22",
-  "times": [
-   "13h45"
-  ],
-  "version": "VF",
-  "genre": "Comédie dramatique",
-  "kids": false
- },
- {
-  "id": "2026-12-22-toiles-de-retz-a-la-poursuite-de-laffreunard",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "À la poursuite de l’Affreunard",
-  "date": "2026-12-22",
-  "times": [
-   "15h30"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille",
-  "kids": true
- },
- {
-  "id": "2026-12-22-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-22",
-  "times": [
-   "13h50",
-   "15h40"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-22-cinejade-avengers-doomsday",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-22",
-  "times": [
-   "17h",
-   "20h05"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-22-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-22",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-22-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-22",
-  "times": [
-   "14h",
-   "17h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-22-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-22",
-  "times": [
-   "14h",
-   "20h05"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-22-cinejade-hunger-games-lever-de-soleil-sur-la-moisson",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Hunger Games : Lever de soleil sur la moisson",
-  "date": "2026-12-22",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Action, Aventure, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-22-jeanne-darc-paprika",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Paprika",
-  "date": "2026-12-22",
-  "times": [
-   "20h30"
-  ],
-  "version": "VOST",
-  "genre": "Animation",
-  "kids": false
- },
- {
-  "id": "2026-12-22-saint-joseph-congo-boy",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Congo Boy",
-  "date": "2026-12-22",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-22-saint-joseph-gabin",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Gabin",
-  "date": "2026-12-22",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire",
-  "kids": false
- },
- {
-  "id": "2026-12-22-saint-joseph-ma-toute-petite-ecole",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Ma toute petite école",
-  "date": "2026-12-22",
-  "times": [
-   "15h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire · dès 6 ans · en présence du réalisateur",
-  "kids": false
- },
- {
-  "id": "2026-12-22-saint-michel-ma-toute-petite-ecole",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Ma toute petite école",
-  "date": "2026-12-22",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Documentaire · dès 6 ans · en présence du réalisateur",
-  "kids": false
- },
- {
-  "id": "2026-12-22-saint-michel-un-bon-patron",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Un bon patron",
-  "date": "2026-12-22",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-22-atlantique-demain-je-tombe-amoureux",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Demain je tombe amoureux",
-  "date": "2026-12-22",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-22-atlantique-le-noel-d-ernest-et-celestine",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Le Noël d'Ernest et Célestine",
-  "date": "2026-12-22",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
   "id": "2026-12-23-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -2466,6 +2158,18 @@
   "kids": true
  },
  {
+  "id": "2027-01-06-atlantique-changer-l-eau-des-fleurs",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-06",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
   "id": "2027-01-07-jeanne-darc-gabin",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Gabin",
@@ -2514,6 +2218,30 @@
   "kids": false
  },
  {
+  "id": "2027-01-08-atlantique-fatherland",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Fatherland",
+  "date": "2027-01-08",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-08-atlantique-mon-beau-pere-ma-belle-fille-et-moi",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Mon beau-père, ma belle-fille et moi",
+  "date": "2027-01-08",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
   "id": "2027-01-09-jeanne-darc-jupiter",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Jupiter",
@@ -2535,6 +2263,18 @@
   ],
   "version": "VF",
   "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-09-atlantique-du-fioul-dans-les-arteres",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Du fioul dans les artères",
+  "date": "2027-01-09",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame, Romance",
   "kids": false
  },
  {
@@ -2586,6 +2326,18 @@
   "kids": false
  },
  {
+  "id": "2027-01-10-atlantique-changer-l-eau-des-fleurs",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-10",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
   "id": "2027-01-11-saint-michel-malika",
   "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
   "film": "Malika",
@@ -2620,5 +2372,17 @@
   "version": "VF",
   "genre": "Animation, Aventure, Comédie",
   "kids": true
+ },
+ {
+  "id": "2027-01-13-atlantique-classe-libre",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Classe Libre",
+  "date": "2027-01-13",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Documentaire",
+  "kids": false
  }
 ]
