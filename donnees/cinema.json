@@ -1,299 +1,5 @@
 [
  {
-  "id": "2026-12-23-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-23",
-  "times": [
-   "16h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-23-toiles-de-retz-avengers-doomsday",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-23",
-  "times": [
-   "13h55",
-   "20h10"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-23-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-23",
-  "times": [
-   "17h10"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-23-toiles-de-retz-claude",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Claude",
-  "date": "2026-12-23",
-  "times": [
-   "13h35"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-23-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-23",
-  "times": [
-   "17h50"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-23-toiles-de-retz-dune-troisieme-partie-vost",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-23",
-  "times": [
-   "20h35"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-23-toiles-de-retz-gruffalo-de-pere-en-fils",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Gruffalo, de père en fils",
-  "date": "2026-12-23",
-  "times": [
-   "16h25"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille · dès 4 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-23-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Jumanji : Bienvenue dans notre monde",
-  "date": "2026-12-23",
-  "times": [
-   "13h45",
-   "21h"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Comédie, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-23-toiles-de-retz-mariage-au-gout-d-orange",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Mariage au goût d'orange",
-  "date": "2026-12-23",
-  "times": [
-   "18h05"
-  ],
-  "version": "VF",
-  "genre": "Comédie dramatique",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-asterix-le-royaume-de-nubie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2026-12-23",
-  "times": [
-   "11h15",
-   "15h50"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-23-cinejade-avengers-doomsday",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avengers: Doomsday",
-  "date": "2026-12-23",
-  "times": [
-   "17h",
-   "20h05"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2026-12-23",
-  "times": [
-   "13h40"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2026-12-23-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2026-12-23",
-  "times": [
-   "17h40"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-claude",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Claude",
-  "date": "2026-12-23",
-  "times": [
-   "11h15"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-23",
-  "times": [
-   "14h20"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-dune-troisieme-partie-vost",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-23",
-  "times": [
-   "17h40"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-jumanji-bienvenue-dans-notre-monde",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jumanji : Bienvenue dans notre monde",
-  "date": "2026-12-23",
-  "times": [
-   "14h20",
-   "20h35"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Comédie, Action",
-  "kids": false
- },
- {
-  "id": "2026-12-23-cinejade-mariage-au-gout-d-orange",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Mariage au goût d'orange",
-  "date": "2026-12-23",
-  "times": [
-   "11h15",
-   "20h40"
-  ],
-  "version": "VF",
-  "genre": "Comédie dramatique",
-  "kids": false
- },
- {
-  "id": "2026-12-23-jeanne-darc-karma",
-  "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
-  "film": "Karma",
-  "date": "2026-12-23",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Drame · interdit aux moins de 12 ans",
-  "kids": false
- },
- {
-  "id": "2026-12-23-saint-joseph-paper-tiger",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Paper Tiger",
-  "date": "2026-12-23",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Policier, Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-23-saint-joseph-un-bon-petit-soldat",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Un bon petit soldat",
-  "date": "2026-12-23",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2026-12-23-saint-michel-la-bataille-de-gaulle-partie-2-j-ecris-ton-nom",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "La Bataille de Gaulle - Partie 2 : J’écris ton nom",
-  "date": "2026-12-23",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Thriller, Historique",
-  "kids": false
- },
- {
-  "id": "2026-12-23-saint-michel-mon-fils-president",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Mon fils président",
-  "date": "2026-12-23",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2026-12-23-atlantique-camembert",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Camembert",
-  "date": "2026-12-23",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
   "id": "2026-12-24-toiles-de-retz-asterix-le-royaume-de-nubie",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -1005,18 +711,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-27-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-27",
-  "times": [
-   "20h20"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
   "id": "2026-12-27-toiles-de-retz-dune-troisieme-partie-vost",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Dune : Troisième partie",
@@ -1025,6 +719,18 @@
    "13h30"
   ],
   "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-27-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-27",
+  "times": [
+   "20h20"
+  ],
+  "version": "VF",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
@@ -1162,7 +868,7 @@
   "film": "Le Mystère Lucy Lost",
   "date": "2026-12-27",
   "times": [
-   "17h30"
+   "17h"
   ],
   "version": "VF",
   "genre": "Animation, Famille, Aventure",
@@ -1314,18 +1020,6 @@
   "kids": false
  },
  {
-  "id": "2026-12-28-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2026-12-28",
-  "times": [
-   "20h15"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
   "id": "2026-12-28-toiles-de-retz-dune-troisieme-partie-vost",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Dune : Troisième partie",
@@ -1334,6 +1028,18 @@
    "18h10"
   ],
   "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-28-toiles-de-retz-dune-troisieme-partie",
+  "cinema": "Ciné Toiles de Retz (Pornic)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-28",
+  "times": [
+   "20h15"
+  ],
+  "version": "VF",
   "genre": "Science-fiction, Aventure, Action",
   "kids": false
  },
@@ -1882,6 +1588,130 @@
   "kids": true
  },
  {
+  "id": "2026-12-30-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-30",
+  "times": [
+   "11h45"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-30-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-30",
+  "times": [
+   "14h",
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2026-12-30",
+  "times": [
+   "14h",
+   "18h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-30",
+  "times": [
+   "14h20"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-30-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-30",
+  "times": [
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-30",
+  "times": [
+   "11h10",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-30",
+  "times": [
+   "16h",
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-cinejade-la-grande-revasion",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "La Grande rêvasion",
+  "date": "2026-12-30",
+  "times": [
+   "10h45"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille",
+  "kids": true
+ },
+ {
+  "id": "2026-12-30-cinejade-the-baltimorons-noel-a-baltimore",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "The Baltimorons - Noël à Baltimore",
+  "date": "2026-12-30",
+  "times": [
+   "11h10"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-cinejade-wildwood-la-prophetie-de-la-foret",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Wildwood : La Prophétie de la forêt",
+  "date": "2026-12-30",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Aventure, Fantastique",
+  "kids": true
+ },
+ {
   "id": "2026-12-30-jeanne-darc-panique-a-noel",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Panique à Noël",
@@ -1903,6 +1733,42 @@
   ],
   "version": "VOST",
   "genre": "Thriller, Policier, Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-saint-joseph-changer-l-eau-des-fleurs",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-30",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-30-saint-joseph-le-noel-d-ernest-et-celestine",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Le Noël d'Ernest et Célestine",
+  "date": "2026-12-30",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure",
+  "kids": true
+ },
+ {
+  "id": "2026-12-30-saint-joseph-nina-roza",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Nina Roza",
+  "date": "2026-12-30",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
   "kids": false
  },
  {
@@ -1954,6 +1820,104 @@
   "kids": false
  },
  {
+  "id": "2026-12-31-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2026-12-31",
+  "times": [
+   "16h25"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-31-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2026-12-31",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2026-12-31-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2026-12-31",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-31-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2026-12-31",
+  "times": [
+   "18h15"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2026-12-31-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2026-12-31",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2026-12-31-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2026-12-31",
+  "times": [
+   "17h",
+   "20h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-31-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2026-12-31",
+  "times": [
+   "14h",
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2026-12-31-cinejade-wildwood-la-prophetie-de-la-foret",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Wildwood : La Prophétie de la forêt",
+  "date": "2026-12-31",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Aventure, Fantastique",
+  "kids": true
+ },
+ {
   "id": "2026-12-31-jeanne-darc-asterix-le-royaume-de-nubie",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -1964,6 +1928,141 @@
   "version": "VF",
   "genre": "Animation, Famille, Aventure · dès 6 ans",
   "kids": true
+ },
+ {
+  "id": "2026-12-31-saint-joseph-camembert",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Camembert",
+  "date": "2026-12-31",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2026-12-31-saint-joseph-gruffalo-de-pere-en-fils",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Gruffalo, de père en fils",
+  "date": "2026-12-31",
+  "times": [
+   "10h30"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille · dès 4 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-01-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2027-01-01",
+  "times": [
+   "14h",
+   "19h55"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2027-01-01",
+  "times": [
+   "16h10",
+   "20h40"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2027-01-01",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-01-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-01",
+  "times": [
+   "20h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-01",
+  "times": [
+   "16h45"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2027-01-01",
+  "times": [
+   "14h",
+   "18h10"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-cinejade-wildwood-la-prophetie-de-la-foret",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Wildwood : La Prophétie de la forêt",
+  "date": "2027-01-01",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Aventure, Fantastique",
+  "kids": true
+ },
+ {
+  "id": "2027-01-01-saint-joseph-behemoth",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Behemoth!",
+  "date": "2027-01-01",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-01-saint-joseph-mariage-au-gout-d-orange",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2027-01-01",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
  },
  {
   "id": "2027-01-01-saint-michel-les-braves-coward",
@@ -1990,6 +2089,93 @@
   "kids": false
  },
  {
+  "id": "2027-01-02-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2027-01-02",
+  "times": [
+   "16h"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-02-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2027-01-02",
+  "times": [
+   "17h",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2027-01-02",
+  "times": [
+   "14h",
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-02",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-02",
+  "times": [
+   "14h"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-02",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2027-01-02",
+  "times": [
+   "18h",
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
   "id": "2027-01-02-jeanne-darc-il-faut-bruler-maman",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Il faut brûler Maman",
@@ -1999,6 +2185,30 @@
   ],
   "version": "VF",
   "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-saint-joseph-changer-l-eau-des-fleurs",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-02",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-02-saint-joseph-mariage-au-gout-d-orange",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2027-01-02",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
   "kids": false
  },
  {
@@ -2050,6 +2260,119 @@
   "kids": true
  },
  {
+  "id": "2027-01-03-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2027-01-03",
+  "times": [
+   "16h25"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-03-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2027-01-03",
+  "times": [
+   "11h15",
+   "14h10"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2027-01-03",
+  "times": [
+   "14h",
+   "18h20"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-cinejade-billie-a-la-croisee-des-mondes",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Billie, à la croisée des mondes",
+  "date": "2027-01-03",
+  "times": [
+   "11h15"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Fantastique · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-03-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-03",
+  "times": [
+   "17h10",
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-03",
+  "times": [
+   "13h30",
+   "20h05"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2027-01-03",
+  "times": [
+   "11h15",
+   "15h55"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-cinejade-the-baltimorons-noel-a-baltimore",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "The Baltimorons - Noël à Baltimore",
+  "date": "2027-01-03",
+  "times": [
+   "20h50"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-cinejade-wildwood-la-prophetie-de-la-foret",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Wildwood : La Prophétie de la forêt",
+  "date": "2027-01-03",
+  "times": [
+   "18h15"
+  ],
+  "version": "VF",
+  "genre": "Animation, Aventure, Fantastique",
+  "kids": true
+ },
+ {
   "id": "2027-01-03-jeanne-darc-asterix-le-royaume-de-nubie",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Astérix - Le Royaume de Nubie",
@@ -2084,6 +2407,30 @@
   "version": "VF",
   "genre": "Animation, Famille",
   "kids": true
+ },
+ {
+  "id": "2027-01-03-saint-joseph-camembert",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Camembert",
+  "date": "2027-01-03",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-03-saint-joseph-nina-roza",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Nina Roza",
+  "date": "2027-01-03",
+  "times": [
+   "18h"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
  },
  {
   "id": "2027-01-03-saint-michel-claude",
@@ -2122,6 +2469,93 @@
   "kids": false
  },
  {
+  "id": "2027-01-04-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2027-01-04",
+  "times": [
+   "17h",
+   "20h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2027-01-04",
+  "times": [
+   "14h",
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-04",
+  "times": [
+   "14h",
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-cinejade-coup-de-coeur-surprise-2-afcae-janvier-2027",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Coup de coeur surprise 2 AFCAE Janvier 2027",
+  "date": "2027-01-04",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Film surprise",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-04",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2027-01-04",
+  "times": [
+   "16h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-cinejade-the-baltimorons-noel-a-baltimore",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "The Baltimorons - Noël à Baltimore",
+  "date": "2027-01-04",
+  "times": [
+   "18h25"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
   "id": "2027-01-04-jeanne-darc-coup-de-coeur-surprise-1-afcae-janvier-2027",
   "cinema": "Cinéma Jeanne d'Arc (La Bernerie-en-Retz)",
   "film": "Coup de coeur surprise 1 AFCAE Janvier 2027",
@@ -2131,6 +2565,188 @@
   ],
   "version": "VF",
   "genre": "Film surprise",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-saint-joseph-camembert",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Camembert",
+  "date": "2027-01-04",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-saint-joseph-changer-l-eau-des-fleurs",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-04",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-04-saint-joseph-coup-de-coeur-surprise-1-afcae-janvier-2027",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Coup de coeur surprise 1 AFCAE Janvier 2027",
+  "date": "2027-01-04",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Film surprise",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-asterix-le-royaume-de-nubie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Astérix - Le Royaume de Nubie",
+  "date": "2027-01-05",
+  "times": [
+   "18h35"
+  ],
+  "version": "VF",
+  "genre": "Animation, Famille, Aventure · dès 6 ans",
+  "kids": true
+ },
+ {
+  "id": "2027-01-05-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2027-01-05",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2027-01-05",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-05",
+  "times": [
+   "16h",
+   "20h15"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-05",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-dune-troisieme-partie-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-05",
+  "times": [
+   "20h"
+  ],
+  "version": "VOST",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2027-01-05",
+  "times": [
+   "15h50"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-the-baltimorons-noel-a-baltimore",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "The Baltimorons - Noël à Baltimore",
+  "date": "2027-01-05",
+  "times": [
+   "14h",
+   "18h10"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-cinejade-wildwood-la-prophetie-de-la-foret",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Wildwood : La Prophétie de la forêt",
+  "date": "2027-01-05",
+  "times": [
+   "20h20"
+  ],
+  "version": "VF",
+  "genre": "Animation, Aventure, Fantastique",
+  "kids": true
+ },
+ {
+  "id": "2027-01-05-saint-joseph-behemoth",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Behemoth!",
+  "date": "2027-01-05",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-saint-joseph-l-affaire-marie-claire",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "L'Affaire Marie-Claire",
+  "date": "2027-01-05",
+  "times": [
+   "18h"
+  ],
+  "version": "VF",
+  "genre": "Thriller, Judiciaire, Historique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-05-saint-joseph-mariage-au-gout-d-orange",
+  "cinema": "Cinéma Saint-Joseph (Pornic)",
+  "film": "Mariage au goût d'orange",
+  "date": "2027-01-05",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
   "kids": false
  },
  {

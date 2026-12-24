@@ -1692,4 +1692,4 @@ button.cal-lnk{background:none;border:0;padding:0;font:inherit;font-size:14px;fo
 .cal-d.in{background:color-mix(in srgb,var(--sel2) 16%,transparent);border-radius:0}
 .cal-d.on{background:var(--sel2);color:#fff}
 .cal-d.on.s{border-radius:22px 0 0 22px}.cal-d.on.e{border-radius:0 22px 22px 0}
-/* version du site */:root{--pp-v:"20261223-0650"}
+/* version du site */:root{--pp-v:"20261224-0650"}
