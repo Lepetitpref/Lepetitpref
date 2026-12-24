@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-24T06:12:58+00:00",
+ "maj": "2026-12-24T11:55:46+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 117,
-  "aff": 2881,
+  "aff": 2886,
   "ctr": 0.041,
   "pos": 12.0
  },
@@ -210,15 +210,15 @@
   {
    "d": "2026-12-23",
    "clics": 13,
-   "aff": 536,
-   "pos": 8.6
+   "aff": 541,
+   "pos": 8.8
   }
  ],
  "pages_28j": [
   {
    "page": "/evenement/2026-12-23-feu-artifice-noel-pornic/",
    "clics": 17,
-   "aff": 457,
+   "aff": 459,
    "pos": 6.6
   },
   {
@@ -290,8 +290,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 142,
-   "pos": 20.2
+   "aff": 144,
+   "pos": 20.7
   },
   {
    "page": "/cinema/asterix-le-royaume-de-nubie/",
@@ -512,8 +512,8 @@
   {
    "page": "/cinema/karma/",
    "clics": 0,
-   "aff": 2,
-   "pos": 6
+   "aff": 3,
+   "pos": 6.3
   },
   {
    "page": "/cinema/kill-bill-the-whole-bloody-affair/",
