@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-25T06:13:09+00:00",
+ "maj": "2026-12-25T11:46:53+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 119,
-  "aff": 3054,
+  "aff": 3057,
   "ctr": 0.039,
   "pos": 11.8
  },
@@ -216,8 +216,8 @@
   {
    "d": "2026-12-24",
    "clics": 2,
-   "aff": 163,
-   "pos": 7.9
+   "aff": 166,
+   "pos": 8.4
   }
  ],
  "pages_28j": [
@@ -422,8 +422,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 52,
-   "pos": 28.5
+   "aff": 53,
+   "pos": 28.1
   },
   {
    "page": "/que-faire/",
@@ -536,8 +536,8 @@
   {
    "page": "/cinema/kill-bill-the-whole-bloody-affair/",
    "clics": 0,
-   "aff": 1,
-   "pos": 6
+   "aff": 2,
+   "pos": 45.5
   },
   {
    "page": "/cinema/l-affaire-marie-claire/",
