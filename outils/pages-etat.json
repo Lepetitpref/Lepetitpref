@@ -1,19 +1,19 @@
 {
  "agenda": {
-  "e": "22392c72867c4699",
-  "j": "2026-12-25"
+  "e": "6e013d09cb02d05d",
+  "j": "2026-12-26"
  },
  "cinema": {
-  "e": "c84436c0dc953ae1",
-  "j": "2026-12-25"
+  "e": "c4220a3fe7bdf690",
+  "j": "2026-12-26"
  },
  "marees": {
-  "e": "fd573130e1677de2",
-  "j": "2026-12-25"
+  "e": "257aed8954bb590a",
+  "j": "2026-12-26"
  },
  "restaurants": {
-  "e": "2ebe4387a20cd8dc",
-  "j": "2026-12-25"
+  "e": "01b7c32aa95845ca",
+  "j": "2026-12-26"
  },
  "marches": {
   "e": "a727625d67e9dd90",
@@ -28,32 +28,32 @@
   "j": "2026-12-25"
  },
  "pornic": {
-  "e": "f3c58a4643f0b678",
-  "j": "2026-12-25"
+  "e": "ff2eb19127c7fd19",
+  "j": "2026-12-26"
  },
  "saint-brevin": {
-  "e": "be5797b79e4ac64d",
-  "j": "2026-12-25"
+  "e": "be8b48445e9b2ee4",
+  "j": "2026-12-26"
  },
  "la-bernerie": {
-  "e": "9a0f9c99da1d26fd",
-  "j": "2026-12-25"
+  "e": "5de98907170d703f",
+  "j": "2026-12-26"
  },
  "la-plaine-sur-mer": {
-  "e": "3ec35eccc82f314b",
-  "j": "2026-12-24"
+  "e": "c32135140d989e93",
+  "j": "2026-12-26"
  },
  "saint-michel-chef-chef": {
-  "e": "8ee1624a1a672542",
-  "j": "2026-12-25"
+  "e": "a115e023a5d72f58",
+  "j": "2026-12-26"
  },
  "les-moutiers": {
-  "e": "46accbaf98567f9e",
-  "j": "2026-12-25"
+  "e": "6226c4cade9fde2a",
+  "j": "2026-12-26"
  },
  "ce-week-end": {
-  "e": "fa2faffdbdd9a9d6",
-  "j": "2026-12-25"
+  "e": "42db8bb4e32d1e5b",
+  "j": "2026-12-26"
  },
  "evenement/2026-10-01-exposition-antho-photo-pornic": {
   "e": "ff7198bce35db032",
@@ -117,14 +117,6 @@
  },
  "evenement/2026-12-23-poney-sainte-marie": {
   "e": "b5270b3eb2b32779",
-  "j": "2026-12-25"
- },
- "evenement/2026-12-24-ensemble-fetes-residentiels-brevin": {
-  "e": "36507b549e816378",
-  "j": "2026-12-25"
- },
- "evenement/2026-12-24-menus-noel-casino-pornic": {
-  "e": "78acde0f1a4a1ecf",
   "j": "2026-12-25"
  },
  "evenement/2026-12-26-atelier-argile-jardin-retz-pornic": {
@@ -744,20 +736,20 @@
   "j": "2026-12-04"
  },
  "marees/la-plaine-sur-mer": {
-  "e": "e532970b2c5c6a7c",
-  "j": "2026-12-25"
+  "e": "c402059f5e26b042",
+  "j": "2026-12-26"
  },
  "marees/pornic": {
-  "e": "44da0bee49aec419",
-  "j": "2026-12-25"
+  "e": "f69d2ae43c2c3c9e",
+  "j": "2026-12-26"
  },
  "marees/la-bernerie": {
-  "e": "7005c57ef9d92a46",
-  "j": "2026-12-25"
+  "e": "0e1201a8ea2be4e7",
+  "j": "2026-12-26"
  },
  "marees/les-moutiers": {
-  "e": "25fb2e11c116a136",
-  "j": "2026-12-25"
+  "e": "42eca788896847f1",
+  "j": "2026-12-26"
  },
  "evenement/2026-12-04-petite-foret-pere-noel-prefailles": {
   "e": "21e78dee39b55ee4",
@@ -1072,20 +1064,20 @@
   "j": "2026-12-23"
  },
  "cinema/asterix-le-royaume-de-nubie": {
-  "e": "b3bac55dda6b0b68",
-  "j": "2026-12-25"
+  "e": "4e87d3e89ee3ab51",
+  "j": "2026-12-26"
  },
  "cinema/billie-a-la-croisee-des-mondes": {
-  "e": "4a0d65b44724a548",
-  "j": "2026-12-25"
+  "e": "f2b94f0097a779ce",
+  "j": "2026-12-26"
  },
  "cinema/camembert": {
   "e": "26e4dd8fbf21b205",
   "j": "2026-12-24"
  },
  "cinema/changer-l-eau-des-fleurs": {
-  "e": "a010fc89ba1d8b5a",
-  "j": "2026-12-25"
+  "e": "f53309f2c3205625",
+  "j": "2026-12-26"
  },
  "cinema/il-faut-bruler-maman": {
   "e": "78c2731c64652d73",
@@ -1100,8 +1092,8 @@
   "j": "2026-12-24"
  },
  "cinema/claude": {
-  "e": "c59d2ee9ed28ba90",
-  "j": "2026-12-25"
+  "e": "4bbc19d7eb47aca9",
+  "j": "2026-12-26"
  },
  "cinema/le-noel-d-ernest-et-celestine": {
   "e": "e638da2d729cdabf",
@@ -1112,8 +1104,8 @@
   "j": "2026-12-23"
  },
  "cinema/un-bon-petit-soldat": {
-  "e": "dbaf162234524e24",
-  "j": "2026-12-24"
+  "e": "cf8f45181aa7bd58",
+  "j": "2026-12-26"
  },
  "cinema/fais-moi-un-signe": {
   "e": "240866af3c20d779",
@@ -1128,16 +1120,16 @@
   "j": "2026-12-23"
  },
  "cinema/dune-troisieme-partie": {
-  "e": "ad97007a169f1dfa",
-  "j": "2026-12-25"
+  "e": "a2b60ee833426419",
+  "j": "2026-12-26"
  },
  "cinema/avengers-doomsday": {
-  "e": "733b77e4c51f39ea",
-  "j": "2026-12-25"
+  "e": "21e846fc3b5f1ddd",
+  "j": "2026-12-26"
  },
  "cinema/demain-je-tombe-amoureux": {
-  "e": "71b18cc5ba5fdc50",
-  "j": "2026-12-23"
+  "e": "3ffdb8db98bd0085",
+  "j": "2026-12-26"
  },
  "cinema/wild-horse-nine": {
   "e": "8a34a115afd92b83",
@@ -1164,16 +1156,16 @@
   "j": "2026-12-25"
  },
  "cinema/un-peu-avant-minuit": {
-  "e": "8920fbb73ed447f0",
-  "j": "2026-12-23"
+  "e": "144878bd3a2c2c00",
+  "j": "2026-12-26"
  },
  "cinema/le-merveilleux-hiver-de-tom-le-chat": {
   "e": "78713060786836f1",
   "j": "2026-12-13"
  },
  "cinema/les-miserables": {
-  "e": "d4b449027a1bcec3",
-  "j": "2026-12-13"
+  "e": "8ffb5dc877caa7fc",
+  "j": "2026-12-26"
  },
  "cinema/le-mystere-lucy-lost": {
   "e": "6cb38f68e4dde201",
@@ -1376,8 +1368,8 @@
   "j": "2026-12-16"
  },
  "cinema/mariage-au-gout-d-orange": {
-  "e": "57b9bd0186eec3d7",
-  "j": "2026-12-24"
+  "e": "5564cbcafb6074ff",
+  "j": "2026-12-26"
  },
  "cinema/nina-roza": {
   "e": "3b5d6c16cb06be06",
@@ -1460,8 +1452,8 @@
   "j": "2026-12-18"
  },
  "cinema/jumanji-bienvenue-dans-notre-monde": {
-  "e": "a3898c9f162f2618",
-  "j": "2026-12-25"
+  "e": "a88d49b3554cb8f1",
+  "j": "2026-12-26"
  },
  "cinema/le-chat-chapeaute": {
   "e": "36103dc47b31c997",
@@ -1910,5 +1902,41 @@
  "cinema/une-famille-de-singapour": {
   "e": "a89d4178603a1054",
   "j": "2026-12-25"
+ },
+ "evenement/2027-01-08-atelier-ecriture-moutiers": {
+  "e": "e5379352ac0365f5",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-atelier-cree-ton-dieu-chaumes": {
+  "e": "f9e19b1811a5ff8c",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-atick-pirate-canotier-brevin": {
+  "e": "1be2b47b3e22f892",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-visite-enfants-chateau-pornic": {
+  "e": "ae8102738444c22a",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-atelier-tisane-eco-domaine-pornic": {
+  "e": "926e0187d4ea08a1",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-stage-j80-club-nautique-pornic": {
+  "e": "5ca9067ccd3d8bdd",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-atick-pirate-15h-canotier-brevin": {
+  "e": "2c94348c611e3dc0",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-petit-detournement-st-pere": {
+  "e": "74e58e906971123d",
+  "j": "2026-12-26"
+ },
+ "evenement/2027-02-24-concert-nubes-plaine": {
+  "e": "9a3d39db07065032",
+  "j": "2026-12-26"
  }
 }
