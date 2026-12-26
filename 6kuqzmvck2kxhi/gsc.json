@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-26T06:12:52+00:00",
+ "maj": "2026-12-26T11:15:24+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 124,
-  "aff": 3268,
+  "aff": 3280,
   "ctr": 0.038,
-  "pos": 11.6
+  "pos": 11.8
  },
  "jours": [
   {
@@ -222,21 +222,21 @@
   {
    "d": "2026-12-25",
    "clics": 5,
-   "aff": 211,
-   "pos": 9.2
+   "aff": 223,
+   "pos": 11.5
   }
  ],
  "pages_28j": [
   {
    "page": "/evenement/2026-12-23-feu-artifice-noel-pornic/",
    "clics": 17,
-   "aff": 496,
+   "aff": 497,
    "pos": 6.6
   },
   {
    "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
    "clics": 11,
-   "aff": 105,
+   "aff": 106,
    "pos": 5.0
   },
   {
@@ -302,8 +302,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 139,
-   "pos": 21.4
+   "aff": 142,
+   "pos": 22.2
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
@@ -332,8 +332,8 @@
   {
    "page": "/que-faire/",
    "clics": 2,
-   "aff": 81,
-   "pos": 22.2
+   "aff": 82,
+   "pos": 22.3
   },
   {
    "page": "/",
@@ -440,8 +440,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 53,
-   "pos": 28.1
+   "aff": 55,
+   "pos": 30.4
   },
   {
    "page": "/cinema/15-18/",
@@ -542,8 +542,8 @@
   {
    "page": "/cinema/jupiter/",
    "clics": 0,
-   "aff": 3,
-   "pos": 8.7
+   "aff": 4,
+   "pos": 9.2
   },
   {
    "page": "/cinema/karma/",
@@ -848,6 +848,12 @@
    "pos": 61.5
   },
   {
+   "q": "cinema la breche",
+   "clics": 0,
+   "aff": 2,
+   "pos": 65
+  },
+  {
    "q": "cinema la plaine sur mer",
    "clics": 0,
    "aff": 2,
@@ -1134,6 +1140,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 75.5
+  },
+  {
+   "q": "port meleu",
+   "clics": 0,
+   "aff": 2,
+   "pos": 91
   },
   {
    "q": "prefailles",
