@@ -1,65 +1,65 @@
 {
- "maj": "2026-12-26T01:21:34.018Z",
+ "maj": "2026-12-26T05:41:53.385Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du vendredi 25 décembre 2026 à 18H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 26 décembre 2026 à 06H15 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le vendredi 25 décembre 2026 à 12H00 UTC, et évolution",
+    "t": "Situation générale le samedi 26 décembre 2026 à 00H00 UTC, et évolution",
     "l": [
-     "Flux perturbé sur les Iles britanniques et la Manche, thalweg avec front pluvieux associé l'après-midi. Anticyclone 1032 hPa sur l'Espagne et le sud de la France, s'affaissant. Nouvel anticyclone prévu 1042 hPa au nord-est des Açores ce soir."
+     "Thalweg traversant la Manche et le Golfe de Gascogne cet après-midi, puis un deuxième dimanche en journée sur la Manche. Anticyclone 1035 hPa sur la France, s'affaissant dans la journée. Nouvelle dorsale Atlantique se renforçant dans le fond du Golfe de Gascogne dans l'après-midi."
     ]
    },
    {
-    "t": "Observations le vendredi 25 décembre 2026 à 15H00 UTC",
+    "t": "Observations le samedi 26 décembre 2026 à 03H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Sud-Sud-Ouest 10 nœuds. Belle Ile : vent Ouest-Sud-Ouest 12 nœuds, très nuageux à couvert, visibilité 6 milles. Ile d'Yeu : vent Sud-Ouest 4 nœuds, mer peu agitée, très nuageux à couvert, visibilité 9 milles. Groix : vent Sud-Ouest 8 nœuds, rafales 19 nœuds, mer peu agitée, très nuageux à couvert, visibilité 5 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 8 nœuds, mer peu agitée, brouillard, visibilité 2 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour la nuit du vendredi 25 décembre au samedi 26 décembre",
-    "l": [
-     "VENT : secteur Sud 3 à 4, fraîchissant localement 4 à 5 de Penmarc'h à Belle-Ile en seconde partie de nuit.",
-     "MER : agitée, localement forte de Penmarc'h à Belle-Ile.",
-     "HOULE : Ouest 1.5 à 2 m, localement 2 à 3 m de Penmarc'h à Belle-Ile.",
-     "TEMPS : très nuageux à couvert.",
-     "VISIBILITE : bonne."
+     "Pointe de Penmarc'h : vent Sud-Sud-Ouest 17 nœuds, nuageux avec éclaircies, visibilité 8 milles. Belle Ile : vent Sud-Sud-Ouest 14 nœuds, très nuageux à couvert, visibilité 6 milles. Ile d'Yeu : vent Sud 8 nœuds. Groix : vent Sud-Ouest 14 nœuds, mer peu agitée, très nuageux à couvert, visibilité 8 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 10 nœuds, mer peu agitée, très nuageux à couvert, visibilité 8 milles."
     ]
    },
    {
     "t": "Prévisions pour la journée du samedi 26 décembre",
     "l": [
-     "VENT : Sud à Sud-Ouest 4 à 5, parfois 6 vers Penmarc'h, mais temporairement Sud à Sud-Est 3 à 4 au sud de Noirmoutier le matin, fraîchissant progressivement Ouest à Nord-Ouest 5 à 6 par l'ouest l'après-midi. Fortes rafales.",
-     "MER : agitée, localement forte de Penmarc'h à Belle-Ile, devenant agitée à forte l'après-midi.",
-     "HOULE : longue d'Ouest 1.5 à 2 m, localement 2 à 3 m de Penmarc'h à Belle-Ile.",
-     "TEMPS : quelques éclaircies, puis devenant pluvieux par l'ouest en fin d'après-midi.",
+     "VENT : Sud à Sud-Ouest 4 à 5, mais temporairement Sud à Sud-Est 3 à 4 au sud de Noirmoutier le matin, fraîchissant 5 à 6 l'après-midi, puis virant Ouest à Nord-Ouest en fin d'après-midi. Rafales.",
+     "MER : agitée, localement forte de Penmarc'h à Belle-Ile, devenant agitée à forte l'après-midi partout.",
+     "HOULE : longue d'Ouest 1.5 à 2.5 m, s'amplifiant localement 2.5 à 3 m de Penmarc'h à Belle-Ile en fin de journée.",
+     "TEMPS : très nuageux, devenant pluvieux par l'ouest en fin d'après-midi.",
      "VISIBILITE : bonne, puis devenant moyenne à mauvaise sous pluie."
     ]
    },
    {
-    "t": "Tendance pour la nuit du 26 au 27, et la journée du dimanche 27 décembre",
+    "t": "Prévisions pour la nuit du samedi 26 décembre au dimanche 27 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 5 à 6, mollissant Nord-Ouest 4 à 5 l'après-midi.",
+     "VENT : Ouest à Nord-Ouest 5 à 6, mollissant 4 à 5 sur la côte Vendéenne en milieu de nuit. Rafales.",
      "MER : agitée à forte, devenant très forte vers Penmarc'h en fin de nuit.",
-     "HOULE : longue d'Ouest 1.5 à 2.5 m, jusqu'à 3 m de Penmarc'h à Belle-Ile, s'amplifiant 3 à 4 m en journée.",
-     "TEMPS : nuageux, puis pluie ou averses en journée.",
-     "VISIBILITE : bonne, parfois moyenne sous précipitations."
+     "HOULE : longue d'Ouest 1.5 à 2.5 m, jusqu'à 3 m de Penmarc'h à Belle-Ile.",
+     "TEMPS : peu nuageux à nuageux, devenant très nuageux avec averses en deuxième partie de nuit.",
+     "VISIBILITE : bonne, parfois moyenne sous averses."
+    ]
+   },
+   {
+    "t": "Tendance pour la journée du dimanche 27 décembre",
+    "l": [
+     "VENT : Ouest à Nord-Ouest 4 à 5, parfois 6 le matin. Rafales.",
+     "MER : agitée à forte, localement très forte vers Penmarc'h.",
+     "HOULE : longue d'Ouest 1.5 à 2.5 m, jusqu'à 3 à 3.5 m vers Penmarc'h.",
+     "TEMPS : très nuageux avec averses, se raréfiant l'après-midi.",
+     "VISIBILITE : bonne, parfois moyenne à mauvaise sous averses."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le samedi 26 décembre 2026, vers 06H15 légales",
+  "prochain": "Prochain bulletin le samedi 26 décembre 2026, vers 12H30 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-26T01:21:41.963Z"
+  "lu": "2026-12-26T05:42:03.334Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-26 01:00",
+  "heure": "2026-12-26 05:30",
   "h13": 1.4,
-  "hmax": 2.2,
-  "t13": 9.3,
-  "dir": 264,
-  "eau": 12,
+  "hmax": 2.4,
+  "t13": 9.6,
+  "dir": null,
+  "eau": null,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
  }
 }
