@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-27T06:18:07+00:00",
+ "maj": "2026-12-27T11:25:59+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 136,
-  "aff": 3614,
+  "aff": 3615,
   "ctr": 0.038,
   "pos": 11.5
  },
@@ -228,8 +228,8 @@
   {
    "d": "2026-12-26",
    "clics": 12,
-   "aff": 317,
-   "pos": 8.2
+   "aff": 318,
+   "pos": 8.4
   }
  ],
  "pages_28j": [
@@ -362,8 +362,8 @@
   {
    "page": "/cinema/",
    "clics": 1,
-   "aff": 134,
-   "pos": 23.8
+   "aff": 135,
+   "pos": 24.2
   },
   {
    "page": "/cinema/avengers-doomsday/",
