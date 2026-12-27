@@ -1,19 +1,19 @@
 {
  "agenda": {
-  "e": "6e013d09cb02d05d",
-  "j": "2026-12-26"
+  "e": "6798ee2360e22a93",
+  "j": "2026-12-27"
  },
  "cinema": {
-  "e": "c4220a3fe7bdf690",
-  "j": "2026-12-26"
+  "e": "314f353b244af439",
+  "j": "2026-12-27"
  },
  "marees": {
-  "e": "257aed8954bb590a",
-  "j": "2026-12-26"
+  "e": "1ca125fae1219f78",
+  "j": "2026-12-27"
  },
  "restaurants": {
-  "e": "01b7c32aa95845ca",
-  "j": "2026-12-26"
+  "e": "e953afb0a0840c29",
+  "j": "2026-12-27"
  },
  "marches": {
   "e": "a727625d67e9dd90",
@@ -28,32 +28,32 @@
   "j": "2026-12-25"
  },
  "pornic": {
-  "e": "ff2eb19127c7fd19",
-  "j": "2026-12-26"
+  "e": "4d331b6e399a465a",
+  "j": "2026-12-27"
  },
  "saint-brevin": {
-  "e": "be8b48445e9b2ee4",
-  "j": "2026-12-26"
+  "e": "5017cb030f85b590",
+  "j": "2026-12-27"
  },
  "la-bernerie": {
-  "e": "5de98907170d703f",
-  "j": "2026-12-26"
+  "e": "3a5287d26dbbce61",
+  "j": "2026-12-27"
  },
  "la-plaine-sur-mer": {
-  "e": "c32135140d989e93",
-  "j": "2026-12-26"
+  "e": "4334d2ac39660c2d",
+  "j": "2026-12-27"
  },
  "saint-michel-chef-chef": {
-  "e": "a115e023a5d72f58",
-  "j": "2026-12-26"
+  "e": "c7c3c07a7302dca8",
+  "j": "2026-12-27"
  },
  "les-moutiers": {
-  "e": "6226c4cade9fde2a",
-  "j": "2026-12-26"
+  "e": "4fb6e144d2e78082",
+  "j": "2026-12-27"
  },
  "ce-week-end": {
-  "e": "42db8bb4e32d1e5b",
-  "j": "2026-12-26"
+  "e": "5cf5a0404c52a375",
+  "j": "2026-12-27"
  },
  "evenement/2026-10-01-exposition-antho-photo-pornic": {
   "e": "ff7198bce35db032",
@@ -119,41 +119,9 @@
   "e": "b5270b3eb2b32779",
   "j": "2026-12-25"
  },
- "evenement/2026-12-26-atelier-argile-jardin-retz-pornic": {
-  "e": "baa292e7d2d1560f",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-atelier-bougie-noel-eco-domaine-pornic": {
-  "e": "2994917af391038c",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-atelier-boule-graisse-oiseaux-eco-domaine-pornic": {
-  "e": "70ba24a7a92d43e4",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-atelier-metal-jardin-retz-pornic": {
-  "e": "f7c72eb92615e0c1",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-chalets-gourmands-st-viaud": {
-  "e": "abd120dc9969fcfa",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-atelier-neige-magique-eco-domaine-pornic": {
-  "e": "f9d326e0d80fd708",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-the-mirrors-pornic": {
-  "e": "d95ca143ac141938",
-  "j": "2026-12-23"
- },
  "evenement/2026-12-26-dj-set-barbe-bleue-pornic": {
-  "e": "377740bfc77b3e91",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-quelles-vies-poche-pornic": {
-  "e": "4bbf6cf2c7b1bce2",
-  "j": "2026-12-23"
+  "e": "8c7cc4f9de09a61a",
+  "j": "2026-12-27"
  },
  "evenement/2026-12-27-karaoke-villa-cosare-bernerie": {
   "e": "99f1bc5776400ebf",
@@ -640,8 +608,8 @@
   "j": "2026-12-25"
  },
  "evenement/2027-01-24-vide-grenier-handball-pornic": {
-  "e": "6087ae407789c7e1",
-  "j": "2026-12-25"
+  "e": "c08f52e99939a772",
+  "j": "2026-12-27"
  },
  "evenement/2027-01-28-bebes-lecteurs-st-hilaire": {
   "e": "3313ba7fb5614b56",
@@ -665,10 +633,6 @@
  },
  "evenement/2027-01-29-voeux-pornic-agglo-chaumes": {
   "e": "ce5a25c3fe887c40",
-  "j": "2026-12-04"
- },
- "evenement/2027-01-29-loto-kop-in-retz-ste-pazanne": {
-  "e": "ee63a8ac3c4d602e",
   "j": "2026-12-04"
  },
  "evenement/2027-01-29-vie-parisienne-treteaux-pornic": {
@@ -736,20 +700,20 @@
   "j": "2026-12-04"
  },
  "marees/la-plaine-sur-mer": {
-  "e": "c402059f5e26b042",
-  "j": "2026-12-26"
+  "e": "774af23bc076fa70",
+  "j": "2026-12-27"
  },
  "marees/pornic": {
-  "e": "f69d2ae43c2c3c9e",
-  "j": "2026-12-26"
+  "e": "c36b333ed35b56bd",
+  "j": "2026-12-27"
  },
  "marees/la-bernerie": {
-  "e": "0e1201a8ea2be4e7",
-  "j": "2026-12-26"
+  "e": "376d380c78ea0639",
+  "j": "2026-12-27"
  },
  "marees/les-moutiers": {
-  "e": "42eca788896847f1",
-  "j": "2026-12-26"
+  "e": "d6204bfcd49dc0ae",
+  "j": "2026-12-27"
  },
  "evenement/2026-12-04-petite-foret-pere-noel-prefailles": {
   "e": "21e78dee39b55ee4",
@@ -758,14 +722,6 @@
  "evenement/2026-12-08-atelier-modelisme-brevin": {
   "e": "3e83473dfb98814d",
   "j": "2026-12-09"
- },
- "evenement/2026-12-26-nourrissage-animaux-eco-domaine-pornic": {
-  "e": "ae645ac2cf00c94d",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-visite-45mn-chrono-pornic": {
-  "e": "b851dceae126fe24",
-  "j": "2026-12-23"
  },
  "evenement/2026-12-29-nourrissage-animaux-eco-domaine-pornic": {
   "e": "4d518bff2adb3764",
@@ -971,10 +927,6 @@
   "e": "b1699bbec47a88e4",
   "j": "2026-12-14"
  },
- "evenement/2026-12-26-atelier-suspension-noel-jardin-retz-pornic": {
-  "e": "3b2ca31a051ae2f6",
-  "j": "2026-12-23"
- },
  "evenement/2026-12-28-atelier-suspension-noel-jardin-retz-pornic": {
   "e": "248283adb55822fa",
   "j": "2026-12-11"
@@ -992,8 +944,8 @@
   "j": "2026-12-25"
  },
  "evenement/2027-01-09-voeux-maire-corsept": {
-  "e": "716ae241324a3419",
-  "j": "2026-12-18"
+  "e": "527ee891a8d925da",
+  "j": "2026-12-27"
  },
  "evenement/2027-01-30-soiree-dansante-80-90-chaumes": {
   "e": "d917d8b9a8c61f81",
@@ -1064,20 +1016,20 @@
   "j": "2026-12-23"
  },
  "cinema/asterix-le-royaume-de-nubie": {
-  "e": "4e87d3e89ee3ab51",
-  "j": "2026-12-26"
+  "e": "632f7494e57ecd87",
+  "j": "2026-12-27"
  },
  "cinema/billie-a-la-croisee-des-mondes": {
-  "e": "f2b94f0097a779ce",
-  "j": "2026-12-26"
+  "e": "bf2543ea10c5a63e",
+  "j": "2026-12-27"
  },
  "cinema/camembert": {
-  "e": "26e4dd8fbf21b205",
-  "j": "2026-12-24"
+  "e": "edbb2609e6b09186",
+  "j": "2026-12-27"
  },
  "cinema/changer-l-eau-des-fleurs": {
-  "e": "f53309f2c3205625",
-  "j": "2026-12-26"
+  "e": "4198b03aff3f6070",
+  "j": "2026-12-27"
  },
  "cinema/il-faut-bruler-maman": {
   "e": "78c2731c64652d73",
@@ -1088,8 +1040,8 @@
   "j": "2026-12-25"
  },
  "cinema/paper-tiger": {
-  "e": "8cec95e2381dd68c",
-  "j": "2026-12-24"
+  "e": "49b187f9d77e3eae",
+  "j": "2026-12-27"
  },
  "cinema/claude": {
   "e": "4bbc19d7eb47aca9",
@@ -1104,8 +1056,8 @@
   "j": "2026-12-23"
  },
  "cinema/un-bon-petit-soldat": {
-  "e": "cf8f45181aa7bd58",
-  "j": "2026-12-26"
+  "e": "4b488c5f1ec06a39",
+  "j": "2026-12-27"
  },
  "cinema/fais-moi-un-signe": {
   "e": "240866af3c20d779",
@@ -1120,16 +1072,16 @@
   "j": "2026-12-23"
  },
  "cinema/dune-troisieme-partie": {
-  "e": "a2b60ee833426419",
-  "j": "2026-12-26"
+  "e": "e7c12cc46c10467d",
+  "j": "2026-12-27"
  },
  "cinema/avengers-doomsday": {
-  "e": "21e846fc3b5f1ddd",
-  "j": "2026-12-26"
+  "e": "815ed811a7b3ac9d",
+  "j": "2026-12-27"
  },
  "cinema/demain-je-tombe-amoureux": {
-  "e": "3ffdb8db98bd0085",
-  "j": "2026-12-26"
+  "e": "96d6f983500ffb7f",
+  "j": "2026-12-27"
  },
  "cinema/wild-horse-nine": {
   "e": "8a34a115afd92b83",
@@ -1148,8 +1100,8 @@
   "j": "2026-12-24"
  },
  "cinema/dernier-coup-de-chapeau-pour-capelito": {
-  "e": "65f5acfd360a989b",
-  "j": "2026-12-25"
+  "e": "a78793ab337ddbf3",
+  "j": "2026-12-27"
  },
  "cinema/les-braves-coward": {
   "e": "deb4c60435c75266",
@@ -1160,12 +1112,12 @@
   "j": "2026-12-26"
  },
  "cinema/le-merveilleux-hiver-de-tom-le-chat": {
-  "e": "78713060786836f1",
-  "j": "2026-12-13"
+  "e": "d0a52afbba4eab8c",
+  "j": "2026-12-27"
  },
  "cinema/les-miserables": {
-  "e": "8ffb5dc877caa7fc",
-  "j": "2026-12-26"
+  "e": "db11d9b331d46905",
+  "j": "2026-12-27"
  },
  "cinema/le-mystere-lucy-lost": {
   "e": "6cb38f68e4dde201",
@@ -1308,8 +1260,8 @@
   "j": "2026-12-25"
  },
  "cinema/a-la-poursuite-de-l-affreunard": {
-  "e": "7d93e572676397c4",
-  "j": "2026-12-23"
+  "e": "5d1cd7d86c6c7962",
+  "j": "2026-12-27"
  },
  "evenement/2026-12-19-expo-fenetre-sur-le-monde-pornic": {
   "e": "63d2e2fb928a1be5",
@@ -1368,8 +1320,8 @@
   "j": "2026-12-16"
  },
  "cinema/mariage-au-gout-d-orange": {
-  "e": "5564cbcafb6074ff",
-  "j": "2026-12-26"
+  "e": "571b445beeb9215a",
+  "j": "2026-12-27"
  },
  "cinema/nina-roza": {
   "e": "3b5d6c16cb06be06",
@@ -1396,8 +1348,8 @@
   "j": "2026-12-20"
  },
  "evenement/2027-01-26-atelier-qualite-air-plaine": {
-  "e": "2b7b2d2805a81faa",
-  "j": "2026-12-17"
+  "e": "e8c08cd6e374897c",
+  "j": "2026-12-27"
  },
  "evenement/2027-02-15-cine-clic-avis-tempete-pornic": {
   "e": "63cd14f78d80f9bd",
@@ -1440,8 +1392,8 @@
   "j": "2026-12-24"
  },
  "evenement/2027-01-26-soiree-jeux-mediatheque-plaine": {
-  "e": "5096aae5a3092aa9",
-  "j": "2026-12-18"
+  "e": "31c8836ef76787fa",
+  "j": "2026-12-27"
  },
  "evenement/2027-02-06-conversation-anglais-plaine": {
   "e": "48823b456fd48a9f",
@@ -1452,8 +1404,8 @@
   "j": "2026-12-18"
  },
  "cinema/jumanji-bienvenue-dans-notre-monde": {
-  "e": "a88d49b3554cb8f1",
-  "j": "2026-12-26"
+  "e": "85311506cb432a06",
+  "j": "2026-12-27"
  },
  "cinema/le-chat-chapeaute": {
   "e": "36103dc47b31c997",
@@ -1462,14 +1414,6 @@
  "evenement/2026-12-19-jeu-vitrines-noel-prefailles": {
   "e": "401036e56a186882",
   "j": "2026-12-25"
- },
- "evenement/2026-12-26-atelier-braille-ria-pornic": {
-  "e": "ecf7ae623f183e84",
-  "j": "2026-12-23"
- },
- "evenement/2026-12-26-maquillage-artistique-ria-pornic": {
-  "e": "eb8349cc88ec47c6",
-  "j": "2026-12-23"
  },
  "evenement/2027-01-05-repair-cafe-ste-pazanne": {
   "e": "524c941c4628036b",
@@ -1552,12 +1496,12 @@
   "j": "2026-12-19"
  },
  "evenement/2027-01-26-visite-interieur-chateau-pornic": {
-  "e": "bde1cf6ae3e84eca",
-  "j": "2026-12-19"
+  "e": "b96f3a50f1c3d3d2",
+  "j": "2026-12-27"
  },
  "evenement/2027-01-26-atelier-biosources-st-pere": {
-  "e": "42191c7659a71981",
-  "j": "2026-12-19"
+  "e": "c28abe0c482ebfe8",
+  "j": "2026-12-27"
  },
  "evenement/2027-01-27-atelier-gateaux-ste-pazanne": {
   "e": "c362f7749acacc8f",
@@ -1678,10 +1622,6 @@
  "cinema/15-18": {
   "e": "80598ff41ad08dc5",
   "j": "2026-12-21"
- },
- "evenement/2026-12-26-palmarius-feu-pornic": {
-  "e": "a4db5b7ef32d41eb",
-  "j": "2026-12-23"
  },
  "evenement/2027-01-10-voeux-maire-prefailles": {
   "e": "039ead8151110e6f",
@@ -1938,5 +1878,17 @@
  "evenement/2027-02-24-concert-nubes-plaine": {
   "e": "9a3d39db07065032",
   "j": "2026-12-26"
+ },
+ "evenement/2027-02-25-heure-conte-3-5-ans-bernerie": {
+  "e": "cf37786e8110301c",
+  "j": "2026-12-27"
+ },
+ "evenement/2027-02-25-que-vois-tu-olor-pornic": {
+  "e": "30caf970ed7ceade",
+  "j": "2026-12-27"
+ },
+ "evenement/2027-02-25-visite-sombres-heures-pornic": {
+  "e": "f75c7108f45865ab",
+  "j": "2026-12-27"
  }
 }
