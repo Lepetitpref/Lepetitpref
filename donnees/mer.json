@@ -1,26 +1,26 @@
 {
- "maj": "2026-12-27T05:41:46.888Z",
+ "maj": "2026-12-27T13:39:01.218Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du dimanche 27 décembre 2026 à 06H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du dimanche 27 décembre 2026 à 12H30 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le dimanche 27 décembre 2026 à 00H00 UTC, et évolution",
+    "t": "Situation générale le dimanche 27 décembre 2026 à 06H00 UTC, et évolution",
     "l": [
      "Flux perturbé d'Ouest sur Iles britanniques, Manche et mer du Nord. Anticyclone 1040 hPa au nord-est des Açores, avec dorsale associée s'étendant sur l'Espagne et le sud de la France, évoluant peu."
     ]
    },
    {
-    "t": "Observations le dimanche 27 décembre 2026 à 03H00 UTC",
+    "t": "Observations le dimanche 27 décembre 2026 à 09H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Ouest 25 nœuds, rafales 35 nœuds. Belle Ile : vent Ouest 21 nœuds, rafales 31 nœuds. Ile d'Yeu : vent Ouest-Nord-Ouest 12 nœuds, mer peu agitée, très nuageux à couvert, visibilité 8 milles. Groix : vent Ouest 19 nœuds, rafales 31 nœuds, mer peu agitée, très nuageux à couvert, visibilité 5 milles. Pointe de Chemoulin : vent Ouest 21 nœuds, rafales 35 nœuds, mer agitée, très nuageux à couvert, visibilité 8 milles."
+     "Pointe de Penmarc'h : vent Ouest-Nord-Ouest 23 nœuds, très nuageux à couvert, visibilité 5 milles. Belle Ile : vent Ouest 16 nœuds, rafales 31 nœuds, très nuageux à couvert, visibilité 9 milles. Ile d'Yeu : vent Ouest-Nord-Ouest 10 nœuds, mer peu agitée, très nuageux à couvert. Groix : vent Ouest 21 nœuds, mer peu agitée, nuageux avec éclaircies, visibilité 5 milles. Pointe de Chemoulin : vent Ouest 12 nœuds."
     ]
    },
    {
-    "t": "Prévisions pour la journée du dimanche 27 décembre",
+    "t": "Prévisions pour l'après-midi du dimanche 27 décembre",
     "l": [
-     "VENT : Ouest à Nord-Ouest 5 à 6, mollissant progressivement Nord-Ouest 4 à 5 l'après-midi. Rafales sous averses.",
+     "VENT : mollissant Nord-Ouest 4 à 5. Rafales sous averses.",
      "MER : agitée à forte, localement très forte vers Penmarc'h.",
      "HOULE : longue d'Ouest 2 à 3 m, localement 3 à 3.5 m de Penmarc'h à Belle-Ile, s'amplifiant jusqu'à 4 m au large de Penmarc'h l'après-midi.",
      "TEMPS : très nuageux avec averses.",
@@ -38,7 +38,7 @@
     ]
    },
    {
-    "t": "Tendance pour la journée du lundi 28 décembre",
+    "t": "Prévisions pour la journée du lundi 28 décembre",
     "l": [
      "VENT : Nord-Ouest 4 à 5. Rafales sous averses.",
      "MER : agitée à forte.",
@@ -46,20 +46,30 @@
      "TEMPS : très nuageux, averses éparses l'après-midi.",
      "VISIBILITE : bonne, parfois moyenne sous averses."
     ]
+   },
+   {
+    "t": "Tendance pour la nuit du 28 au 29, et la journée du mardi 29 décembre",
+    "l": [
+     "VENT : mollissant Ouest à Nord-Ouest 3 à 4, puis revenant Ouest à Sud-Ouest dans l'après-midi, et fraîchissant localement Sud-Ouest 5 à 6 parages Penmarc'h dans l'après-midi.",
+     "MER : peu agitée à agitée, mais localement forte de Penmarc'h à Belle-Île.",
+     "HOULE : Ouest 1.5 à 2.5 m, localement jusqu'à 3 m de Penmarc'h à Belle-Ile.",
+     "TEMPS : éclaircies, puis averses en fin de nuit et en journée.",
+     "VISIBILITE : bonne, localement moyenne à mauvaise sous averses."
+    ]
    }
   ],
-  "prochain": "Prochain bulletin le dimanche 27 décembre 2026, vers 12H30 légales",
+  "prochain": "Prochain bulletin le dimanche 27 décembre 2026, vers 18H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-27T05:41:57.088Z"
+  "lu": "2026-12-27T13:39:18.827Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-27 05:30",
-  "h13": null,
-  "hmax": null,
-  "t13": null,
-  "dir": null,
-  "eau": null,
+  "heure": "2026-12-27 13:30",
+  "h13": 1.8,
+  "hmax": 3.1,
+  "t13": 7.2,
+  "dir": 262,
+  "eau": 12,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
  }
 }
