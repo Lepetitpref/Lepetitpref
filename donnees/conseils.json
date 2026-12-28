@@ -1,15 +1,42 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-28",
  "communes": {
   "prefailles": {
    "page_cr": "https://www.prefailles.fr/les-conseils-municipaux/",
    "prochain": {
-    "date": "2026-12-07",
+    "date": "2027-02-08",
     "heure": "19:00",
     "lieu": "Salle du conseil municipal, mairie, 17 Grande Rue",
     "source": "https://www.prefailles.fr/les-conseils-municipaux/"
    },
    "seances": [
+    {
+     "date": "2026-12-07",
+     "doc": "https://www.prefailles.fr/medias/2026/12/PV-du-CM-du-07.12.2026.pdf",
+     "type": "procès-verbal",
+     "decisions": [
+      {
+       "t": "Modification n° 6 du plan local d'urbanisme (emplacement réservé pour un équipement public, limites de zones au nord du bourg et dans la zone d'activités) : le dossier est consultable en mairie et sur le site de la commune du 17 décembre 2026 au 21 janvier 2027, avec un registre pour les observations.",
+       "vote": "12 pour, 3 contre"
+      },
+      {
+       "t": "Budget : décision modificative n° 2 de 60 500 €, dont 15 000 € de débroussaillage des parcelles communales et une subvention de 85 000 € de l'État pour la maison de santé, qui réduit l'emprunt prévu.",
+       "vote": "unanimité (15 pour)"
+      },
+      {
+       "t": "Subventions complémentaires 2026 : 800 € à la Pétanque préfaillaise pour un tournoi national et 3 000 € au Club de voile de Préfailles pour un moteur de bateau.",
+       "vote": "unanimité (15 pour)"
+      },
+      {
+       "t": "Achat de cinq parcelles naturelles (près de 1,6 ha au total, Les Pinettes, route de la Pointe Saint-Gildas, chemin des Fougères, Le Pré Hétas) pour 23 662,50 €, afin de préserver le secteur de la Prée et de Port-aux-Ânes.",
+       "vote": "unanimité (15 pour)"
+      },
+      {
+       "t": "Avant le vote du budget 2027, le maire peut engager jusqu'à 345 914 € d'investissements, dont 125 000 € de voirie et réseaux, 35 000 € pour la maison de santé et 20 000 € pour la réserve naturelle.",
+       "vote": "unanimité (15 pour)"
+      }
+     ]
+    },
     {
      "date": "2026-11-09",
      "doc": "https://www.prefailles.fr/medias/2026/11/Liste-DCM-2026-11-09.pdf",
@@ -48,33 +75,6 @@
       },
       {
        "t": "Adhésion au service « Conseil en énergie partagée » de Territoire d'énergie Loire-Atlantique, pour mieux maîtriser les consommations d'énergie de la commune (2 588 € par an).",
-       "vote": "unanimité (15 pour)"
-      }
-     ]
-    },
-    {
-     "date": "2026-06-15",
-     "doc": "https://www.prefailles.fr/medias/2026/06/PDFsam_merge.pdf",
-     "type": "procès-verbal",
-     "decisions": [
-      {
-       "t": "Orientations budgétaires 2027-2032 : le conseil en a pris acte.",
-       "vote": "14 pour, 1 contre"
-      },
-      {
-       "t": "Création de sept commissions extra-municipales : urbanisme et environnement, culture et animations, voile, transition énergétique, développement économique, touristique et sportif.",
-       "vote": "15 pour (commission voile : 14 pour, 1 contre)"
-      },
-      {
-       "t": "Service commun « Conseiller numérique » avec Pornic Agglo : une permanence par semaine pour aider les habitants avec leur téléphone, leur ordinateur et leurs démarches.",
-       "vote": "unanimité (15 pour)"
-      },
-      {
-       "t": "Reprise par la commune des concessions en état d'abandon au cimetière.",
-       "vote": "unanimité (15 pour)"
-      },
-      {
-       "t": "Adoption du règlement intérieur du conseil municipal.",
        "vote": "unanimité (15 pour)"
       }
      ]
@@ -182,13 +182,39 @@
   },
   "bernerie": {
    "page_cr": "https://mairie-labernerie.fr/votre-mairie/conseil-municipal/conseils-municipaux/",
-   "prochain": {
-    "date": "2026-12-11",
-    "heure": "19:00",
-    "lieu": "",
-    "source": "https://mairie-labernerie.fr/evenement/conseil-municipal-n7/"
-   },
+   "prochain": null,
    "seances": [
+    {
+     "date": "2026-12-11",
+     "doc": "https://mairie-labernerie.fr/telecharger/308/cm-n7-11-decembre/244496/liste-deliberations-approuvees_11dec.pdf",
+     "type": "liste des délibérations",
+     "decisions": [
+      {
+       "t": "Taux d'imposition et tarifs municipaux 2027.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Subventions 2027 aux associations.",
+       "vote": "unanimité, sauf pour l'USEP : 1 voix contre"
+      },
+      {
+       "t": "Négociations avec le diocèse de Nantes pour louer le presbytère et y installer temporairement les Restos du Cœur, un logement d'urgence et des logements pour les saisonniers.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Modification n° 2 du plan local d'urbanisme : modalités de la concertation définies.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Candidature au Pavillon bleu 2027, adhésion au réseau « Villes amies des aînés » et création d'un dispositif « Argent de poche » pour les jeunes de la commune.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Motion pour le maintien d'une direction propre, indépendante et autonome de l'Hôpital intercommunal du Pays de Retz.",
+       "vote": "unanimité"
+      }
+     ]
+    },
     {
      "date": "2026-09-17",
      "doc": "https://mairie-labernerie.fr/telecharger/298/cm-n6-17-septembre/243825/pv_17-09-2026.pdf",
@@ -246,41 +272,44 @@
        "vote": "21 pour, 6 contre"
       }
      ]
-    },
-    {
-     "date": "2026-05-11",
-     "doc": "https://mairie-labernerie.fr/telecharger/293/cm-n4-11-mai/242497/liste-des-deliberations-cm-du-11-mai-2026.pdf",
-     "type": "liste des délibérations",
-     "decisions": [
-      {
-       "t": "Compte financier unique 2025 (comptes de l'année écoulée).",
-       "vote": "23 pour, 2 abstentions"
-      },
-      {
-       "t": "Subventions à des associations, dont la Fédération des associations berneriennes et les Amis de l'orgue.",
-       "vote": "26 pour"
-      },
-      {
-       "t": "Convention avec Pornic pour le poste de coordinateur des sauveteurs SNSM.",
-       "vote": "26 pour"
-      },
-      {
-       "t": "Convention de logement des saisonniers avec Pornic Agglo.",
-       "vote": "26 pour"
-      }
-     ]
     }
    ]
   },
   "brevin": {
    "page_cr": "https://www.saint-brevin.fr/categorie-documents/deliberations-du-conseil-municipal/",
-   "prochain": {
-    "date": "2026-12-14",
-    "heure": "19:30",
-    "lieu": "Mairie, 1 place de l'Hôtel de ville",
-    "source": "https://www.saint-brevin.fr/agenda/conseil-municipal/"
-   },
+   "prochain": null,
    "seances": [
+    {
+     "date": "2026-12-14",
+     "doc": "https://www.saint-brevin.fr/medias/2026/12/liste_deliberations_CM_14.12.2026.pdf",
+     "type": "liste des délibérations",
+     "decisions": [
+      {
+       "t": "Taux d'imposition 2027.",
+       "vote": "26 pour, 7 contre"
+      },
+      {
+       "t": "Instauration de la taxe sur les logements vacants.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Tarifs 2027 : redevances communales, campings de Mindin et de la Dune de Jade, cinéma Cinéjade, concessions de plage et Pointeau (unanimité) ; marchés alimentaires (26 pour, 7 contre).",
+       "vote": ""
+      },
+      {
+       "t": "Attribution de la concession de service pour la gestion des marchés forains.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Demandes de subventions de l'État pour refaire les sols de six classes de l'école François Dallet et la toiture de la salle polyvalente du complexe sportif.",
+       "vote": "unanimité"
+      },
+      {
+       "t": "Soutien à la motion du conseil de surveillance de l'Hôpital intercommunal du Pays de Retz du 13 octobre 2026.",
+       "vote": "unanimité"
+      }
+     ]
+    },
     {
      "date": "2026-11-02",
      "doc": "https://www.saint-brevin.fr/medias/2026/11/liste_deliberations_CM_02.11.2026.pdf",
@@ -336,37 +365,6 @@
       {
        "t": "Étude du littoral de la commune (modèle hydro-sédimentaire et propositions d'aménagements de protection) : modification du marché.",
        "vote": "unanimité"
-      }
-     ]
-    },
-    {
-     "date": "2026-06-29",
-     "doc": "https://www.saint-brevin.fr/medias/2026/06/liste_deliberations_CM_29.06.2026.pdf",
-     "type": "liste des délibérations",
-     "decisions": [
-      {
-       "t": "Budget supplémentaire 2026 (budget principal et budgets annexes).",
-       "vote": "unanimité"
-      },
-      {
-       "t": "Compte financier unique 2025 (budget principal et budgets annexes).",
-       "vote": "adoption"
-      },
-      {
-       "t": "Nouvelle concession de service pour la gestion des marchés alimentaires.",
-       "vote": "unanimité"
-      },
-      {
-       "t": "Attribution de l'étude historique et du diagnostic environnemental de l'ancienne décharge littorale.",
-       "vote": "unanimité"
-      },
-      {
-       "t": "Subvention exceptionnelle à l'association Les Aitos Brévinois.",
-       "vote": "unanimité"
-      },
-      {
-       "t": "Rapports 2025 des délégataires du cinéma Cinéjade, des marchés, du casino, des campings et des lots de plage présentés au conseil.",
-       "vote": "dont acte"
       }
      ]
     }

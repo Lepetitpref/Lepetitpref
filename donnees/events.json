@@ -449,38 +449,6 @@
   "url": "https://en.pornic.com/getting-to-know-and-working-with-horses-pornic.html"
  },
  {
-  "id": "2026-12-24-ensemble-fetes-residentiels-brevin",
-  "title": "Ensemble pour les fêtes : Noël aux Résidentiels",
-  "date": "2026-12-24",
-  "end": "2026-12-25",
-  "time": "",
-  "place": "Résidence seniors Les Résidentiels",
-  "town": "Saint-Brevin-les-Pins",
-  "type": "fete",
-  "category": "Repas de fête",
-  "org": "Les Résidentiels de Saint-Brevin-les-Pins",
-  "desc": "La résidence seniors ouvre ses portes pour Noël : déjeuner festif, dîner de réveillon ou séjour de 2 jours et 1 nuit, avec animations ; places limitées, sur réservation au 02 40 21 21 65.",
-  "url": "https://www.saint-brevin.com/ensemble-pour-les-fetes.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-24-menus-noel-casino-pornic",
-  "title": "Menus de Noël au restaurant du Casino de Pornic",
-  "date": "2026-12-24",
-  "end": "2026-12-25",
-  "time": "",
-  "place": "Casino Partouche, 30 rue du Canal",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "Repas de Noël",
-  "org": "Casino Partouche de Pornic",
-  "desc": "Réveillon de Noël et repas de Noël du midi au restaurant du casino, menu à 50 € ; sur réservation.",
-  "url": "https://casino-pornic.partouche.com/agenda/13328/menus-de-noel-24--25---restaurant",
-  "free": false,
-  "kids": false
- },
- {
   "id": "2026-12-26-atelier-argile-jardin-retz-pornic",
   "title": "Atelier enfants : l'argile (4-11 ans)",
   "date": "2026-12-26",
@@ -7753,5 +7721,20 @@
   "free": false,
   "kids": true,
   "ageMin": 7
+ },
+ {
+  "id": "2027-03-27-stand-up-prefailles",
+  "title": "Stand-up du Préfailles Comedy Club : édition spéciale",
+  "date": "2027-03-27",
+  "time": "19h et 21h",
+  "place": "Espace Culturel, 8 rue du Docteur Guépin",
+  "town": "Préfailles",
+  "type": "spectacle",
+  "category": "Humour",
+  "org": "Préfailles Comedy Club",
+  "desc": "Soirée stand-up du Préfailles Comedy Club, exceptionnellement à l'Espace culturel pour une édition spéciale avec un grand plateau d'humoristes ; deux séances au choix (19h–20h20 ou 21h–22h20), entrée sur réservation, artistes annoncés sur l'affiche du mois.",
+  "url": "https://www.pornic.com/soiree-stand-up-avec-le-prefailles-comedy-club-a-la-rhumerie-o-22.html",
+  "free": false,
+  "kids": false
  }
 ]
