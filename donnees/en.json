@@ -1,5 +1,7 @@
 {
  "exact": {
+  "Une autre ville": "Another town",
+  "Où": "Where",
   "Pas encore de note. Vous y êtes allé ?": "No rating yet. Have you been?",
   "Laisser un commentaire": "Leave a comment",
   "Donner une note sur 5": "Rate out of 5",
@@ -1441,6 +1443,22 @@
   "Partager cette séance": "Share this screening"
  },
  "rules": [
+  [
+   "^(?:À|Aux|Au) (.+) \\((\\d+)\\)$",
+   "$1 ($2)"
+  ],
+  [
+   "^Aux (Moutiers)$",
+   "Les $1"
+  ],
+  [
+   "^(\\d+) (adresses?|restaurants?|bars?|marchés?) (?:à|aux|au) (.+)\\. Horaires indicatifs, appelez avant\\.$",
+   "$1 $2 in $3. Opening hours are a guide only: call ahead."
+  ],
+  [
+   "^Activités : (\\d+) lieux?, (?:à|aux|au) (.+)$",
+   "Activities: $1 places in $2"
+  ],
   [
    "^(\\d) sur 5$",
    "$1 out of 5"
