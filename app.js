@@ -239,8 +239,9 @@ const photoTh=a=>{const p=photoOf(a);return p?`<img class="lphoto${p.logo?" logo
 /* Notes des visiteurs : un vote par téléphone et par lieu (localStorage pp-notes), envoyé au compteur (clé note-<fiche>, 5 choix ;
    un changement ajoute l'ancienne note à notex-<fiche>) ; moyenne recalculée chaque matin par outils/notes.js → donnees/notes.json */
 const NOTE_OK=a=>!!a&&a.cat!=="marche";
-const noteOf=a=>{const v=a&&(S.notes||{})[ppSlug(a.n)];if(!Array.isArray(v))return null;const n=v.reduce((s,x)=>s+(x>0?x:0),0);return n?{avg:v.reduce((s,x,i)=>s+(x>0?x:0)*(i+1),0)/n,n}:null;};
-const myNotes=()=>{try{return JSON.parse(localStorage.getItem("pp-notes")||"{}")||{};}catch(e){return {};}};
+/* votre propre vote compte tout de suite chez vous, tant que le relevé ne l'a pas encore pris (case vide pour cette note) */
+const noteOf=a=>{if(!a)return null;const k=ppSlug(a.n),m=+myNotes()[k]||0;let v=(S.notes||{})[k];v=Array.isArray(v)?v.slice(0,5):m?[0,0,0,0,0]:null;if(!v)return null;if(m&&!(v[m-1]>0))v[m-1]=1;const n=v.reduce((s,x)=>s+(x>0?x:0),0);return n?{avg:v.reduce((s,x,i)=>s+(x>0?x:0)*(i+1),0)/n,n}:null;};
+let MYN=null;const myNotes=()=>MYN||(MYN=(()=>{try{return JSON.parse(localStorage.getItem("pp-notes")||"{}")||{};}catch(e){return {};}})());
 const noteFmt=x=>x.toFixed(1).replace(".",",");
 const noteSum=a=>{const r=NOTE_OK(a)&&noteOf(a);return r?`<span class="nt-sum"><span class="st" aria-hidden="true">★</span>${noteFmt(r.avg)} <small>(${r.n} avis)</small></span>`:"";};
 const noteRank=(p,q)=>{const a=noteOf(p),b=noteOf(q);return (b?b.avg:0)-(a?a.avg:0)||(b?b.n:0)-(a?a.n:0);};
@@ -2284,7 +2285,7 @@ const ACT={
   trmap:(v,el)=>trMap(el),
   calopen:()=>openCal(),dpday:v=>{const [c,d]=v.split("|");if(CHG[c])CHG[c](d);render();},
   mcadre:v=>{S.mCadre=S.mCadre===v?null:v;render();},mtop:()=>{S.mTop=!S.mTop;render();},atop:()=>{S.aTop=!S.aTop;render();},
-  note:v=>{const [k,x]=String(v).split("|"),i=+x;if(!/^[a-z0-9-]{1,48}$/.test(k)||!(i>=1&&i<=5))return;const M=myNotes(),old=+M[k]||0;if(old===i)return;M[k]=i;try{localStorage.setItem("pp-notes",JSON.stringify(M));}catch(e){}
+  note:v=>{const [k,x]=String(v).split("|"),i=+x;if(!/^[a-z0-9-]{1,48}$/.test(k)||!(i>=1&&i<=5))return;const M=myNotes(),old=+M[k]||0;if(old===i)return;M[k]=i;MYN=M;try{localStorage.setItem("pp-notes",JSON.stringify(M));}catch(e){}
     if(/(^|\.)lepetitpref\.fr$/.test(location.hostname)){const go=(c,j)=>{try{fetch(`https://compteur.square-brook-9d65.workers.dev/hit?n=5&i=${j}&k=quiz-pp-${c}-${k}`,{method:"POST",cache:"no-store",keepalive:true}).catch(()=>{});}catch(e){}};go("note",i-1);if(old)go("notex",old-1);}ppHit2("act-note");
     const a=ACTS.find(y=>ppSlug(y.n)===k);document.querySelectorAll(`.nt-box[data-nt="${k}"]`).forEach(b=>{b.outerHTML=noteBox(a);});},mmom:v=>{S.mMom=!v||S.mMom===v?null:v;if(S.mMom)S.openToday=false;render();},mgall:()=>{S.mgFew=!S.mgFew;render();},mfish:v=>{S.mWhere=v;sset("pp-mwhere",v);S.mk="poisson";S.mkSec="produits";render();requestAnimationFrame(()=>scrollUnder(document.getElementById("acsel")));},
   where20:()=>{S.where="20";sset("cf-where","20");render();},

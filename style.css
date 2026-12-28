@@ -1710,4 +1710,4 @@ button.cal-lnk{background:none;border:0;padding:0;font:inherit;font-size:14px;fo
 .nt-com{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;color:var(--accent)}
 :root[data-theme=dark] .nt-stars button:not(.on){color:#555}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .nt-stars button:not(.on){color:#555}}
-/* version du site */:root{--pp-v:"20261228-2218"}
+/* version du site */:root{--pp-v:"20261228-2223"}
