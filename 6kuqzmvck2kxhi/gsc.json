@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-28T06:12:49+00:00",
+ "maj": "2026-12-28T13:40:27+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 147,
-  "aff": 4025,
-  "ctr": 0.037,
+  "aff": 4037,
+  "ctr": 0.036,
   "pos": 11.3
  },
  "jours": [
@@ -234,8 +234,8 @@
   {
    "d": "2026-12-27",
    "clics": 11,
-   "aff": 400,
-   "pos": 9.6
+   "aff": 406,
+   "pos": 9.7
   }
  ],
  "pages_28j": [
@@ -254,7 +254,7 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 10,
-   "aff": 137,
+   "aff": 138,
    "pos": 4.8
   },
   {
@@ -284,8 +284,8 @@
   {
    "page": "/agenda/",
    "clics": 4,
-   "aff": 96,
-   "pos": 13.9
+   "aff": 97,
+   "pos": 13.8
   },
   {
    "page": "/cinema/dune-troisieme-partie/",
@@ -302,7 +302,7 @@
   {
    "page": "/evenement/2026-12-27-parade-lanternes-pornic/",
    "clics": 4,
-   "aff": 186,
+   "aff": 187,
    "pos": 7.0
   },
   {
@@ -326,8 +326,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 142,
-   "pos": 23.8
+   "aff": 144,
+   "pos": 23.5
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
@@ -386,8 +386,8 @@
   {
    "page": "/que-faire/",
    "clics": 2,
-   "aff": 92,
-   "pos": 23.3
+   "aff": 93,
+   "pos": 23.0
   },
   {
    "page": "/",
@@ -398,7 +398,7 @@
   {
    "page": "/cinema/avengers-doomsday/",
    "clics": 1,
-   "aff": 56,
+   "aff": 57,
    "pos": 8.8
   },
   {
@@ -596,8 +596,8 @@
   {
    "page": "/cinema/jumanji-bienvenue-dans-notre-monde/",
    "clics": 0,
-   "aff": 61,
-   "pos": 7.8
+   "aff": 63,
+   "pos": 7.7
   },
   {
    "page": "/cinema/jupiter/",
