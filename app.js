@@ -830,8 +830,8 @@ function mGrid(base,od){const cur=MSECT.includes(S.mk)?null:S.mk,sec=cur?(MSECT.
 `;}
 function vManger(){const t=today(),od0=S.openDay||t,mom=["tous","tables","bar"].includes(S.mk)||S.mk.startsWith("t:")?S.mMom:null,od=mom&&mom[0]==="d"?addDays(t,1):od0,momL=mom?(MMOM.find(x=>x[0]===mom)||[])[1]:"";
   /* Manger : Préfailles par défaut (réglage propre, clé pp-mwhere), indépendant de la distance globale */
-  const all=ACTS.filter(a=>(a.cat==="saveurs"||a.cat==="marche")&&fitsWhere(a.dist??TOWN_KM[a.town],a.town,S.mWhere));
-  const nTop=all.filter(a=>noteOf(a)&&(S.mk==="tous"||mkOK(a))).length;if(!nTop)S.mTop=false;
+  const all=ACTS.filter(a=>(a.cat==="saveurs"||a.cat==="marche")&&(S.mTop&&noteOf(a)||fitsWhere(a.dist??TOWN_KM[a.town],a.town,S.mWhere)));
+  const nTop=ACTS.filter(a=>(a.cat==="saveurs"||a.cat==="marche")&&noteOf(a)&&(S.mk==="tous"||mkOK(a))).length;if(!nTop)S.mTop=false;
   const base=all.filter(a=>(!S.openToday||openOn(a,od))&&(!S.mCadre||(a.cadre||[]).includes(S.mCadre))&&(!S.mTop||noteOf(a)));
   const CADRES=[["vue","Vue sur la mer"],["plage","Sur la plage"],["terrasse","Terrasse"]].map(([k,l])=>[k,l,all.filter(a=>(a.cadre||[]).includes(k)&&(S.mk==="tous"||mkOK(a))&&(!S.openToday||openOn(a,od))).length]).filter(x=>x[2]);
   const ork=a=>{const o=openOn(a,od);return o?0:o===null?1:2;};
@@ -875,8 +875,8 @@ function actGrid(base,od){const n=k=>base.filter(a=>inCat(a,k)).length,o=k=>base
   return `<div class="acgrid" role="group" aria-label="Types d'activités">${ks.map(k=>{const x=o(k);return tile(k,ACLBL[k]||CATS[k],`${n(k)} lieu${n(k)>1?"x":""}`,x?`${x} ouvert${x>1?"s":""}`:"");}).join("")}${na?tile("assos","Associations",`${na} associations`,""):""}</div>`;}
 function vActs(){const t=today(),od=S.openDay||t;
   /* Activités : distance propre, 20 km par défaut (clé pp-awhere) */
-  const pre=ACTIV().filter(a=>actOK(a)&&fitsWhere(a.dist,a.town,S.aWhere)&&(!S.free||/Gratuit/.test(a.price||"")));
-  const nTop=pre.filter(a=>noteOf(a)).length;if(!nTop)S.aTop=false;
+  const pre=ACTIV().filter(a=>actOK(a)&&(S.aTop&&noteOf(a)||fitsWhere(a.dist,a.town,S.aWhere))&&(!S.free||/Gratuit/.test(a.price||"")));
+  const nTop=ACTIV().filter(a=>actOK(a)&&noteOf(a)).length;if(!nTop)S.aTop=false;
   const base=pre.filter(a=>(!S.rain||a.rain)&&(!S.openToday||openOn(a,od))&&(!S.aTop||noteOf(a)));
   if(S.cat==="enfants")S.cat="sortie";const list=base.filter(a=>S.cat==="tous"||inCat(a,S.cat)).sort((p,q)=>(S.aTop?noteRank(p,q):0)||(p.dist??99)-(q.dist??99));
   const nOpen=pre.filter(a=>(!S.rain||a.rain)&&openOn(a,od)).length,nRain=pre.filter(a=>a.rain&&(!S.openToday||openOn(a,od))).length;
