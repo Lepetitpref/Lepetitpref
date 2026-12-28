@@ -1,5 +1,14 @@
 {
  "exact": {
+  "Pas encore de note. Vous y êtes allé ?": "No rating yet. Have you been?",
+  "Laisser un commentaire": "Leave a comment",
+  "Donner une note sur 5": "Rate out of 5",
+  "Note des visiteurs du Petit Préf": "Le Petit Préf visitors' rating",
+  "Et vous, vous avez aimé ?": "Did you like it?",
+  "Votre note": "Your rating",
+  "Les mieux notés": "Best rated",
+  "Restos les mieux notés par les visiteurs": "Best-rated restaurants (visitors' ratings)",
+  "Activités les mieux notées par les visiteurs": "Best-rated activities (visitors' ratings)",
   "Le Petit Préf": "Le Petit Préf",
   "Menu": "Menu",
   "Accueil": "Home",
@@ -1432,6 +1441,46 @@
   "Partager cette séance": "Share this screening"
  },
  "rules": [
+  [
+   "^(\\d) sur 5$",
+   "$1 out of 5"
+  ],
+  [
+   "^\\((\\d+) avis\\)$",
+   "($1 reviews)"
+  ],
+  [
+   "^/ 5 · (\\d+) avis$",
+   "/ 5 · $1 reviews"
+  ],
+  [
+   "^Merci ! Votre note : (\\d)/5\\. Elle compte dans la moyenne dès demain matin ; vous pouvez la changer\\.$",
+   "Thank you! Your rating: $1/5. It counts in the average from tomorrow morning; you can change it."
+  ],
+  [
+   "^Les mieux notés (\\d+)$",
+   "Best rated $1"
+  ],
+  [
+   "^Activités : (\\d+) lieux?, les mieux notés par les visiteurs d'abord$",
+   "Activities: $1 places, best rated by visitors first"
+  ],
+  [
+   "^(\\d+) adresses? notées? par les visiteurs, les mieux notées d'abord\\. Horaires indicatifs, appelez avant\\.$",
+   "$1 places rated by visitors, best rated first. Opening hours are a guide only: call ahead."
+  ],
+  [
+   "^(\\d+) restaurants? et crêperies? notés? par les visiteurs, les mieux notés d'abord\\. Horaires indicatifs, appelez avant\\.$",
+   "$1 restaurants and crêperies rated by visitors, best rated first. Opening hours are a guide only: call ahead."
+  ],
+  [
+   "^(\\d+) restaurants? notés? par les visiteurs, les mieux notés d'abord\\. Horaires indicatifs, appelez avant\\.$",
+   "$1 restaurants rated by visitors, best rated first. Opening hours are a guide only: call ahead."
+  ],
+  [
+   "^(\\d+) bars? notés? par les visiteurs, les mieux notés d'abord\\. Horaires indicatifs, appelez avant\\.$",
+   "$1 bars rated by visitors, best rated first. Opening hours are a guide only: call ahead."
+  ],
   [
    "^Fermé le ([A-Za-zéû]+) · rouvre (.+)$",
    "Closed on $1 · reopens $2"

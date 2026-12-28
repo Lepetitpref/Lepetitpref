@@ -68,6 +68,9 @@ Sources : API Geotrek du Département (fiches de l'office de tourisme : https://
 ## Version anglaise des contenus
 Après avoir mis à jour les événements, les lieux, les associations et le cinéma : `python3 outils/traduire.py manque /tmp/a-traduire.json` liste les textes nouveaux. Traduis-les toi-même en anglais britannique (règles en tête de `outils/traduire.py` : garder les noms propres, les heures « 20h30 », les prix en « €8 » ; « vide-grenier » → « car boot sale », « pêche à pied » → « shore fishing »…), écris un objet {"texte français": "English"} et ajoute-le avec `python3 outils/traduire.py ajouter <fichier>` (il écrit `donnees/en-data.json`). Une traduction manquante n'est pas grave : le texte reste en français.
 
+## 4 quater. Notes des visiteurs (chaque matin)
+`node outils/notes.js` relit le compteur (votes « note-<fiche> » moins « notex-<fiche> ») et réécrit `donnees/notes.json` s'il y a du nouveau. Ne touchez pas à la clé `_avis` (commentaires relus par l'éditeur, ajoutés à la main).
+
 ## 4 ter. Pages pour les moteurs de recherche (chaque matin)
 Après les données et les lieux : `node outils/pages.js` régénère les pages statiques `agenda/`, `cinema/`, `marees/`, `restaurants/`, `marches/`, `plages/`, `que-faire/`, `ce-week-end/` et `sitemap.xml` à partir des mêmes données. Il fait aussi une page par commune (`pornic/`, `saint-brevin/`, `la-bernerie/`, `la-plaine-sur-mer/`, `saint-michel-chef-chef/`, `les-moutiers/`). Ajoute-les au commit (`git add agenda cinema marees restaurants marches plages que-faire ce-week-end pornic saint-brevin la-bernerie la-plaine-sur-mer saint-michel-chef-chef les-moutiers sitemap.xml outils/pages-etat.json`). Elles ne changent rien à l'app.
 

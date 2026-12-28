@@ -232,18 +232,29 @@ function statusOf0(a,d){const o=openOn(a,d);
   return["Horaires à vérifier","chk"];}
 const photoOf=a=>{const p=(S.photos||{})[a.n];return p&&(/^https:\/\/admin-rando\.loire-atlantique\.fr\/media\/[\w\/.-]+$/.test(p.u)||/^images\/logos\/[\w.-]+\.png$/.test(p.u))?p:null;};
 const photoTh=a=>{const p=photoOf(a);return p?`<img class="lphoto${p.logo?" logo":""}" src="${esc(p.u)}" alt="" loading="lazy" decoding="async" width="56" height="56" onerror="this.remove()">`:"";};
+/* Notes des visiteurs : un vote par téléphone et par lieu (localStorage pp-notes), envoyé au compteur (clé note-<fiche>, 5 choix ;
+   un changement ajoute l'ancienne note à notex-<fiche>) ; moyenne recalculée chaque matin par outils/notes.js → donnees/notes.json */
+const NOTE_OK=a=>!!a&&a.cat!=="marche";
+const noteOf=a=>{const v=a&&(S.notes||{})[ppSlug(a.n)];if(!Array.isArray(v))return null;const n=v.reduce((s,x)=>s+(x>0?x:0),0);return n?{avg:v.reduce((s,x,i)=>s+(x>0?x:0)*(i+1),0)/n,n}:null;};
+const myNotes=()=>{try{return JSON.parse(localStorage.getItem("pp-notes")||"{}")||{};}catch(e){return {};}};
+const noteFmt=x=>x.toFixed(1).replace(".",",");
+const noteSum=a=>{const r=NOTE_OK(a)&&noteOf(a);return r?`<span class="nt-sum"><span class="st" aria-hidden="true">★</span>${noteFmt(r.avg)} <small>(${r.n} avis)</small></span>`:"";};
+const noteRank=(p,q)=>{const a=noteOf(p),b=noteOf(q);return (b?b.avg:0)-(a?a.avg:0)||(b?b.n:0)-(a?a.n:0);};
+function noteBox(a){if(!NOTE_OK(a))return "";const k=ppSlug(a.n),r=noteOf(a),m=+myNotes()[k]||0;
+  return `<div class="nt-box" data-nt="${k}">${r?`<div class="t">Note des visiteurs du Petit Préf</div><div class="avg"><b><span class="st" aria-hidden="true">★</span> ${noteFmt(r.avg)}</b> / 5 · ${r.n} avis</div>`:""}<div class="t">${m?"Votre note":r?"Et vous, vous avez aimé ?":"Pas encore de note. Vous y êtes allé ?"}</div><div class="nt-stars" role="group" aria-label="Donner une note sur 5">${[1,2,3,4,5].map(i=>`<button type="button" class="${i<=m?"on":""}" data-act="note" data-v="${k}|${i}" aria-label="${i} sur 5" aria-pressed="${m===i}">★</button>`).join("")}</div>${m?`<div class="mine">Merci ! Votre note : ${m}/5. Elle compte dans la moyenne dès demain matin ; vous pouvez la changer.</div>`:""}${(()=>{const L=(((S.notes||{})._avis||{})[k]||[]).filter(x=>x&&typeof x.t==="string").slice(0,5);return L.length?`<ul class="nt-avis">${L.map(x=>`<li><span lang="fr">« ${esc(x.t)} »</span>${/^\d{4}-\d{2}$/.test(x.m||"")?` <small>${esc(new Date(x.m+"-15").toLocaleDateString(LANG==="en"?"en-GB":"fr-FR",{month:"long",year:"numeric"}))}</small>`:""}</li>`).join("")}</ul>`:"";})()}<a class="nt-com" href="mailto:contact@lepetitpref.fr?subject=${encodeURIComponent("Avis : "+a.n)}&body=${encodeURIComponent("Mon commentaire (publié sans mon nom, après relecture) :\n\n")}" data-nt-com="1">${ic("info","i-s")} Laisser un commentaire</a></div>`;}
 function placeMore(a){const sh=`${a.n} (${a.town})${a.tel?" · "+a.tel:""}`;
   const ph=photoOf(a);
   return `${ph?`<figure class="lph${ph.logo?" logo":""}"><img src="${esc(ph.u)}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>${ph.a&&!/^DR$/i.test(ph.a)?`© <span lang="fr">${esc(ph.a)}</span> · `:""}<span>Photo office de tourisme</span></figcaption></figure>`:""}${a.d?`<p lang="fr">${esc(a.d)}</p>`:""}${a.price||a.season?`<span class="row-meta" lang="fr">${[a.price,a.season].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join(" · ")}</span>`:""}
-   ${telCall(a.tel)}<span class="row-links">${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">Site ↗</a>`:""}<a href="${esc(mapsUrl(a))}" target="_blank" rel="noopener">Itinéraire ↗</a><button type="button" data-share="${esc(sh)}" data-url="${esc(a.url||mapsUrl(a))}">Partager</button></span>`;}
+   ${noteBox(a)}${telCall(a.tel)}<span class="row-links">${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">Site ↗</a>`:""}<a href="${esc(mapsUrl(a))}" target="_blank" rel="noopener">Itinéraire ↗</a><button type="button" data-share="${esc(sh)}" data-url="${esc(a.url||mapsUrl(a))}">Partager</button></span>`;}
 const MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 function schedTxt(a){if(!a.open||!a.open.length)return "";const per=r=>r.from==="01-01"&&r.to==="12-31"?"":(()=>{const[m1,d1]=r.from.split("-").map(Number),[m2,d2]=r.to.split("-").map(Number);const md=(m,d,end)=>d===1&&!end?MOIS[m-1]:(end&&d>=28?MOIS[m-1]:d+" "+MOIS[m-1]);return m1===m2?md(m1,d1)+(d1===1&&d2>=28?"":"–"+d2):md(m1,d1)+" à "+md(m2,d2,true);})();
   const JN=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"],jours=r=>{const o=[..."1234560"].filter(x=>(r.days||"0123456").includes(x));return o.length===7?"tous les jours":listAnd(o.map(x=>JN[+x]));};
   return a.open.map(r=>cap(jours(r))+(r.hours?", "+r.hours:"")+(per(r)?" ("+per(r)+")":"")).join(" ; ");}
 function placeRow(a,d,o={}){
   const m=o.metaH??(a.cat==="saveurs"?meta(KIND1[a.kind]||"",esc(townShort(a.town))+(isHere(a.dist,a.town)?"":", "+kmTxt(a.dist,a.town)),isHere(a.dist,a.town)?"à pied":""):meta(esc(townShort(a.town)),kmTxt(a.dist,a.town),agesTxt(a),/^Gratuit/.test(a.price||"")?'<span class="ok">Gratuit</span>':""));
+  const ns=noteSum(a);const mm=ns?ns+(m?dot+m:""):m;
   const lines=o.lines||(a.cat==="marche"&&a.open?[statusOf(a,d),[esc(schedTxt(a)),"dim"]]:[statusOf(a,d)]);
-  return row({th:photoTh(a)||thumbOf(a),title:`<span lang="fr">${esc(a.n)}</span>`,metaH:m,lines,more:placeMore(a),tag:o.tag||"li"}).replace('<details class="row-d">',`<details class="row-d" data-pp="l-${ppSlug(a.n)}">`);}
+  return row({th:photoTh(a)||thumbOf(a),title:`<span lang="fr">${esc(a.n)}</span>`,metaH:mm,lines,more:placeMore(a),tag:o.tag||"li"}).replace('<details class="row-d">',`<details class="row-d" data-pp="l-${ppSlug(a.n)}">`);}
 /* « Ajouter au calendrier » : fichier .ics construit sur le téléphone (rien n'est envoyé) */
 const icsV=o=>encodeURIComponent(JSON.stringify(o));
 const icsBtn=(o,l="Ajouter au calendrier")=>`<button type="button" class="ics-btn" data-act="ics" data-v="${icsV(o)}">${ic("cal","i-s")} ${l}</button>`;
@@ -815,13 +826,14 @@ function mGrid(base,od){const cur=MSECT.includes(S.mk)?null:S.mk,sec=cur?(MSECT.
 function vManger(){const t=today(),od0=S.openDay||t,mom=["tous","tables","bar"].includes(S.mk)||S.mk.startsWith("t:")?S.mMom:null,od=mom&&mom[0]==="d"?addDays(t,1):od0,momL=mom?(MMOM.find(x=>x[0]===mom)||[])[1]:"";
   /* Manger : Préfailles par défaut (réglage propre, clé pp-mwhere), indépendant de la distance globale */
   const all=ACTS.filter(a=>(a.cat==="saveurs"||a.cat==="marche")&&fitsWhere(a.dist??TOWN_KM[a.town],a.town,S.mWhere));
-  const base=all.filter(a=>(!S.openToday||openOn(a,od))&&(!S.mCadre||(a.cadre||[]).includes(S.mCadre)));
+  const nTop=all.filter(a=>noteOf(a)&&(S.mk==="tous"||mkOK(a))).length;if(!nTop)S.mTop=false;
+  const base=all.filter(a=>(!S.openToday||openOn(a,od))&&(!S.mCadre||(a.cadre||[]).includes(S.mCadre))&&(!S.mTop||noteOf(a)));
   const CADRES=[["vue","Vue sur la mer"],["plage","Sur la plage"],["terrasse","Terrasse"]].map(([k,l])=>[k,l,all.filter(a=>(a.cadre||[]).includes(k)&&(S.mk==="tous"||mkOK(a))&&(!S.openToday||openOn(a,od))).length]).filter(x=>x[2]);
   const ork=a=>{const o=openOn(a,od);return o?0:o===null?1:2;};
   const mrk=a=>mom?(eatPlace(a)&&momOK(a,mom)?0:openOn(a,od)===null?1:2):0;
   /* le plus proche d'abord (par tranches d'un demi-kilomètre) ; à distance égale, ouverts puis « à vérifier » puis fermés */
   const kmr=a=>Math.round(((a.dist??TOWN_KM[a.town])??99)*2);
-  const list=base.sort((p,q)=>mrk(p)-mrk(q)||kmr(p)-kmr(q)||ork(p)-ork(q)||((p.dist??TOWN_KM[p.town])??99)-((q.dist??TOWN_KM[q.town])??99));
+  const list=base.sort((p,q)=>(S.mTop?noteRank(p,q):0)||mrk(p)-mrk(q)||kmr(p)-kmr(q)||ork(p)-ork(q)||((p.dist??TOWN_KM[p.town])??99)-((q.dist??TOWN_KM[q.town])??99));
   const tagSel=S.mk.startsWith("t:")?CUIS.find(c=>c[0]===S.mk.slice(2)):null;
   const groups=tagSel?[[S.mk,tagSel[1]]]:MKINDS.slice(1).filter(([k])=>list.some(a=>kindOf(a)===k||(k==="bar"&&!!a.bar)));
   const nOpen=all.filter(a=>openOn(a,od0)&&(S.mk==="tous"||mkOK(a))).length;
@@ -829,9 +841,9 @@ function vManger(){const t=today(),od0=S.openDay||t,mom=["tous","tables","bar"].
   const slot=(o,m)=>{const R=[...String(o).matchAll(/(\d{1,2})h(\d{2})?\s*[–-]\s*(\d{1,2})h(\d{2})?/g)],soir=/soir$/.test(m);const x=R.find(x=>{const s=+x[1]+(+x[2]||0)/60;let e=+x[3]+(+x[4]||0)/60;if(e<=s)e+=24;return soir?(s<=19.75&&e>=20.5):(s<=12.5&&e>=13.5);});return x?x[0]:null;};
   const stat=a=>{const r=statusOf(a,od);if(mom&&!eatPlace(a))return r;if(mom&&eatPlace(a)&&!momOK(a,mom)&&openOn(a,od)!==null&&!(r&&/off/.test(r[1]||"")))return["Fermé "+momL.toLowerCase(),"shut"];if(!(mom&&r&&/^Ouvert/.test(r[0])))return r;const sl=slot(openOn(a,od),mom);return["Ouvert "+momL.toLowerCase()+(sl?" · "+esc(sl):""),r[1]];};
   const nw=SECL[S.mk]||(S.mk==="tables"?"restaurant":"adresse");
-  return `${pageHead("Restos",`${S.mk==="tables"?`${shown.length} restaurant${shown.length>1?"s":""} et crêperie${shown.length>1?"s":""}`:`${shown.length} ${nw}${shown.length>1?"s":""}`}${S.mCadre?" "+({vue:"avec vue sur la mer",plage:"sur la plage",terrasse:"avec terrasse"})[S.mCadre]:""}${mom?(n=>` : ${n} ouvert${nw==="adresse"?"e":""}${n>1?"s":""} ${momL.toLowerCase()}, en tête de liste ; puis les horaires à vérifier et ceux qui sont fermés`)(shown.filter(a=>eatPlace(a)&&momOK(a,mom)).length):`, du plus proche au plus loin`}. Horaires indicatifs, appelez avant.`)}
+  return `${pageHead("Restos",`${S.mk==="tables"?`${shown.length} restaurant${shown.length>1?"s":""} et crêperie${shown.length>1?"s":""}`:`${shown.length} ${nw}${shown.length>1?"s":""}`}${S.mCadre?" "+({vue:"avec vue sur la mer",plage:"sur la plage",terrasse:"avec terrasse"})[S.mCadre]:""}${S.mTop?` noté${nw==="adresse"?"e":""}${shown.length>1?"s":""} par les visiteurs, les mieux noté${nw==="adresse"?"e":""}s d'abord`:""}${mom?(n=>` : ${n} ouvert${nw==="adresse"?"e":""}${n>1?"s":""} ${momL.toLowerCase()}, en tête de liste ; puis les horaires à vérifier et ceux qui sont fermés`)(shown.filter(a=>eatPlace(a)&&momOK(a,mom)).length):S.mTop?"":`, du plus proche au plus loin`}. Horaires indicatifs, appelez avant.`)}
   ${segMg()}
-  <div class="filters">${["tous","tables","bar"].includes(S.mk)||S.mk.startsWith("t:")?frow("frow","Quand",qchip("Tous",!mom,'data-act="mmom" data-v=""')+MMOM.map(([k,l])=>qchip(l,mom===k,`data-act="mmom" data-v="${k}"`)).join("")):""}${frow("frow","Filtres",`${zoneSel(S.mWhere,"mwhere","10")}${mom?"":chip(`Ouvert ${od0===t?"aujourd'hui":wdName(od0)} <span class="chip-count">${nOpen}</span>`,S.openToday,'data-act="openT"')}${CADRES.map(([k,l,c])=>chip(`${l} <span class="chip-count">${c}</span>`,S.mCadre===k,`data-act="mcadre" data-v="${k}"`)).join("")}`)}
+  <div class="filters">${["tous","tables","bar"].includes(S.mk)||S.mk.startsWith("t:")?frow("frow","Quand",qchip("Tous",!mom,'data-act="mmom" data-v=""')+MMOM.map(([k,l])=>qchip(l,mom===k,`data-act="mmom" data-v="${k}"`)).join("")):""}${frow("frow","Filtres",`${zoneSel(S.mWhere,"mwhere","10")}${mom?"":chip(`Ouvert ${od0===t?"aujourd'hui":wdName(od0)} <span class="chip-count">${nOpen}</span>`,S.openToday,'data-act="openT"')}${CADRES.map(([k,l,c])=>chip(`${l} <span class="chip-count">${c}</span>`,S.mCadre===k,`data-act="mcadre" data-v="${k}"`)).join("")}${nTop?chip(`<span class="st" aria-hidden="true">★</span> Les mieux notés <span class="chip-count">${nTop}</span>`,S.mTop,'data-act="mtop"'):""}`)}
 </div>
   ${mGrid(base,od)}
   <div class="seg-wrap"><div class="seg seg-s" role="group" aria-label="Affichage">${[["liste","Liste"],["carte","Carte"]].map(([k,l])=>`<button type="button" aria-pressed="${(S.mView||"liste")===k}" data-act="mview" data-v="${k}">${l}</button>`).join("")}</div></div>
@@ -859,18 +871,19 @@ function actGrid(base,od){const n=k=>base.filter(a=>inCat(a,k)).length,o=k=>base
 function vActs(){const t=today(),od=S.openDay||t;
   /* Activités : distance propre, 20 km par défaut (clé pp-awhere) */
   const pre=ACTIV().filter(a=>actOK(a)&&fitsWhere(a.dist,a.town,S.aWhere)&&(!S.free||/Gratuit/.test(a.price||"")));
-  const base=pre.filter(a=>(!S.rain||a.rain)&&(!S.openToday||openOn(a,od)));
-  if(S.cat==="enfants")S.cat="sortie";const list=base.filter(a=>S.cat==="tous"||inCat(a,S.cat)).sort((p,q)=>(p.dist??99)-(q.dist??99));
+  const nTop=pre.filter(a=>noteOf(a)).length;if(!nTop)S.aTop=false;
+  const base=pre.filter(a=>(!S.rain||a.rain)&&(!S.openToday||openOn(a,od))&&(!S.aTop||noteOf(a)));
+  if(S.cat==="enfants")S.cat="sortie";const list=base.filter(a=>S.cat==="tous"||inCat(a,S.cat)).sort((p,q)=>(S.aTop?noteRank(p,q):0)||(p.dist??99)-(q.dist??99));
   const nOpen=pre.filter(a=>(!S.rain||a.rain)&&openOn(a,od)).length,nRain=pre.filter(a=>a.rain&&(!S.openToday||openOn(a,od))).length;
   const g={};list.forEach(a=>(g[S.cat==="padel"?"padel":gk(a)] ||= []).push(a));
   const cats=[["tous","Tous les thèmes"],...Object.keys(CATS).filter(k=>k!=="saveurs"&&k!=="marche"&&pre.some(a=>a.cat===k)).map(k=>[k,CATS[k]]),["assos","Associations"]];
-  return `${pageHead("À faire",`Activités : ${list.length} lieu${list.length>1?"x":""}, du plus proche au plus loin`)}
+  return `${pageHead("À faire",`Activités : ${list.length} lieu${list.length>1?"x":""}, ${S.aTop?"les mieux notés par les visiteurs d'abord":"du plus proche au plus loin"}`)}
   ${segAC("activites")}
-  <div class="filters">${frow("frow","Filtres",`${zoneSel(S.aWhere,"awhere","20")}${chipSel((WHO2().find(w=>w[0]===S.who)||WHO2()[0])[1],S.who,WHO2(),"who","tous")}${chip(`Ouvert aujourd'hui${S.openToday&&od===t?` <span class="chip-count">${nOpen}</span>`:""}`,S.openToday&&od===t,'data-act="openD" data-v="0"')}${chip(`Ouvert demain${S.openToday&&od===addDays(t,1)?` <span class="chip-count">${nOpen}</span>`:""}`,S.openToday&&od===addDays(t,1),'data-act="openD" data-v="1"')}${chip(`${ic("umb")}S'il pleut <span class="chip-count">${nRain}</span>`,S.rain,'data-act="rainT"')}${chip("Gratuit",S.free,'data-act="free"')}`)}</div>
+  <div class="filters">${frow("frow","Filtres",`${zoneSel(S.aWhere,"awhere","20")}${chipSel((WHO2().find(w=>w[0]===S.who)||WHO2()[0])[1],S.who,WHO2(),"who","tous")}${chip(`Ouvert aujourd'hui${S.openToday&&od===t?` <span class="chip-count">${nOpen}</span>`:""}`,S.openToday&&od===t,'data-act="openD" data-v="0"')}${chip(`Ouvert demain${S.openToday&&od===addDays(t,1)?` <span class="chip-count">${nOpen}</span>`:""}`,S.openToday&&od===addDays(t,1),'data-act="openD" data-v="1"')}${chip(`${ic("umb")}S'il pleut <span class="chip-count">${nRain}</span>`,S.rain,'data-act="rainT"')}${chip("Gratuit",S.free,'data-act="free"')}${nTop?chip(`<span class="st" aria-hidden="true">★</span> Les mieux notés <span class="chip-count">${nTop}</span>`,S.aTop,'data-act="atop"'):""}`)}</div>
   ${actGrid(base,od)}
   <div class="seg-wrap"><div class="seg seg-s" role="group" aria-label="Affichage"><button type="button" aria-pressed="${S.actView!=="carte"}" data-act="av" data-v="liste">Liste</button><button type="button" aria-pressed="${S.actView==="carte"}" data-act="av" data-v="carte">Carte</button></div></div>
   ${S.actView==="carte"?`<section class="sec" style="padding-top:4px">${mapSvg(list)}<button type="button" class="btn btn-quiet" data-act="kml">Exporter vers Google Maps</button><p class="status" id="kmlStatus" aria-live="polite"></p></section>`:""}
-  <section class="sec grps" style="padding-top:0"${S.cat!=="tous"?' id="acsel"':""}>${S.cat==="tous"&&S.actView!=="carte"?`<p class="ac-hint">Touchez un type pour voir les lieux.</p>`:S.cat==="assos"?"":list.length?ACORD.filter(k=>g[k]).map(k=>{const c=`--c:var(--i-${CATK[k]==="ink"?"act":CATK[k]||"act"})`,all=S.cat!=="tous",L=all?g[k]:g[k].slice(0,4);
+  <section class="sec grps" style="padding-top:0"${S.cat!=="tous"?' id="acsel"':""}>${S.aTop&&S.cat==="tous"&&S.actView!=="carte"?`<ul class="list" style="--c:var(--i-act)">${list.map(a=>placeRow(a,t)).join("")}</ul>`:S.cat==="tous"&&S.actView!=="carte"?`<p class="ac-hint">Touchez un type pour voir les lieux.</p>`:S.cat==="assos"?"":list.length?ACORD.filter(k=>g[k]).map(k=>{const c=`--c:var(--i-${CATK[k]==="ink"?"act":CATK[k]||"act"})`,all=S.cat!=="tous",L=all?g[k]:g[k].slice(0,4);
     return `<div class="group" style="${c}"><h2 class="group-title">${ACLBL[k]||CATS[k]}</h2><span class="group-count">${g[k].length}</span></div><ul style="${c}" class="list">${L.map(a=>placeRow(a,t)).join("")}</ul>${!all&&g[k].length>4?`<button type="button" class="ac-more" data-act="catgo" data-v="${k}">Voir les ${g[k].length-4} autres · ${esc(ACLBL[k]||CATS[k])}${ic("chev","i-s")}</button>`:""}`;}).join(""):`<p class="empty">Rien pour ces filtres. <button type="button" class="lnk" data-act="reset">Tout afficher</button></p>`}
   ${S.cat==="assos"?assosBlock():""}</section>
   <p class="foot">Une info à corriger ? Écrivez à <a href="mailto:contact@lepetitpref.fr">contact@lepetitpref.fr</a>.</p>`;}
@@ -2030,6 +2043,8 @@ const RUB=[
  ["marché marche marchés marches market markets","Les marchés","manger||mk=marche","basket"],
  ["restaurant restaurants resto restos manger déjeuner dîner diner eat food lunch dinner","Restos","manger|","fork"],
  ["bar bars verre apéro apero boire drink drinks pub","Bars","manger||mk=bar","spark"],
+ ["note notes noté notés notée étoile étoiles avis meilleur meilleurs meilleure mieux top classement rated rating ratings best reviews","Restos les mieux notés par les visiteurs","manger||mk=tous&mTop=1","fork"],
+ ["note notes noté notés étoile étoiles avis meilleur meilleurs mieux top classement rated rating ratings best reviews","Activités les mieux notées par les visiteurs","activites||cat=tous&aTop=1","spark"],
  ["ciné cine cinéma cinema film films séance séances seance movie movies","Ciné","cine|","film"],
  ["soirée soirées soiree soirees concert sortir nuit nightlife evening","Soirées","soirees|","spark"],
  ["pluie pleut rain rainy","S'il pleut : activités à l'abri","activites||rain=1","umb"],
@@ -2263,7 +2278,10 @@ const ACT={
 
   trmap:(v,el)=>trMap(el),
   calopen:()=>openCal(),dpday:v=>{const [c,d]=v.split("|");if(CHG[c])CHG[c](d);render();},
-  mcadre:v=>{S.mCadre=S.mCadre===v?null:v;render();},mmom:v=>{S.mMom=!v||S.mMom===v?null:v;if(S.mMom)S.openToday=false;render();},mgall:()=>{S.mgFew=!S.mgFew;render();},mfish:v=>{S.mWhere=v;sset("pp-mwhere",v);S.mk="poisson";S.mkSec="produits";render();requestAnimationFrame(()=>scrollUnder(document.getElementById("acsel")));},
+  mcadre:v=>{S.mCadre=S.mCadre===v?null:v;render();},mtop:()=>{S.mTop=!S.mTop;render();},atop:()=>{S.aTop=!S.aTop;render();},
+  note:v=>{const [k,x]=String(v).split("|"),i=+x;if(!/^[a-z0-9-]{1,48}$/.test(k)||!(i>=1&&i<=5))return;const M=myNotes(),old=+M[k]||0;if(old===i)return;M[k]=i;try{localStorage.setItem("pp-notes",JSON.stringify(M));}catch(e){}
+    if(/(^|\.)lepetitpref\.fr$/.test(location.hostname)){const go=(c,j)=>{try{fetch(`https://compteur.square-brook-9d65.workers.dev/hit?n=5&i=${j}&k=quiz-pp-${c}-${k}`,{method:"POST",cache:"no-store",keepalive:true}).catch(()=>{});}catch(e){}};go("note",i-1);if(old)go("notex",old-1);}ppHit2("act-note");
+    const a=ACTS.find(y=>ppSlug(y.n)===k);document.querySelectorAll(`.nt-box[data-nt="${k}"]`).forEach(b=>{b.outerHTML=noteBox(a);});},mmom:v=>{S.mMom=!v||S.mMom===v?null:v;if(S.mMom)S.openToday=false;render();},mgall:()=>{S.mgFew=!S.mgFew;render();},mfish:v=>{S.mWhere=v;sset("pp-mwhere",v);S.mk="poisson";S.mkSec="produits";render();requestAnimationFrame(()=>scrollUnder(document.getElementById("acsel")));},
   where20:()=>{S.where="20";sset("cf-where","20");render();},
   mwhere20:()=>{const w=S.where==="ici"?"10":S.where;S.mWhere=w;S.openToday=true;sset("pp-mwhere",w);},
   mersel:v=>{S.merSel=S.merSel===v?null:v;render();},
@@ -2285,7 +2303,7 @@ const ACT={
   av:v=>{S.actView=v;render();},
   more:v=>{S.more[v]=true;render();},
   tday:v=>{if(!v)return;S.merDay=v;merKeep(render);},
-  reset:()=>{setFaire("tout");S.etype="tous";S.free=false;S.who="tous";S.where="10";sset("cf-where","10");S.cat="tous";S.rain=false;S.openToday=false;S.mk="tous";S.mCadre=null;S.mWhere="10";sset("pp-mwhere","10");S.aWhere="20";sset("pp-awhere","20");render();},
+  reset:()=>{setFaire("tout");S.etype="tous";S.free=false;S.who="tous";S.where="10";sset("cf-where","10");S.cat="tous";S.rain=false;S.openToday=false;S.mk="tous";S.mCadre=null;S.mTop=false;S.aTop=false;S.mWhere="10";sset("pp-mwhere","10");S.aWhere="20";sset("pp-awhere","20");render();},
   kml:()=>{const st=$("#kmlStatus");
     try{const u=URL.createObjectURL(new Blob([kml()],{type:"application/vnd.google-earth.kml+xml"}));const a=document.createElement("a");a.href=u;a.download="lepetitpref-carte.kml";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
       if(st)st.textContent="Fichier enregistré. Sur mymaps.google.com : Créer une carte → Importer → ce fichier. La carte apparaît ensuite dans Google Maps, onglet « Enregistrés ».";
@@ -2465,6 +2483,7 @@ render();
   const get=n=>fetch(`donnees/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json();}).catch(e=>{if(navigator.onLine!==false)ppOnce("erreur-donnees");throw e;});
   const names=["events","cinema","assos","transports"];
   get("bandes-annonces").then(v=>{S.ba=v&&typeof v==="object"?v:{};if(curView()==="cine")render();}).catch(()=>{});
+  get("notes").then(v=>{S.notes=v&&typeof v==="object"&&!Array.isArray(v)?v:{};if(["manger","activites","soirees","recherche"].includes(curView()))render();}).catch(()=>{});
   get("photos").then(v=>{S.photos=v&&typeof v==="object"?v:{};if(["manger","activites","soirees","agenda","sejour"].includes(curView()))render();}).catch(()=>{});
   get("affiches").then(v=>{S.aff=v&&typeof v==="object"?v:{};if(curView()==="cine")render();}).catch(()=>{});
   get("mer").then(v=>{S.mer=v;if(["mer","spots","naviguer"].includes(curView()))render();}).catch(()=>{});
