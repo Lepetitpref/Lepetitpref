@@ -1444,6 +1444,22 @@
  },
  "rules": [
   [
+   "^Attention : force (\\d+) annoncée aujourd'hui dans le bulletin : surveillez les avis \\(BMS\\)\\.$",
+   "Warning: force $1 forecast today in the bulletin: watch for warnings (BMS)."
+  ],
+  [
+   "^Attention : fortes rafales annoncée aujourd'hui dans le bulletin : surveillez les avis \\(BMS\\)\\.$",
+   "Warning: strong gusts forecast today in the bulletin: watch for warnings (BMS)."
+  ],
+  [
+   "^Attention : force (\\d+) annoncée demain dans le bulletin : surveillez les avis \\(BMS\\)\\.$",
+   "Warning: force $1 forecast tomorrow in the bulletin: watch for warnings (BMS)."
+  ],
+  [
+   "^Attention : fortes rafales annoncée demain dans le bulletin : surveillez les avis \\(BMS\\)\\.$",
+   "Warning: strong gusts forecast tomorrow in the bulletin: watch for warnings (BMS)."
+  ],
+  [
    "^(?:À|Aux|Au) (.+) \\((\\d+)\\)$",
    "$1 ($2)"
   ],
