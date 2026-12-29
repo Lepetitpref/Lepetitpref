@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-29T06:22:55+00:00",
+ "maj": "2026-12-29T13:01:55+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 151,
-  "aff": 4251,
-  "ctr": 0.036,
+  "aff": 4272,
+  "ctr": 0.035,
   "pos": 11.2
  },
  "jours": [
@@ -240,8 +240,8 @@
   {
    "d": "2026-12-28",
    "clics": 4,
-   "aff": 216,
-   "pos": 8.8
+   "aff": 231,
+   "pos": 10.4
   }
  ],
  "pages_28j": [
@@ -260,8 +260,8 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 12,
-   "aff": 160,
-   "pos": 4.7
+   "aff": 162,
+   "pos": 4.6
   },
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
@@ -332,8 +332,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 155,
-   "pos": 23.0
+   "aff": 160,
+   "pos": 24.0
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
@@ -368,8 +368,8 @@
   {
    "page": "/evenement/2026-12-31-bain-de-midi-birochere-pornic/",
    "clics": 2,
-   "aff": 76,
-   "pos": 5.7
+   "aff": 81,
+   "pos": 5.6
   },
   {
    "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
@@ -392,8 +392,8 @@
   {
    "page": "/que-faire/",
    "clics": 2,
-   "aff": 95,
-   "pos": 23.4
+   "aff": 96,
+   "pos": 23.9
   },
   {
    "page": "/",
@@ -608,7 +608,7 @@
   {
    "page": "/cinema/jumanji-bienvenue-dans-notre-monde/",
    "clics": 0,
-   "aff": 76,
+   "aff": 77,
    "pos": 7.5
   },
   {
@@ -680,8 +680,8 @@
   {
    "page": "/cinema/les-braves-coward/",
    "clics": 0,
-   "aff": 3,
-   "pos": 8
+   "aff": 4,
+   "pos": 7.8
   },
   {
    "page": "/cinema/les-miserables/",
@@ -876,6 +876,12 @@
    "clics": 0,
    "aff": 2,
    "pos": 65
+  },
+  {
+   "q": "cinema la breche sainte foy la grande",
+   "clics": 0,
+   "aff": 2,
+   "pos": 70.5
   },
   {
    "q": "cinema la plaine sur mer",
