@@ -1,30 +1,20 @@
 {
- "maj": "2026-12-29T07:25:27.302Z",
+ "maj": "2026-12-29T17:24:36.784Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mardi 29 décembre 2026 à 06H15 légales.",
-  "avis": "Pas d'avis de vent fort en cours ni prévu.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" soir",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du mardi 29 décembre 2026 à 18H15 légales.",
+  "avis": "Avis de Grand Frais Nr 161.",
   "sections": [
    {
-    "t": "Situation générale le mardi 29 décembre 2026 à 00H00 UTC, et évolution",
+    "t": "Situation générale le mardi 29 décembre 2026 à 12H00 UTC, et évolution",
     "l": [
-     "Dépression proche de 980 hPa circulant au nord des îles Britanniques. Perturbation associée balayant les iles britanniques en journée, la Manche la nuit prochaine et le golfe de Gascogne demain. Dorsale atlantique s'étendant jusqu’au sud du Golfe de Gascogne, s’affaissant progressivement à l'approche du thalweg."
+     "Dépression 984 hPa mer de Norvège. Nouvelle dépression prévue 977 hPa sur nord Ecosse mercredi midi, évoluant peu, glissant en mer du Nord jeudi. Anticyclone se renforçant 1038 hPa au nord des Açores jeudi. En conséquence, flux de Ouest à Nord-Ouest se renforçant progressivement jusqu'à jeudi."
     ]
    },
    {
-    "t": "Observations le mardi 29 décembre 2026 à 03H00 UTC",
+    "t": "Observations le mardi 29 décembre 2026 à 15H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Ouest 14 nœuds. Belle Ile : vent Ouest 10 nœuds, clair ou peu nuageux, visibilité 6 milles. Ile d'Yeu : vent Nord-Ouest 6 nœuds, mer peu agitée, très nuageux à couvert, visibilité 9 milles. Groix : vent Ouest 12 nœuds, mer peu agitée, nuageux avec éclaircies, visibilité 5 milles. Pointe de Chemoulin : vent Ouest 2 nœuds, mer belle, très nuageux à couvert, visibilité 8 milles."
-    ]
-   },
-   {
-    "t": "Prévisions pour la journée du mardi 29 décembre",
-    "l": [
-     "VENT : Ouest à Sud-Ouest 3 à 4, fraîchissant localement Sud-Ouest 4 à 5 de Penmarc'h à Belle-Île en fin d'après-midi.",
-     "MER : peu agitée à agitée, localement forte parages Penmarc'h.",
-     "HOULE : Ouest à Nord-Ouest 1.5 à 2.5 m, jusqu'à 3 m parages Penmarc'h.",
-     "TEMPS : ciel très nuageux, petites pluies.",
-     "VISIBILITE : moyenne sous pluie."
+     "Pointe de Penmarc'h : vent Ouest 14 nœuds, rafales 25 nœuds, très nuageux à couvert, visibilité 6 milles. Belle Ile : vent Ouest-Sud-Ouest 12 nœuds, très nuageux à couvert, visibilité 8 milles. Ile d'Yeu : vent Ouest 8 nœuds, mer peu agitée, brouillard, visibilité 2 milles. Groix : vent Ouest-Sud-Ouest 12 nœuds, mer peu agitée, très nuageux à couvert, visibilité 10 milles. Pointe de Chemoulin : vent Ouest-Sud-Ouest 12 nœuds, mer belle, très nuageux à couvert, visibilité 10 milles."
     ]
    },
    {
@@ -32,34 +22,44 @@
     "l": [
      "VENT : Sud-Ouest 4 à 5, parfois 6 en deuxième partie de nuit.",
      "MER : peu agitée à agitée, localement forte de Penmarc'h à Belle-Ile.",
-     "HOULE : Ouest à Nord-Ouest 1.5 à 2.5 m, jusqu'à 3 m parages Penmarc'h.",
-     "TEMPS : couvert et pluvieux.",
+     "HOULE : longue d'Ouest à Nord-Ouest 1.5 à 2.5 m, jusqu'à 3 m parages Penmarc'h.",
+     "TEMPS : couvert, pluvieux en fin de nuit.",
      "VISIBILITE : mauvaise sous pluie."
     ]
    },
    {
-    "t": "Tendance pour la journée du mercredi 30 décembre",
+    "t": "Prévisions pour la journée du mercredi 30 décembre",
     "l": [
-     "VENT : Sud-Ouest 5 à 6, virant Ouest l'après-midi. Fortes rafales.",
+     "VENT : Sud-Ouest 5 à 6, virant Ouest 6 l'après-midi, localement 7 de Penmarc'h à Chemoulin. Fortes rafales sous averses.",
      "MER : devenant agitée à forte, parfois croisée le matin, puis localement très forte parages Penmarc'h en fin de journée.",
      "HOULE : longue d'Ouest à Nord-Ouest 1 à 2.5 m, jusqu'à 3 m parages Penmarc'h.",
      "TEMPS : pluie le matin, averses par l'ouest l'après-midi.",
      "VISIBILITE : mauvaise sous précipitations."
     ]
+   },
+   {
+    "t": "Tendance pour la nuit du 30 au 31, et la journée du jeudi 31 décembre",
+    "l": [
+     "VENT : fraîchissant partout Ouest 6 à 7 en soirée, virant Ouest à Nord-Ouest en fin de nuit. Rafales, localement fortes sous averses.",
+     "MER : devenant forte à très forte, et localement Grosse de Penmarc'h à Groix l'après-midi.",
+     "HOULE : longue d'Ouest à Nord-Ouest 1 à 2.5 m, jusqu'à 3 m parages Penmarc'h, s'amplifiant 2 à 4 m d'est en ouest en fin de nuit, localement jusqu'à 5 m vers Penmarc'h.",
+     "TEMPS : beau ciel de traîne avec averses parfois orageuses.",
+     "VISIBILITE : bonne, localement moyenne sous averses."
+    ]
    }
   ],
-  "prochain": "Prochain bulletin le mardi 29 décembre 2026, vers 12H30 légales",
+  "prochain": "Prochain bulletin le mercredi 30 décembre 2026, vers 06H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2026-12-29T07:25:43.223Z"
+  "lu": "2026-12-29T17:24:44.852Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
-  "heure": "2026-12-29 07:00",
+  "heure": "2026-12-29 14:30",
   "h13": 1.1,
-  "hmax": 1.7,
-  "t13": 8.2,
-  "dir": 264,
-  "eau": 11.8,
+  "hmax": 2,
+  "t13": 8,
+  "dir": 261,
+  "eau": 11.9,
   "source": "https://candhis.cerema.fr/_public_/campagne.php?Y2FtcD0wNDQwMw=="
  }
 }
