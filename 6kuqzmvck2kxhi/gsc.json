@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-30T06:12:43+00:00",
+ "maj": "2026-12-30T12:15:21+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 161,
-  "aff": 4508,
+  "aff": 4515,
   "ctr": 0.036,
   "pos": 11.1
  },
@@ -246,8 +246,8 @@
   {
    "d": "2026-12-29",
    "clics": 10,
-   "aff": 238,
-   "pos": 8.7
+   "aff": 245,
+   "pos": 8.8
   }
  ],
  "pages_28j": [
@@ -266,7 +266,7 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 13,
-   "aff": 190,
+   "aff": 193,
    "pos": 4.9
   },
   {
@@ -338,14 +338,14 @@
   {
    "page": "/evenement/2026-12-31-bain-de-midi-birochere-pornic/",
    "clics": 3,
-   "aff": 98,
+   "aff": 100,
    "pos": 5.6
   },
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 170,
-   "pos": 23.5
+   "aff": 171,
+   "pos": 23.7
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
@@ -428,8 +428,8 @@
   {
    "page": "/cinema/la-bola-negra/",
    "clics": 1,
-   "aff": 9,
-   "pos": 5
+   "aff": 10,
+   "pos": 4.6
   },
   {
    "page": "/cinema/leo-le-chant-des-oceans/",
