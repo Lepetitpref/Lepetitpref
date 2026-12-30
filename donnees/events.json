@@ -383,22 +383,6 @@
   "ageMin": 6
  },
  {
-  "id": "2026-12-19-noel-feerique-pornic",
-  "title": "Un Noël à Pornic : le Village de Noël",
-  "date": "2026-12-20",
-  "end": "2026-12-27",
-  "time": "14h–20h",
-  "place": "Esplanade de la Ria",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "Village de Noël",
-  "org": "Ville de Pornic",
-  "desc": "Village de Noël sur le Vieux Port : patinoire et jeux en bois en accès libre, poneys (5 €) et calèche (3 €), trampoline, ateliers, spectacles et DJ set chaque soir dès 19h ; ouverture décalée au dimanche 20 décembre à 14h en raison de la météo ; 14h–18h le 24, fermé le 25.",
-  "url": "https://www.pornic.fr/evenement/un-noel-a-pornic/",
-  "free": true,
-  "kids": true
- },
- {
   "id": "2026-12-21-stages-natation-aquajade-brevin",
   "title": "Stages de natation des vacances de Noël à Aquajade",
   "date": "2026-12-21",
@@ -416,22 +400,6 @@
   "ageMin": 4
  },
  {
-  "id": "2026-12-21-expo-malherbe-moutiers",
-  "title": "Exposition de peintures de Bernard Malherbe",
-  "date": "2026-12-21",
-  "end": "2026-12-27",
-  "time": "10h–12h30 et 15h–18h30",
-  "place": "Salle des expositions, 13 place de l'Église Madame",
-  "town": "Les Moutiers-en-Retz",
-  "type": "expo",
-  "category": "Exposition peinture",
-  "org": "Bernard Malherbe",
-  "desc": "Toiles à l'acrylique inspirées des paysages marins et côtiers de la Côte de Jade, par un peintre autodidacte installé à Pornic.",
-  "url": "https://www.mairie-lesmoutiersenretz.fr/agenda/exposition-bernard-malherbe/",
-  "free": false,
-  "kids": false
- },
- {
   "id": "2026-12-23-poney-sainte-marie",
   "ageMin": 3,
   "category": "Poney enfants",
@@ -447,112 +415,6 @@
   "town": "Pornic",
   "type": "atelier",
   "url": "https://en.pornic.com/getting-to-know-and-working-with-horses-pornic.html"
- },
- {
-  "id": "2026-12-26-dj-set-barbe-bleue-pornic",
-  "title": "DJ set du collectif Barbe Bleue",
-  "date": "2026-12-26",
-  "end": "2026-12-27",
-  "time": "19h",
-  "place": "Esplanade de la Ria",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "DJ set de Noël",
-  "org": "Ville de Pornic",
-  "desc": "Samedi et dimanche à partir de 19h, le collectif Barbe Bleue passe des disques en plein air sur l'esplanade de la Ria ; gratuit, tout public.",
-  "url": "https://www.pornic.com/dj-set-par-le-collectif-barbe-bleue-pornic.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-27-aperorun-pull-moche-prefailles",
-  "title": "ApéroRun spécial pull moche de Noël",
-  "date": "2026-12-27",
-  "time": "10h",
-  "place": "Bar L'Escale, 1 place du Marché",
-  "town": "Préfailles",
-  "type": "sport",
-  "category": "Course à pied",
-  "org": "Enduro'Pwaro",
-  "desc": "Course-apéro de Noël de 5,5 km en pull moche : rendez-vous au bar du centre-bourg, départ à 10h, puis apéritif convivial avec une consommation offerte par le bar ; inscription 4 €.",
-  "url": "https://www.pornic.com/aperorun-special-pull-moche-de-noel-a-prefailles-la-plaine-sur-mer.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-27-karaoke-villa-cosare-bernerie",
-  "title": "Dimanche animé : grand karaoké",
-  "date": "2026-12-27",
-  "time": "16h",
-  "place": "Villa Cosare, rue de la Corderie",
-  "town": "La Bernerie-en-Retz",
-  "type": "jeux",
-  "category": "Animation du dimanche",
-  "org": "Restaurant Villa Cosare",
-  "desc": "Grand karaoké au restaurant Villa Cosare, petits cadeaux pour les plus téméraires. Dès 16h et jusqu'au soir, goûter puis apéritif et tapas ; ouvert à tous ; 02 51 18 42 59.",
-  "url": "https://www.pornic.com/les-dimanches-animes-de-villa-cosare-la-bernerie-en-retz.html",
-  "free": false,
-  "kids": true
- },
- {
-  "id": "2026-12-27-quelles-vies-poche-pornic",
-  "title": "Comédie : « Quelles vies ! » de Tim Solac",
-  "date": "2026-12-27",
-  "time": "16h",
-  "place": "Café-théâtre Le Poche, 1 place des Halles",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Café-théâtre",
-  "org": "Le Poche",
-  "desc": "Seul-en-scène physique d'un ancien danseur devenu comédien, entre personnages, autodérision et chorégraphies ; 15 €, réduit 12 € ; réservation au Poche (sur place, par téléphone ou en ligne sur HelloAsso).",
-  "url": "https://www.pornic.com/comedie-quelles-vies-pornic.html",
-  "free": false,
-  "kids": false
- },
- {
-  "id": "2026-12-27-chalets-gourmands-st-viaud",
-  "title": "Chalets gourmands de Noël et crèche flottante",
-  "date": "2026-12-27",
-  "time": "16h–20h",
-  "place": "Lac de Saint-Viaud",
-  "town": "Saint-Viaud",
-  "type": "fete",
-  "category": "Noël",
-  "org": "Commune et associations de Saint-Viaud",
-  "desc": "Chalets gourmands tenus par les associations de 16h à 20h, près de la crèche flottante illuminée sur le lac ; entrée libre.",
-  "url": "https://www.saint-brevin.com/les-chalets-gourmands-de-noel.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-27-parade-lanternes-pornic",
-  "title": "Parade nocturne des lanternes",
-  "date": "2026-12-27",
-  "time": "18h",
-  "place": "Départ place Macé vers l'esplanade de la Ria",
-  "town": "Pornic",
-  "type": "fete",
-  "category": "Parade",
-  "org": "Ville de Pornic",
-  "desc": "Grande parade des lanternes fabriquées en atelier avec la Cie Les Rémouleurs, de la place Macé à l'esplanade de la Ria, final musical avec la Batucada Oléado et Culture Son ; gratuit, ouvert à tous, clôture d'Un Noël à Pornic.",
-  "url": "https://www.pornic.com/deambulation-la-parade-nocturne-noel-feerique-a-pornic-pornic.html",
-  "free": true,
-  "kids": true
- },
- {
-  "id": "2026-12-27-dimanches-bernie-pornic",
-  "title": "Les dimanches du Bernie : édition entre deux fêtes",
-  "date": "2026-12-27",
-  "time": "22h",
-  "place": "Bernie Café, port de la Noëveillard",
-  "town": "Pornic",
-  "type": "spectacle",
-  "category": "Soirée DJ",
-  "org": "Bernie Café",
-  "desc": "Deux DJ sets (Karim Karim, Brixi Elysse) de 22h à 2h, précédés d'un happy hour de 18h à 22h (pinte 6 €, soft 2 €) ; renseignements 02 40 82 25 35.",
-  "url": "https://www.pornic.com/les-dimanches-du-bernie-pornic.html",
-  "free": false,
-  "kids": false
  },
  {
   "id": "2026-12-28-collecte-sapins-ste-pazanne",
@@ -1950,6 +1812,21 @@
   "kids": false
  },
  {
+  "id": "2027-01-08-voeux-ste-pazanne",
+  "title": "Cérémonie des vœux à la population",
+  "date": "2027-01-08",
+  "time": "19h",
+  "place": "Théâtre Municipal Pazenais, 7 rue du Ballon",
+  "town": "Sainte-Pazanne",
+  "type": "vielocale",
+  "category": "Vœux du maire",
+  "org": "Mairie de Sainte-Pazanne",
+  "desc": "Le conseil municipal invite les habitants à ses vœux : rétrospective de l'année avec les associations, traduction en langue des signes, puis moment convivial ; ouvert à tous.",
+  "url": "https://www.sainte-pazanne.fr/agenda/ceremonie-des-voeux-a-la-population/",
+  "free": true,
+  "kids": false
+ },
+ {
   "id": "2027-01-08-quiz-musical-brevin",
   "category": "Quiz",
   "date": "2027-01-08",
@@ -2830,6 +2707,22 @@
   ]
  },
  {
+  "id": "2027-01-16-impro-loutre-faille-ste-pazanne",
+  "title": "Tournoi d'improvisation du Pays de Retz : La Loutre contre La Faille",
+  "date": "2027-01-16",
+  "time": "",
+  "place": "Salle de l'Escale de Retz, allée de l'Escale",
+  "town": "Sainte-Pazanne",
+  "type": "spectacle",
+  "category": "Théâtre d'impro",
+  "org": "Associations Joueur Par Nature et Joue Collectionne Coopère",
+  "desc": "Sixième match du tournoi d'impro du Pays de Retz, le public vote pour ses improvisations préférées ; au profit du Festival des Jeux à l'Ouest ; 9 €, dès 10 ans, réservation en ligne conseillée.",
+  "url": "https://www.pornic.com/tournoi-dimprovisation-du-pays-de-retz-la-loutre-vs-la-faille-ste-pazanne.html",
+  "free": false,
+  "kids": true,
+  "ageMin": 10
+ },
+ {
   "id": "2027-01-16-journee-ameazen-plaine",
   "title": "Journée découverte Améa'Zen",
   "date": "2027-01-16",
@@ -3685,6 +3578,21 @@
   "free": false,
   "kids": true,
   "ageMin": 10
+ },
+ {
+  "id": "2027-01-23-oenologie-degustation-cave-ria-pornic",
+  "title": "Atelier œnologique : l'art de la dégustation",
+  "date": "2027-01-23",
+  "time": "19h30–21h",
+  "place": "Cave de la Ria, 5 rue du Canal",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Œnologie",
+  "org": "Cave de la Ria",
+  "desc": "Atelier de dégustation en petit comité (12 personnes au plus) sur le thème « l'art de la dégustation » ; 39 € par personne, réservation en boutique ou au 02 40 82 51 77.",
+  "url": "https://www.pornic.com/ateliers-oenologiques-a-la-cave-de-la-ria-pornic.html",
+  "free": false,
+  "kids": false
  },
  {
   "id": "2027-01-23-soiree-tartiflette-st-michel",
@@ -4778,6 +4686,21 @@
   "kids": false
  },
  {
+  "id": "2027-02-06-oenologie-vins-fromages-cave-ria-pornic",
+  "title": "Atelier œnologique : accords vins et fromages",
+  "date": "2027-02-06",
+  "time": "19h30–21h",
+  "place": "Cave de la Ria, 5 rue du Canal",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Œnologie",
+  "org": "Cave de la Ria",
+  "desc": "Atelier de dégustation en petit comité (12 personnes au plus) sur le thème « accords vins et fromages » ; 39 € par personne, réservation en boutique ou au 02 40 82 51 77.",
+  "url": "https://www.pornic.com/ateliers-oenologiques-a-la-cave-de-la-ria-pornic.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-02-06-fais-pas-ta-cocotte-chauve",
   "title": "Théâtre : « Fais pas ta cocotte » (L'Éclair Théâtre)",
   "date": "2027-02-06",
@@ -5828,6 +5751,21 @@
   "url": "https://www.saint-brevin.com/les-cine-gouters-de-saint-roch.html",
   "free": false,
   "kids": true
+ },
+ {
+  "id": "2027-02-20-oenologie-degustation-cave-ria-pornic",
+  "title": "Atelier œnologique : l'art de la dégustation",
+  "date": "2027-02-20",
+  "time": "19h30–21h",
+  "place": "Cave de la Ria, 5 rue du Canal",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Œnologie",
+  "org": "Cave de la Ria",
+  "desc": "Atelier de dégustation en petit comité (12 personnes au plus) sur le thème « l'art de la dégustation » ; 39 € par personne, réservation en boutique ou au 02 40 82 51 77.",
+  "url": "https://www.pornic.com/ateliers-oenologiques-a-la-cave-de-la-ria-pornic.html",
+  "free": false,
+  "kids": false
  },
  {
   "id": "2027-02-20-fais-pas-ta-cocotte-chauve",
@@ -7116,6 +7054,21 @@
   "kids": true
  },
  {
+  "id": "2027-03-13-oenologie-vallee-rhone-cave-ria-pornic",
+  "title": "Atelier œnologique : les trésors de la vallée du Rhône",
+  "date": "2027-03-13",
+  "time": "19h30–21h",
+  "place": "Cave de la Ria, 5 rue du Canal",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Œnologie",
+  "org": "Cave de la Ria",
+  "desc": "Atelier de dégustation en petit comité (12 personnes au plus) sur le thème « les trésors de la vallée du Rhône » ; 39 € par personne, réservation en boutique ou au 02 40 82 51 77.",
+  "url": "https://www.pornic.com/ateliers-oenologiques-a-la-cave-de-la-ria-pornic.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-03-13-trop-bons-trop-cons-arthon-chaumes",
   "title": "Théâtre : « Trop bons, trop cons » par l'Arlequin Comédie",
   "date": "2027-03-13",
@@ -7127,6 +7080,21 @@
   "org": "L'Arlequin Comédie",
   "desc": "Comédie de Pascaline Terrien : le fils de Charlotte et Christian quitte la maison, mais famille et amis débarquent… ; 8 € dès 13 ans, gratuit jusqu'à 12 ans, réservations à partir du 10 janvier ou billetterie sur place.",
   "url": "https://www.pornic.com/trop-bons-trop-cons-comedie-chaumes-en-retz.html",
+  "free": false,
+  "kids": true
+ },
+ {
+  "id": "2027-03-13-vie-parisienne-treteaux-prefailles",
+  "title": "Théâtre : La Vie parisienne par les Tréteaux de Pornic",
+  "date": "2027-03-13",
+  "time": "20h30",
+  "place": "Espace culturel, 8 rue du Docteur Guépin",
+  "town": "Préfailles",
+  "type": "spectacle",
+  "category": "Théâtre amateur",
+  "org": "Les Tréteaux de Pornic",
+  "desc": "Comédie d'après l'opérette d'Offenbach, tout public ; 15 €, réduit 12 €, moins de 12 ans 8 € ; billets dans les offices de tourisme Destination Pornic (02 40 82 04 40) ou sur Billetweb.",
+  "url": "https://www.pornic.com/spectacle-des-treteaux-de-pornic-a-prefailles-la-vie-parisienne-pornic.html",
   "free": false,
   "kids": true
  },
@@ -7438,6 +7406,21 @@
   "ageMin": 2
  },
  {
+  "id": "2027-03-20-oenologie-degustation-cave-ria-pornic",
+  "title": "Atelier œnologique : l'art de la dégustation",
+  "date": "2027-03-20",
+  "time": "19h30–21h",
+  "place": "Cave de la Ria, 5 rue du Canal",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Œnologie",
+  "org": "Cave de la Ria",
+  "desc": "Atelier de dégustation en petit comité (12 personnes au plus) sur le thème « l'art de la dégustation » ; 39 € par personne, réservation en boutique ou au 02 40 82 51 77.",
+  "url": "https://www.pornic.com/ateliers-oenologiques-a-la-cave-de-la-ria-pornic.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-03-20-art-prise-fresnay-villeneuve",
   "title": "Concert : L'Art'Prise, chansons françaises revisitées",
   "date": "2027-03-20",
@@ -7686,6 +7669,21 @@
   "kids": false
  },
  {
+  "id": "2027-03-27-oenologie-vins-fromages-cave-ria-pornic",
+  "title": "Atelier œnologique : accords vins et fromages",
+  "date": "2027-03-27",
+  "time": "19h30–21h",
+  "place": "Cave de la Ria, 5 rue du Canal",
+  "town": "Pornic",
+  "type": "atelier",
+  "category": "Œnologie",
+  "org": "Cave de la Ria",
+  "desc": "Atelier de dégustation en petit comité (12 personnes au plus) sur le thème « accords vins et fromages » ; 39 € par personne, réservation en boutique ou au 02 40 82 51 77.",
+  "url": "https://www.pornic.com/ateliers-oenologiques-a-la-cave-de-la-ria-pornic.html",
+  "free": false,
+  "kids": false
+ },
+ {
   "id": "2027-03-27-yoga-tim-eco-domaine-pornic",
   "title": "Yoga avec Tim à l'Éco-Domaine",
   "date": "2027-03-27",
@@ -7699,5 +7697,21 @@
   "url": "https://www.pornic.com/yoga-avec-tim-pornic.html",
   "free": false,
   "kids": false
+ },
+ {
+  "id": "2027-03-30-sous-les-mers-brevin",
+  "title": "Sous les mers (Mermontine)",
+  "date": "2027-03-30",
+  "time": "20h",
+  "place": "Salle Étoile de Jade, avenue Georges-Brassens",
+  "town": "Saint-Brevin-les-Pins",
+  "type": "spectacle",
+  "category": "Conte musical",
+  "org": "Ville de Saint-Brevin-les-Pins",
+  "desc": "Conte musical d'une heure d'après Vingt mille lieues sous les mers de Jules Verne, avec projections d'illustrations et musique pop jouée en direct, dès 8 ans ; tarif unique 4 €, service culturel 02 40 64 44 44.",
+  "url": "https://www.saint-brevin.fr/agenda/spectacle-sous-les-mers/",
+  "free": false,
+  "kids": true,
+  "ageMin": 8
  }
 ]
