@@ -10,7 +10,7 @@ var SITE = 'https://lepetitpref.fr';
 var L = fs.readFileSync(path.join(R, 'app.js'), 'utf8').split('\n');
 var stub = 'var document={documentElement:{},querySelector:()=>null,getElementById:()=>null,addEventListener(){}},localStorage={getItem:()=>null,setItem(){}},navigator={language:"fr",userAgent:""},window={addEventListener(){},matchMedia:()=>({matches:false})},location={hash:"",search:"",hostname:"x"},matchMedia=()=>({matches:false});';
 var A = new Function(stub + L.slice(0, L.findIndex(function (x) { return /^\/\* -{10} activities -{10} \*\//.test(x); })).join('\n') + ';return {ACTS,KINDS,CATS,tidesOfDay,maxCoef};')();
-var TZ = 'Europe/Paris';
+var TZ = 'Europe/Paris', DJ = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
 var auj = new Date().toLocaleDateString('sv-SE', { timeZone: TZ });
 var plus = function (j, n) { var d = new Date(j + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 var jourL = function (j) { return new Date(j + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }); };
@@ -25,8 +25,9 @@ try { ETAT = JSON.parse(fs.readFileSync(ETATF, 'utf8')); } catch (x) {}
 var empreinte = function (t) { return require('crypto').createHash('sha1').update(t).digest('hex').slice(0, 16); };
 var CP = { 'Préfailles': '44770', 'La Plaine-sur-Mer': '44770', 'Pornic': '44210', 'Saint-Michel-Chef-Chef': '44730', 'Saint-Brevin-les-Pins': '44250', 'Chauvé': '44320', 'La Bernerie-en-Retz': '44760', 'Les Moutiers-en-Retz': '44760', 'Villeneuve-en-Retz': '44580', 'Chaumes-en-Retz': '44320', 'Saint-Père-en-Retz': '44320', 'Saint-Hilaire-de-Chaléons': '44680', 'Sainte-Pazanne': '44680', 'Corsept': '44560', 'Saint-Viaud': '44320', 'Vue': '44640', 'Paimbœuf': '44560' };
 
+var ICI = { 'Pornic': 'pornic', 'Saint-Brevin-les-Pins': 'brevin', 'La Bernerie-en-Retz': 'bernerie', 'Saint-Michel-Chef-Chef': 'tharon' };
 function page(o) {
-  var typ = (o.cle || o.chemin.split('/')[0]).replace(/[^a-z-]/g, '').slice(0, 24), lien = function (h) { var q = String(h).split('#'), a = q[0].replace(/^\?/, ''); return '/?' + (a ? a + '&' : '') + 'via=g-' + typ + '#' + (q[1] || 'sejour'); };
+  var ici = o.ici !== undefined ? o.ici : (ICI[o.ville] || ''), typ = (o.cle || o.chemin.split('/')[0]).replace(/[^a-z-]/g, '').slice(0, 24), lien = function (h) { var q = String(h).split('#'), a = q[0].replace(/^\?/, ''); if (ici && !/(^|&)ici=/.test(a)) a = 'ici=' + ici + (a ? '&' + a : ''); return '/?' + (a ? a + '&' : '') + 'via=g-' + typ + '#' + (q[1] || 'sejour'); };
   LIEN = lien;
   var ville = o.ville || 'Préfailles', rub = /^cinema/.test(o.chemin) ? 'cine' : /^(marees|plages)/.test(o.chemin) ? 'mer' : /^(restaurants|marches)/.test(o.chemin) ? 'food' : 'act';
   // o : chemin, titre, desc, h1, intro, corps, app (hash), ld (objets JSON-LD)
@@ -43,8 +44,8 @@ function page(o) {
     '<style>' + CSS + '</style>\n' + ld.map(function (x) { return '<script type="application/ld+json">' + JSON.stringify(x).replace(/</g, '\\u003c') + '</script>'; }).join('\n') + '\n</head>\n<body class="r-' + rub + '">\n' +
     '<header class="top"><a class="marque" href="/" data-o="marque"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 14.5c2.2-4.6 6.3-6.6 10.4-5.6-2.6.3-4.4 2-4.4 4.2 0 2.6 2.5 3.9 5.5 3.9 3.2 0 5.6-1.3 7.5-3.4"/></svg><span>Le <em>Petit Préf</em></span></a><a class="ouvrir" data-o="entete" href="' + lien(o.app) + '">Ouvrir l\'app</a></header>\n' + onglets(rub, o) + '<main>\n' +
     '<nav class="fil"><a href="/">Accueil</a> › ' + (o.parent ? '<a href="/' + o.parent[0] + '/">' + esc(o.parent[1]) + '</a> › ' : '') + esc(o.h1) + '</nav>\n' + tete(o, ville, rub) + (o.haut || '') +
-    '<p class="cta"><a class="btn" data-o="haut" href="' + lien(o.app) + '">' + esc(o.bouton || 'Voir dans Le Petit Préf') + ' →</a><small class="promesse"><span>✓ Gratuit</span><span>✓ Sans compte</span><span>✓ Sans pub</span><span>✓ Pas d\'App Store</span></small></p>\n' + blocs(avecEncart(o.corps, o.app, ville, o.encartFin)) + '\n' +
-    '<p class="maj">Mis à jour le ' + esc(majP) + '. Le Petit Préf, carnet gratuit et sans publicité de Préfailles et des alentours : les informations viennent des communes, des offices de tourisme, des cinémas et des associations, qui restent la référence.</p>\n' +
+    '<p class="cta"><a class="btn" data-o="haut" href="' + lien(o.app) + '">' + esc(o.bouton || 'Voir dans Le Petit Préf') + ' →</a><small class="promesse"><span>✓ Gratuit</span><span>✓ Sans compte</span><span>✓ Sans pub</span><span>✓ Pas d\'App Store</span></small></p>\n' + blocs(couper(avecEncart(o.corps, o.app, ville, o.encartFin), o.app)) + '\n' +
+    '<p class="maj">Vérifié chaque matin (dernière modification le ' + esc(majP) + '). Le Petit Préf, carnet gratuit et sans publicité de Préfailles et des alentours : les informations viennent des communes, des offices de tourisme, des cinémas et des associations, qui restent la référence.</p>\n' +
     '<nav class="autres"><b>Aussi sur Le Petit Préf :</b> ' + autres + '</nav>\n</main>\n' + '<div class="barre" hidden><img src="/icons/icon-192.png" width="32" height="32" alt=""><span><b>Le Petit Préf</b><small>gratuit, sans compte</small></span><a class="btn" data-o="barre" href="' + lien(o.app) + '">Ouvrir l\'app</a></div>\n' + "<script>(function(){if(!/(^|\\.)lepetitpref\\.fr$/.test(location.hostname))return;try{if(localStorage.getItem('pp-editeur')==='1'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent||''))return;}catch(e){return;}\nvar U='https://compteur.square-brook-9d65.workers.dev/hit?n=1&i=0&k=',j=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),P='" + (o.cle || o.chemin) + "',ok=0;\nfunction h(k){try{fetch(U+encodeURIComponent('quiz-pp-'+k),{method:'POST',cache:'no-store',keepalive:true}).catch(function(){});}catch(e){}}\nh('seo-brut-'+j);function go(){if(ok)return;ok=1;var r=document.referrer||'';h('seo-'+j);h('seo');h('seo-'+P+'-'+j);h('seo-source-'+(/google|bing|qwant|duckduckgo|ecosia|yahoo|yandex/i.test(r)?'moteur':r&&r.indexOf(location.hostname)<0?'site':'direct')+'-'+j);}\n['pointerdown','touchstart','keydown','wheel','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});setTimeout(go,10000);\ndocument.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,a.ouvrir,a.btn2');if(a&&a.getAttribute('href').charAt(0)==='/'){go();h('seo-vers-app-'+j);h('seo-vers-app-'+(a.getAttribute('data-o')||'autre')+'-'+j);}},true);\nwindow.ppH=function(k){go();h(k+'-'+j);};})();</script>" + INSTALL_JS + "" + '\n</body>\n</html>\n';
   fs.mkdirSync(path.join(R, o.chemin), { recursive: true });
   fs.writeFileSync(path.join(R, o.chemin, 'index.html'), html);
@@ -85,6 +86,11 @@ var CSS = ':root{--bg:#f6f6f3;--card:#fff;--ink:#1c1d22;--muted:#5d6068;--line:#
   '.ph-top{display:flex;align-items:center;gap:3px;font:500 10px "Newsreader",Georgia,serif}.ph-top em{font-style:normal;color:#1d5b86}.ph-top svg{width:13px;height:13px;fill:none;stroke:#1d5b86;stroke-width:2.6;stroke-linecap:round}' +
   '.ph-t{font:500 15px/1.1 "Newsreader",Georgia,serif;margin:7px 0 0!important}.ph-d{color:#5d6068;margin:0 0 5px!important;font-size:8.5px}.ph-c{background:#fff;border:1px solid #e4e3de;border-left:3px solid #4a4f9a;border-radius:7px;padding:4px 5px;margin-top:4px}.ph-c p{margin:2px 0!important;display:flex;gap:4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.ph-c p span{color:#5d6068;flex:none}' +
   '.ph-c.sky{background:#e6f1f6;border-left-color:#1d5b86;display:flex;justify-content:space-between}.ph-c.cine{border-left-color:#8a3d6b}' +
+  '.liste li.ev{display:grid;grid-template-columns:3.4em 1fr;column-gap:10px}.liste .h{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px;padding-top:2px}' +
+  '.liste details summary{color:var(--accent);font-size:14px;min-height:44px;display:flex;align-items:center;cursor:pointer}.liste details small{display:block}' +
+  'td small{color:var(--muted);font-size:13px;margin-left:4px;white-space:nowrap}td:first-child{white-space:nowrap}td{padding:10px 8px!important;vertical-align:top}thead th{background:#e4eef5!important}.co{display:inline-block;min-width:34px;text-align:center;padding:3px 6px;border-radius:8px;background:#e4eef5;color:var(--accent);font-weight:600}@media (prefers-color-scheme:dark){thead th{background:#1a2a36!important}.co{background:#1a2a36;color:#8fc0e6}}' +
+  '.suite{margin:0;padding:10px 14px;border-top:1px solid var(--line)}.btn2{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent);text-decoration:none}details.plus{padding:0 14px 6px}details.plus>summary{min-height:44px;display:flex;align-items:center;color:var(--muted);font-size:14px;cursor:pointer}details.plus .liste{border:0!important;margin:0}' +
+  '.alerte{background:#fff4e0;border:1px solid #f0d49a;border-radius:12px;padding:10px 14px;font-size:15px}@media (prefers-color-scheme:dark){.alerte{background:#3a2e17;border-color:#6b5426}}' +
   '.cta{margin:14px 0}.cta small.promesse{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:13px;margin-top:8px}' +
   '.barre{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.06);z-index:9}.barre[hidden]{display:none}.barre img{border-radius:8px}.barre span{flex:1;line-height:1.2}.barre small{display:block;color:var(--muted);font-size:13px}.barre .btn{min-height:44px;padding:0 14px}body.a-barre{padding-bottom:72px}' +
   '.encart{background:linear-gradient(135deg,#e8f1f7,var(--card) 70%);border:1px solid var(--line);border-radius:16px;padding:16px;margin:24px 0;overflow:hidden}@media (prefers-color-scheme:dark){.encart{background:linear-gradient(135deg,#1a2a36,var(--card) 70%)}}' +
@@ -122,7 +128,9 @@ var tete = function (o, ville, rub) {
     (seg ? '<nav class="seg">' + seg.map(function (x) { return '<a data-o="seg" href="' + LIEN(x[1]) + '"' + (x[0] === actif ? ' class="on"' : '') + '>' + x[0] + '</a>'; }).join('') + '</nav>\n' : '') +
     '<h1>' + esc(o.h1) + '</h1>\n<p class="intro">' + o.intro + '</p>\n';
 };
-var blocs = function (c) { return c.replace(/<h2>([^<]*(?:<[^h\/][^>]*>[^<]*<\/[^>]+>[^<]*)*)<\/h2>\s*(<ul class="liste">[\s\S]*?<\/ul>|<table[\s\S]*?<\/table>)/g, '<section class="blk"><h2>$1</h2>$2</section>'); };
+var couper = function (c, app) { return c.replace(/<ul class="liste">([\s\S]*?)<\/ul>/g, function (m, inn) { var L = inn.split(/(?=<li[ >])/).filter(function (x) { return x.trim(); }); if (L.length <= 10) return m; var r = L.length - 8;
+  return '<ul class="liste">' + L.slice(0, 8).join('') + '</ul><p class="suite"><a class="btn2" data-o="suite" href="' + LIEN(app) + '">Voir les ' + r + ' autres dans l\'app →</a></p><details class="plus"><summary>ou les afficher ici</summary><ul class="liste">' + L.slice(8).join('') + '</ul></details>'; }); };
+var blocs = function (c) { return c.replace(/<h2>([^<]*(?:<[^h\/][^>]*>[^<]*<\/[^>]+>[^<]*)*)<\/h2>\s*(<ul class="liste">[\s\S]*?<\/ul>(?:<p class="suite">[\s\S]*?<\/details>)?|<table[\s\S]*?<\/table>)/g, '<section class="blk"><h2>$1</h2>$2</section>'); };
 var LIEN = function (h) { return '/' + h; };
 var avecEncart = function (corps, app, ville, fin) { if (fin) return corps + '\n' + ENCART(app, ville); var i1 = corps.indexOf('<h2'), i = corps.indexOf('<h2', i1 + 3); if (i < 0) i = i1; return i > 0 ? corps.slice(0, i) + ENCART(app, ville) + corps.slice(i) : corps + '\n' + ENCART(app, ville); };
 // Installation : vraie fenêtre sur Android (même manifeste que l'app) ; ailleurs (iPhone…) la page Installer de l'app, qui montre les gestes en images
@@ -139,7 +147,8 @@ var jours14 = []; for (var i = 0; i < 14; i++) jours14.push(plus(auj, i));
 var PROCHE = ['Préfailles', 'La Plaine-sur-Mer', 'Pornic', 'Saint-Michel-Chef-Chef'];
 var evDuJour = function (j) { return EV.filter(function (e) { return e.date <= j && (e.end || e.date) >= j && (!e.days || e.days.indexOf(new Date(j + 'T12:00:00Z').getUTCDay()) >= 0); }); };
 var evUrl = function (e) { return /^[a-z0-9-]+$/.test(e.id) ? '/evenement/' + e.id + '/' : ''; };
-var evLi = function (e) { return '<li id="ev-' + esc(e.id) + '"><b>' + (evUrl(e) ? '<a href="' + evUrl(e) + '">' + esc(e.title) + '</a>' : esc(e.title)) + '</b><small>' + esc([e.time, e.place, e.town].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</li>'; };
+var hDeb = function (t) { return String(t || '').split(/[–-]/)[0].trim(); };
+var evLi = function (e) { return '<li class="ev" id="ev-' + esc(e.id) + '"><span class="h">' + esc(hDeb(e.time)) + '</span><div><b>' + (evUrl(e) ? '<a href="' + evUrl(e) + '">' + esc(e.title) + '</a>' : esc(e.title)) + '</b><small>' + esc([/[–-]/.test(e.time || '') ? e.time : '', e.place, e.town].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</div></li>'; };
 var corpsAg = '';
 jours14.forEach(function (j) {
   var L = evDuJour(j).filter(function (e) { return !e.end || e.date === j; }); // les expos sur plusieurs jours seulement le 1er jour
@@ -209,7 +218,7 @@ EVP.forEach(function (e) {
     (memeJour.length ? '<h2>Le même jour autour de Préfailles</h2>\n<ul class="liste">' + memeJour.map(evLi).join('') + '</ul>\n' : '') +
     '<p><a href="/agenda/">Tout l\'agenda des 14 prochains jours</a> · <a href="/ce-week-end/">Ce week-end</a></p>';
   var desc = (e.title + ' · ' + quand + (ou ? ' · ' + ou : '') + '. ' + (e.desc || '')).slice(0, 300);
-  page({ chemin: 'evenement/' + e.id, cle: 'evenement', ville: e.town, parent: ['agenda', 'Agenda'], titre: e.title + ' · ' + e.town + ', ' + jourL(e.date), h1: e.title,
+  page({ chemin: 'evenement/' + e.id, cle: 'evenement', ville: e.town, ici: '', parent: ['agenda', 'Agenda'], titre: e.title + ' · ' + e.town + ', ' + jourL(e.date), h1: e.title,
     desc: desc, intro: esc(quand) + (ou ? ' · ' + esc(ou) : ''), corps: corps, encartFin: true, app: '#ev-' + e.id, bouton: autresN(e), ld: [ldEvent(e, url)] });
   EV_PAGES.push(e.id);
 });
@@ -251,7 +260,8 @@ Array.from(new Set(CI.map(function (c) { return c.film; }))).forEach(function (f
       return '<h2>' + esc(cap(jourL(j))) + '</h2>\n<ul class="liste">' + S.filter(function (c) { return c.date === j; }).map(function (c) { return '<li><b>' + esc((c.times || []).join(', ')) + '</b><small>' + esc([nomCine(c.cinema), c.version].filter(Boolean).join(' · ')) + '</small></li>'; }).join('') + '</ul>'; }).join('\n') +
     '\n<p class="intro">Horaires repris des programmes des salles ; en cas de doute, vérifiez auprès du cinéma.</p>\n<p><a href="/cinema/">Tous les films de la semaine</a></p>';
   var desc = (f + ' au cinéma près de Préfailles : ' + salles.join(', ') + '. Prochaine séance ' + jourL(x.date) + ' à ' + (x.times || [])[0] + '.').slice(0, 300);
-  page({ chemin: 'cinema/' + sl, cle: 'film', parent: ['cinema', 'Cinéma'], titre: f + ' · au cinéma près de Préfailles', h1: f, image: img,
+  var vF = /Pornic|Retz/.test(x.cinema) ? 'Pornic' : /Brevin|Cinéjade/.test(x.cinema) ? 'Saint-Brevin-les-Pins' : /Bernerie|Jeanne/.test(x.cinema) ? 'La Bernerie-en-Retz' : /Michel/.test(x.cinema) ? 'Saint-Michel-Chef-Chef' : 'Préfailles';
+  page({ chemin: 'cinema/' + sl, cle: 'film', ville: vF, ici: '', haut: x.date > plus(auj, 6) ? '<p class="alerte">Pas de séance ces 7 prochains jours : la prochaine est ' + esc(jourL(x.date)) + '. <a href="/cinema/">Les films à l\'affiche cette semaine →</a></p>\n' : '', parent: ['cinema', 'Cinéma'], titre: f + ' · au cinéma près de Préfailles', h1: f, image: img,
     tete: '<script>(function(){var m=/[?&]j=(\\d{4}-\\d\\d-\\d\\d)/.exec(location.search);if(m)location.replace("/"+(/[?&]via=partage/.test(location.search)?"?via=partage":"")+"#cine-"+m[1]);})();</script>\n',
     desc: desc, intro: 'Les séances de ' + esc(f) + ' dans les cinémas autour de Préfailles.', corps: corps, app: '#cine-' + x.date, bouton: 'Toutes les séances, avec les affiches' });
   FILM_PAGES.push(sl);
@@ -270,8 +280,8 @@ function corpsMarees(nom, port) {
     '<h2>Les 14 prochains jours</h2>\n<table><thead><tr><th>Jour</th><th>Basse mer</th><th>Pleine mer</th><th>Coef.</th></tr></thead><tbody>';
   for (var k = 0; k < 14; k++) {
     var j = plus(auj, k), T = A.tidesOfDay(j), bm = T.filter(function (e) { return e.k === 'BM'; }), pm = T.filter(function (e) { return e.k === 'PM'; });
-    var f = function (L) { return L.map(function (e) { return heure(e.ms) + ' (' + e.h.toFixed(1).replace('.', ',') + ' m)'; }).join('<br>'); };
-    c += '<tr><td>' + esc(cap(jourL(j))) + '</td><td>' + f(bm) + '</td><td>' + f(pm) + '</td><td>' + (A.maxCoef(j) || '') + '</td></tr>';
+    var f = function (L) { return L.map(function (e) { return heure(e.ms) + ' <small>' + e.h.toFixed(1).replace('.', ',') + ' m</small>'; }).join('<br>'); }, dd = new Date(j + 'T12:00:00Z');
+    c += '<tr><td><b>' + DJ[dd.getUTCDay()] + '</b> ' + dd.getUTCDate() + ' ' + dd.toLocaleDateString('fr-FR', { month: 'short', timeZone: 'UTC' }) + '</td><td>' + f(bm) + '</td><td>' + f(pm) + '</td><td>' + (A.maxCoef(j) ? '<span class="co">' + A.maxCoef(j) + '</span>' : '') + '</td></tr>';
   }
   c += '</tbody></table>\n<p class="intro">Heures de Paris, calculées pour le port de Pornic (données SHOM)' + (port ? '' : ' : à ' + esc(nom) + ', la mer monte et descend à quelques minutes près') + '. À titre indicatif, ne pas utiliser pour la navigation.</p>\n' +
     '<h2>Grandes marées à venir</h2>\n' + (GM.length ? '<ul class="liste">' + GM.map(function (x) { var bm = A.tidesOfDay(x[0]).filter(function (e) { return e.k === 'BM'; }); return '<li><b>' + esc(cap(jourL(x[0]))) + ' · coefficient ' + x[1] + '</b><small>Basse mer ' + hm(bm) + ' : le bon moment pour la pêche à pied commence environ 2 h avant.</small></li>'; }).join('') + '</ul>' : '<p>Pas de coefficient de 90 ou plus dans les 45 prochains jours.</p>') +
@@ -292,7 +302,6 @@ MAREES.forEach(function (m) {
 });
 
 // ---------- Lieux : restaurants, marchés, plages ----------
-var DJ = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
 var horaires = function (a) {
   if (!a.open || !a.open.length) return '';
   var g = {}; a.open.forEach(function (o) { var k = o.hours + '|' + o.from + '|' + o.to; (g[k] = g[k] || []).push(o.days); });
@@ -301,7 +310,11 @@ var horaires = function (a) {
     return (d.length === 7 ? 'tous les jours' : d.map(function (x) { return DJ[+x]; }).join(' ')) + ' ' + p[0] + per; }).join(' ; ');
 };
 var parVille = function (L) { var t = {}; L.forEach(function (a) { (t[a.town] = t[a.town] || []).push(a); }); return Object.keys(t).sort(function (a, b) { return (a === 'Préfailles' ? 0 : a === 'La Plaine-sur-Mer' ? 1 : a === 'Pornic' ? 2 : 3) - (b === 'Préfailles' ? 0 : b === 'La Plaine-sur-Mer' ? 1 : b === 'Pornic' ? 2 : 3) || a.localeCompare(b); }).map(function (v) { return [v, t[v]]; }); };
-var lieuLi = function (a, avecH) { var h = avecH ? horaires(a) : ''; return '<li><b>' + esc(a.n) + '</b><small>' + esc([a.addr || a.town, a.tel].filter(Boolean).join(' · ')) + '</small>' + (h ? '<small>' + esc(h) + '</small>' : '') + (a.season ? '<small>' + esc(a.season) + '</small>' : '') + (a.d ? '<small>' + esc(a.d) + '</small>' : '') + '</li>'; };
+var KL = { restaurant: 'Restaurant', creperie: 'Crêperie', bar: 'Bar', marche: 'Marché', glacier: 'Glacier', boulangerie: 'Boulangerie' };
+var lieuLi = function (a, avecH) { var h = avecH ? horaires(a) : '';
+  if (avecH) { var mar = a.cat === 'marche', ligne = mar ? h : [KL[a.kind] || '', a.town].filter(Boolean).join(' · '), det = [a.addr || a.town, a.tel, mar ? '' : h && 'Horaires : ' + h, a.season, a.d].filter(Boolean);
+    return '<li><b>' + esc(a.n) + '</b><small>' + esc(ligne || a.town) + '</small>' + (det.length ? '<details><summary>' + (mar ? 'Adresse' : 'Horaires et adresse') + '</summary>' + det.map(function (x) { return '<small>' + esc(x) + '</small>'; }).join('') + '</details>' : '') + '</li>'; }
+  return '<li><b>' + esc(a.n) + '</b><small>' + esc([a.addr || a.town, a.tel].filter(Boolean).join(' · ')) + '</small>' + (h ? '<small>' + esc(h) + '</small>' : '') + (a.season ? '<small>' + esc(a.season) + '</small>' : '') + (a.d ? '<small>' + esc(a.d) + '</small>' : '') + '</li>'; };
 var blocsVille = function (L, avecH) { return parVille(L).map(function (v) { return '<h2>' + esc(v[0]) + '</h2>\n<ul class="liste">' + v[1].sort(function (a, b) { return a.n.localeCompare(b.n); }).map(function (a) { return lieuLi(a, avecH); }).join('') + '</ul>'; }).join('\n'); };
 var RESTOS = A.ACTS.filter(function (a) { return a.cat === 'saveurs' && (a.kind === 'restaurant' || a.kind === 'creperie'); });
 page({ chemin: 'restaurants', titre: 'Restaurants à Préfailles, La Plaine-sur-Mer et Pornic : adresses et horaires', h1: 'Restaurants et crêperies autour de Préfailles',
@@ -382,7 +395,9 @@ COMMUNES.forEach(function (c) {
   var act = {}; lieux.forEach(function (a) { if (['saveurs', 'marche', 'plage'].indexOf(a.cat) < 0) (act[a.cat] = act[a.cat] || []).push(a); });
   if (ev.length + lieux.length < 15) return;
   var liste = function (L, h) { return '<ul class="liste">' + L.sort(function (a, b) { return a.n.localeCompare(b.n); }).map(function (a) { return lieuLi(a, h); }).join('') + '</ul>'; };
-  var corps = '<h2>Agenda : les 14 prochains jours à ' + esc(nom) + '</h2>\n' + (ev.length ? '<ul class="liste">' + ev.map(function (e) { return '<li><b>' + esc(e.title) + '</b><small>' + esc([cap(jourL(e.date > auj ? e.date : auj)) + (e.end && e.end > e.date ? ' (jusqu\'au ' + jourL(e.end) + ')' : ''), e.time, e.place].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</li>'; }).join('') + '</ul>' : '<p>Rien d\'annoncé dans la commune même ces 14 prochains jours : <a href="/agenda/">voir l\'agenda des alentours</a>.</p>') + '\n';
+  var dw = new Date(auj + 'T12:00:00Z').getUTCDay(), wd = dw === 6 ? [auj, plus(auj, 1)] : dw === 0 ? [auj] : (function () { var v = plus(auj, (5 - dw + 7) % 7); return [v, plus(v, 1), plus(v, 2)]; })();
+  var weL = ev.filter(function (e) { return wd.some(function (j) { return e.date <= j && (e.end || e.date) >= j; }); }).sort(function (a, b) { return (a.end ? 1 : 0) - (b.end ? 1 : 0) || a.date.localeCompare(b.date) || String(a.time).localeCompare(String(b.time)); }).slice(0, 5);
+  var corps = (weL.length ? '<h2>Ce week-end à ' + esc(nom) + '</h2>\n<ul class="liste">' + weL.map(function (e) { return '<li class="ev"><span class="h">' + esc(DJ[new Date((e.date > wd[0] ? e.date : wd[0]) + 'T12:00:00Z').getUTCDay()]) + '</span><div><b>' + (evUrl(e) ? '<a href="' + evUrl(e) + '">' + esc(e.title) + '</a>' : esc(e.title)) + '</b><small>' + esc([e.time, e.place].filter(Boolean).join(' · ')) + '</small></div></li>'; }).join('') + '</ul>\n' : '') + '<h2>Agenda : les 14 prochains jours à ' + esc(nom) + '</h2>\n' + (ev.length ? '<ul class="liste">' + ev.map(function (e) { return '<li><b>' + esc(e.title) + '</b><small>' + esc([cap(jourL(e.date > auj ? e.date : auj)) + (e.end && e.end > e.date ? ' (jusqu\'au ' + jourL(e.end) + ')' : ''), e.time, e.place].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</li>'; }).join('') + '</ul>' : '<p>Rien d\'annoncé dans la commune même ces 14 prochains jours : <a href="/agenda/">voir l\'agenda des alentours</a>.</p>') + '\n';
   if (ci.length) { var films = {}; ci.forEach(function (x) { (films[x.film] = films[x.film] || []).push(x); });
     corps += '<h2>Cinéma cette semaine</h2>\n<ul class="liste">' + Object.keys(films).sort().map(function (f) { return '<li><b>' + esc(f) + '</b><small>' + esc(films[f].map(function (x) { return cap(jourL(x.date)).replace(/ \d{4}$/, '') + ' ' + x.times.join(', '); }).slice(0, 4).join(' · ')) + '</small></li>'; }).join('') + '</ul>\n<p><a href="/cinema/">Toutes les séances</a></p>\n'; }
   if (mar.length) corps += '<h2>Marchés</h2>\n' + liste(mar, true) + '\n';

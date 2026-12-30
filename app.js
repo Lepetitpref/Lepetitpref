@@ -195,7 +195,7 @@ function actOK(a){if(/^(petits|enfants|ados)$/.test(S.who)&&ADULTE(a))return fal
 function defaultStay(){const t=today();let d=t;if(dow(t)===6||dow(t)===0)return[t,dow(t)===6?addDays(t,1):t];while(dow(d)!==5)d=addDays(d,1);return[d,addDays(d,2)];}
 
 /* ---------- partage et copie ---------- */
-document.addEventListener("click",e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();
+document.addEventListener("click",e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();S.instNow=true;
   /* le lien n'apparaît qu'une fois : celui de la chose partagée, sinon celui du site */
   let url=b.dataset.url||SITEU;const site=/^https:\/\/lepetitpref\.fr\/?(\?[^#]*)?(#.*)?$/.test(url);
   if(site&&BASE.k!=="prefailles"&&!/ici=/.test(url))url=siteUrl((url.match(/#.*$/)||[""])[0]);
@@ -271,7 +271,7 @@ function icsFile(o){const p2=n=>String(n).padStart(2,"0"),D=d=>d.replace(/-/g,""
   else{const e=new Date((o.end||o.d)+"T12:00:00Z");e.setUTCDate(e.getUTCDate()+1);dt=`DTSTART;VALUE=DATE:${D(o.d)}\r\nDTEND;VALUE=DATE:${e.toISOString().slice(0,10).replace(/-/g,"")}`;}
   const now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
   return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Le Petit Pref//FR","CALSCALE:GREGORIAN","BEGIN:VEVENT",`UID:${now}-${Math.random().toString(36).slice(2)}@lepetitpref.fr`,`DTSTAMP:${now}`,dt,`SUMMARY:${esc2(o.t)}`,o.loc?`LOCATION:${esc2(o.loc)}`:"",o.desc?`DESCRIPTION:${esc2(o.desc)}`:"",o.url?`URL:${o.url}`:"","END:VEVENT","END:VCALENDAR"].filter(Boolean).join("\r\n");}
-function icsGo(v){let o;try{o=JSON.parse(decodeURIComponent(v));}catch(e){return;}ppHit2("act-calendrier");{const t=String(o.t||""),f=t.match(/^Ciné : (.+)$/),ev=f?null:(S.events||[]).find(e=>e.title===t&&(!o.d||e.date<=o.d));ppF("fa",f?"c-"+ppSlug(f[1]):ev&&/^[\w-]+$/.test(ev.id)?"e-"+ev.id:"");}ppHit("actv-"+curView()+"-"+ppJour());
+function icsGo(v){let o;try{o=JSON.parse(decodeURIComponent(v));}catch(e){return;}ppHit2("act-calendrier");S.instNow=true;{const t=String(o.t||""),f=t.match(/^Ciné : (.+)$/),ev=f?null:(S.events||[]).find(e=>e.title===t&&(!o.d||e.date<=o.d));ppF("fa",f?"c-"+ppSlug(f[1]):ev&&/^[\w-]+$/.test(ev.id)?"e-"+ev.id:"");}ppHit("actv-"+curView()+"-"+ppJour());
   const txt=icsFile(o),name=(o.t||"evenement").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^\w]+/g,"-").replace(/^-|-$/g,"").slice(0,40).toLowerCase()+".ics";
   const blob=new Blob([txt],{type:"text/calendar;charset=utf-8"});const u=URL.createObjectURL(blob);
   const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),8000);
@@ -2263,6 +2263,9 @@ function openMenu(){closeOverlays();const c=curView(),g=gActive();
 /* ---------- actions des vues (délégation) ---------- */
 const ACT={
   gbye:()=>{S.gw=null;render();},
+  gday:v=>{S.gw=null;setFaire("jour",v);S.more={};render();scrollTo(0,0);},
+  instgo:()=>{ppHit2("instcarte-clic");S.instNow=false;try{localStorage.setItem("pp-instx",String(Date.now()));}catch(e){}installGo();},
+  instx:()=>{S.instNow=false;try{localStorage.setItem("pp-instx",String(Date.now()));}catch(e){}render();},
   athm:v=>{S.athm=v;render();},
   pjump:v=>{const el=document.getElementById(v);if(!el)return;const nav=document.querySelector(".subnav");const off=nav?(parseFloat(getComputedStyle(nav).top)||0)+nav.offsetHeight+6:160;
     scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});},
@@ -2411,12 +2414,17 @@ window.addEventListener("error",()=>ppOnce("erreur-js"));
 document.addEventListener("click",e=>{if(e.target.closest("[data-share],.sh.wa")){ppHit("partage-"+ppJour());ppHit("partage");}},true);
 /* arrivée par un lien partagé depuis le site (?via=partage) : un total par jour, puis le marqueur est retiré de l'adresse */
 /* arrivée depuis une page pour Google (?via=g-<type>) : compter, puis bandeau de bienvenue (une seule fois par téléphone) */
-try{const u=new URL(location.href),via=u.searchParams.get("via")||"",m=/^g-([a-z-]{2,24})$/.exec(via);if(m){ppHit2("arrivee-g");ppHit("arrivee-g-"+m[1]+"-"+ppJour());ppVu._via="google";if(!localStorage.getItem("pp-gvu")){S.gw=m[1];localStorage.setItem("pp-gvu","1");}u.searchParams.delete("via");history.replaceState(history.state,"",u.pathname+u.search+u.hash);}}catch(e){}
+try{const u=new URL(location.href),via=u.searchParams.get("via")||"",m=/^g-([a-z-]{2,24})$/.exec(via);if(m){ppHit2("arrivee-g");ppHit("arrivee-g-"+m[1]+"-"+ppJour());ppVu._via="google";if(!localStorage.getItem("pp-gvu")){S.gw=m[1];localStorage.setItem("pp-gvu",ppJour());}u.searchParams.delete("via");history.replaceState(history.state,"",u.pathname+u.search+u.hash);}}catch(e){}
 try{const u=new URL(location.href),via=u.searchParams.get("via")||"";if(via==="partage"||/^(qr|affiche|fb|insta|flyer|mail)(-[a-z0-9]{1,20})?$/.test(via)){if(via==="partage"){ppHit("arrivee-partage-"+ppJour());ppVu._via="partage";}else{ppHit("arrivee-"+via+"-"+ppJour());ppHit("arrivee-"+via);ppVu._via="campagne";}u.searchParams.delete("via");history.replaceState(history.state,"",u.pathname+u.search+u.hash);}}catch(e){}
 document.addEventListener("click",e=>{if(e.target.closest("#instNow,#instNow2,.menu-install,a[href=\"#installer\"]"))ppHit("clic-installer-"+ppType()+"-"+ppJour());
   if(deferredPrompt&&e.target.closest(".menu-install")){e.preventDefault();closeOverlays();installGo();}},true);
 /* bandeau de bienvenue pour qui arrive d'une page trouvée sur Google : trois raccourcis selon la page d'origine */
-function gBan(){if(!S.gw)return"";const t=S.gw,W=["#ce-week-end","Que faire ce week-end"],R=["#manger","Restos ouverts"],C=["#cine","Le ciné"],M=["#mer","Marées et météo"],L=/^(cinema|film)/.test(t)?[W,R,M]:/^(restaurants|marches)/.test(t)?[W,C,M]:[W,R,C];
+/* proposition d'installation au bon moment : 2e jour de visite d'un appareil venu de Google, ou juste après « Ajouter au calendrier » / « Partager » ; fermée = pas avant 30 jours */
+function instAsk(){try{if(STANDALONE()||curView()==="installer")return false;if(Date.now()-(+localStorage.getItem("pp-instx")||0)<30*864e5)return false;const g=localStorage.getItem("pp-gvu");return !!(S.instNow||(g&&g!==ppJour()));}catch(e){return false;}}
+function instCard(){if(!instAsk())return"";if(!S.instSeen){S.instSeen=1;ppHit2("instcarte-vue");}
+  return `<div class="g-ban" role="note"><p><b>Vous revenez ?</b> Gardez Le Petit Préf à côté de vos apps : un toucher, et vous y êtes.</p><div class="g-q"><button type="button" class="g-a" data-act="instgo">Comment faire (10 s) →</button></div><button type="button" class="g-x" data-act="instx" aria-label="Fermer">✕</button></div>`;}
+function gBanEv(d){return `<div class="g-ban g-ev" role="note"><p><b>Bienvenue dans Le Petit Préf !</b> Le même jour : les autres sorties, la marée et le ciné. Gratuit, sans compte.</p><div class="g-q">${d?`<button type="button" class="g-a" data-act="gday" data-v="${esc(d)}">Ce jour-là →</button>`:""}<a class="g-a" href="#ce-week-end">Ce week-end →</a><a class="g-a" href="#cine">Le ciné →</a></div><button type="button" class="g-x" data-act="gbye" aria-label="Fermer">✕</button></div>`;}
+function gBan(){if(!S.gw||S.gw==="evenement")return instCard();const t=S.gw,W=["#ce-week-end","Que faire ce week-end"],R=["#manger","Restos ouverts"],C=["#cine","Le ciné"],M=["#mer","Marées et météo"],L=/^mar/.test(t)?[W,["#plages","Les plages"],R]:/^(cinema|film)/.test(t)?[W,R,M]:/^(restaurants|marches)/.test(t)?[W,C,M]:[W,R,C];
   return `<div class="g-ban" role="note"><p><b>Bienvenue dans Le Petit Préf</b> : tout ce qui se passe autour de ${esc(BASE.n)}, mis à jour chaque matin. Gratuit, sans compte.</p><div class="g-q">${L.map(x=>`<a class="g-a" href="${x[0]}">${esc(x[1])} →</a>`).join("")}</div><button type="button" class="g-x" data-act="gbye" aria-label="Fermer">✕</button></div>`;}
 function render(){if(MAPFULL){S.renderLater=true;return;}rail();const v=curView();
   /* en arrivant sur l'Agenda depuis une autre page : « Tout » (sauf si un lien a choisi une période, ex. « aujourd'hui » depuis l'accueil) */
@@ -2432,7 +2440,7 @@ function render(){if(MAPFULL){S.renderLater=true;return;}rail();const v=curView(
   if(fo){const el=document.getElementById(fo);if(el&&(el.closest("form")||el.id==="q"))el.focus({preventScroll:true});}
   window.scrollTo({top:sy,behavior:"instant"});
   after[v]&&after[v]();requestAnimationFrame(spyTick);
-  $$("#main .filters .chips, #main .mday").forEach(r=>{const c=r.querySelector('[aria-pressed="true"]');if(c&&(c.offsetLeft+c.offsetWidth>r.scrollLeft+r.clientWidth-8||c.offsetLeft<r.scrollLeft))r.scrollLeft=Math.max(0,c.offsetLeft-24);});if(S.jumpTo){const j=S.jumpTo;S.jumpTo=null;setTimeout(()=>ACT.pjump(j),80);}if(S.evOpen&&S.events){const d=document.querySelector(`details[data-ev="${S.evOpen}"]`);S.evOpen=null;if(d){d.open=true;setTimeout(()=>scrollUnder(d),120);}else toast("Cet événement est passé ou n'est plus annoncé");}if(S.spotOpen){const id=S.spotOpen;S.spotOpen=null;S.pOpen.spot=id;setTimeout(()=>ACT.spot(id),700);}VPREV=v;}
+  $$("#main .filters .chips, #main .mday").forEach(r=>{const c=r.querySelector('[aria-pressed="true"]');if(c&&(c.offsetLeft+c.offsetWidth>r.scrollLeft+r.clientWidth-8||c.offsetLeft<r.scrollLeft))r.scrollLeft=Math.max(0,c.offsetLeft-24);});if(S.jumpTo){const j=S.jumpTo;S.jumpTo=null;setTimeout(()=>ACT.pjump(j),80);}if(S.evOpen&&S.events){const d=document.querySelector(`details[data-ev="${S.evOpen}"]`);S.evOpen=null;if(d){d.open=true;if(S.gw==="evenement"){const ev=(S.events||[]).find(x=>x.id===d.dataset.ev);d.insertAdjacentHTML("afterend",gBanEv(ev&&ev.date>today()?ev.date:""));S.gw=null;}setTimeout(()=>scrollUnder(d),120);}else{if(S.gw==="evenement")S.gw="agenda";toast("Cet événement est passé ou n'est plus annoncé");}}if(S.spotOpen){const id=S.spotOpen;S.spotOpen=null;S.pOpen.spot=id;setTimeout(()=>ACT.spot(id),700);}VPREV=v;}
 after.sejour=()=>bindInstall();
 /* arrivée sur #spots ou #peche : la page Mer s'ouvre sur la bonne partie (une fois par changement d'adresse) */
 const partJump=()=>{const h=location.hash.slice(1),id={spots:"s-spots",naviguer:"s-nav",peche:"s-peche"}[h];if(!id||S.jumped===h)return;S.jumped=h;
