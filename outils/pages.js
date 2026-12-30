@@ -89,7 +89,7 @@ var CSS = ':root{--bg:#f6f6f3;--card:#fff;--ink:#1c1d22;--muted:#5d6068;--line:#
   '.liste li.ev{display:grid;grid-template-columns:3.4em 1fr;column-gap:10px}.liste .h{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px;padding-top:2px}' +
   '.liste details summary{color:var(--accent);font-size:14px;min-height:44px;display:flex;align-items:center;cursor:pointer}.liste details small{display:block}' +
   'td small{color:var(--muted);font-size:13px;margin-left:4px;white-space:nowrap}td:first-child{white-space:nowrap;line-height:1.35}td{padding:10px 8px!important;vertical-align:top}thead th{background:#e4eef5!important}.co{display:inline-block;min-width:34px;text-align:center;padding:3px 6px;border-radius:8px;background:#e4eef5;color:var(--accent);font-weight:600}@media (prefers-color-scheme:dark){thead th{background:#1a2a36!important}.co{background:#1a2a36;color:#8fc0e6}}' +
-  '.suite{margin:0;padding:10px 14px;border-top:1px solid var(--line)}.btn2{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent);text-decoration:none}details.plus{padding:0 14px 6px}details.plus>summary{min-height:44px;display:flex;align-items:center;color:var(--muted);font-size:14px;cursor:pointer}details.plus .liste{border:0!important;margin:0}' +
+  '.suite{margin:0;padding:10px 14px;border-top:1px solid var(--line)}.btn2{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent);text-decoration:none}details.plus{padding:0 0 6px}details.plus>summary{padding:0 14px;min-height:44px;display:flex;align-items:center;color:var(--muted);font-size:14px;cursor:pointer}details.plus .liste{border:0!important;margin:0}' +
   '.alerte{background:#fff4e0;border:1px solid #f0d49a;border-radius:12px;padding:10px 14px;font-size:15px}@media (prefers-color-scheme:dark){.alerte{background:#3a2e17;border-color:#6b5426}}' +
   '.cta{margin:14px 0}.cta small.promesse{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:13px;margin-top:8px}' +
   '.barre{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.06);z-index:9}.barre[hidden]{display:none}.barre img{border-radius:8px}.barre span{flex:1;line-height:1.2}.barre small{display:block;color:var(--muted);font-size:13px}.barre .btn{min-height:44px;padding:0 14px}body.a-barre{padding-bottom:72px}' +
@@ -129,8 +129,8 @@ var tete = function (o, ville, rub) {
     '<h1>' + esc(o.h1) + '</h1>\n<p class="intro">' + o.intro + '</p>\n';
 };
 var couper = function (c, app) { return c.replace(/<ul class="liste">([\s\S]*?)<\/ul>/g, function (m, inn) { var L = inn.split(/(?=<li[ >])/).filter(function (x) { return x.trim(); }); if (L.length <= 10) return m; var r = L.length - 8;
-  return '<ul class="liste">' + L.slice(0, 8).join('') + '</ul><p class="suite"><a class="btn2" data-o="suite" href="' + LIEN(app) + '">Voir les ' + r + ' autres dans l\'app →</a></p><details class="plus"><summary>ou les afficher ici</summary><ul class="liste">' + L.slice(8).join('') + '</ul></details>'; }); };
-var blocs = function (c) { return c.replace(/<h2>([^<]*(?:<[^h\/][^>]*>[^<]*<\/[^>]+>[^<]*)*)<\/h2>\s*(<ul class="liste">[\s\S]*?<\/ul>(?:<p class="suite">[\s\S]*?<\/details>)?|<table[\s\S]*?<\/table>)/g, '<section class="blk"><h2>$1</h2>$2</section>'); };
+  return '<ul class="liste">' + L.slice(0, 8).join('') + '</ul><p class="suite"><a class="btn2" data-o="suite" href="' + LIEN(app) + '">Voir les ' + r + ' autres dans l\'app →</a></p><details class="plus"><summary>ou les afficher ici</summary><ul class="liste">' + L.slice(8).join('') + '</ul></details><!--/plus-->'; }); };
+var blocs = function (c) { return c.replace(/<h2>([^<]*(?:<[^h\/][^>]*>[^<]*<\/[^>]+>[^<]*)*)<\/h2>\s*(<ul class="liste">[\s\S]*?<\/ul>(?:<p class="suite">[\s\S]*?<!--\/plus-->)?|<table[\s\S]*?<\/table>)/g, '<section class="blk"><h2>$1</h2>$2</section>'); };
 var LIEN = function (h) { return '/' + h; };
 var avecEncart = function (corps, app, ville, fin) { if (fin) return corps + '\n' + ENCART(app, ville); var i1 = corps.indexOf('<h2'), i = corps.indexOf('<h2', i1 + 3); if (i < 0) i = i1; return i > 0 ? corps.slice(0, i) + ENCART(app, ville) + corps.slice(i) : corps + '\n' + ENCART(app, ville); };
 // Installation : vraie fenêtre sur Android (même manifeste que l'app) ; ailleurs (iPhone…) la page Installer de l'app, qui montre les gestes en images
@@ -148,7 +148,7 @@ var PROCHE = ['Préfailles', 'La Plaine-sur-Mer', 'Pornic', 'Saint-Michel-Chef-C
 var evDuJour = function (j) { return EV.filter(function (e) { return e.date <= j && (e.end || e.date) >= j && (!e.days || e.days.indexOf(new Date(j + 'T12:00:00Z').getUTCDay()) >= 0); }); };
 var evUrl = function (e) { return /^[a-z0-9-]+$/.test(e.id) ? '/evenement/' + e.id + '/' : ''; };
 var hDeb = function (t) { return String(t || '').split(/[–-]/)[0].trim(); };
-var evLi = function (e) { return '<li class="ev" id="ev-' + esc(e.id) + '"><span class="h">' + esc(hDeb(e.time)) + '</span><div><b>' + (evUrl(e) ? '<a href="' + evUrl(e) + '">' + esc(e.title) + '</a>' : esc(e.title)) + '</b><small>' + esc([/[–-]/.test(e.time || '') ? e.time : '', e.place, e.town].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</div></li>'; };
+var evLi = function (e) { return '<li class="ev" id="ev-' + esc(e.id) + '"><span class="h">' + esc(hDeb(e.time)) + '</span><div><b>' + (evUrl(e) ? '<a href="' + evUrl(e) + '">' + esc(e.title) + '</a>' : esc(e.title)) + '</b><small>' + esc([/[–-]/.test(e.time || '') ? 'jusqu\'à ' + String(e.time).split(/[–-]/)[1].trim() : '', e.place, e.town].filter(Boolean).join(' · ')) + '</small>' + (e.desc ? '<small>' + esc(e.desc) + '</small>' : '') + '</div></li>'; };
 var corpsAg = '';
 jours14.forEach(function (j) {
   var L = evDuJour(j).filter(function (e) { return !e.end || e.date === j; }); // les expos sur plusieurs jours seulement le 1er jour
@@ -204,7 +204,7 @@ EVP.forEach(function (e) {
   var url = SITE + '/evenement/' + e.id + '/';
   var quand = cap(jourL(e.date)) + (e.end && e.end > e.date ? ' au ' + jourL(e.end) : '') + (e.time ? ', ' + e.time : '');
   var ou = [e.place, e.place === e.town ? '' : e.town].filter(Boolean).join(', ');
-  var memeJour = EV.filter(function (x) { return x.id !== e.id && x.date === e.date && PROCHE.indexOf(x.town) >= 0; }).slice(0, 6);
+  var memeJour = EV.filter(function (x) { return x.id !== e.id && x.date === e.date && PROCHE.indexOf(x.town) >= 0; }).sort(function (a, b) { var h = function (x) { var m = /^(\d{1,2})h(\d{2})?/.exec(x.time || ''); return m ? +m[1] * 60 + +(m[2] || 0) : 9999; }; return h(a) - h(b); }).slice(0, 6);
   var dd = new Date((e.date > auj ? e.date : auj) + 'T12:00:00Z'), dcol = '<div class="dl"><small>' + dd.toLocaleDateString('fr-FR', { weekday: 'short', timeZone: 'UTC' }) + '</small><b>' + dd.getUTCDate() + '</b><small>' + dd.toLocaleDateString('fr-FR', { month: 'short', timeZone: 'UTC' }) + '</small></div>';
   var corps = '<div class="fiche ev">' + dcol + '<div class="fc">' +
     '<p><b>Quand</b> : ' + esc(quand) + '</p>' +
@@ -260,7 +260,7 @@ Array.from(new Set(CI.map(function (c) { return c.film; }))).forEach(function (f
       return '<h2>' + esc(cap(jourL(j))) + '</h2>\n<ul class="liste">' + S.filter(function (c) { return c.date === j; }).map(function (c) { return '<li><b>' + esc((c.times || []).join(', ')) + '</b><small>' + esc([nomCine(c.cinema), c.version].filter(Boolean).join(' · ')) + '</small></li>'; }).join('') + '</ul>'; }).join('\n') +
     '\n<p class="intro">Horaires repris des programmes des salles ; en cas de doute, vérifiez auprès du cinéma.</p>\n<p><a href="/cinema/">Tous les films de la semaine</a></p>';
   var desc = (f + ' au cinéma près de Préfailles : ' + salles.join(', ') + '. Prochaine séance ' + jourL(x.date) + ' à ' + (x.times || [])[0] + '.').slice(0, 300);
-  var vF = /Pornic|Retz/.test(x.cinema) ? 'Pornic' : /Brevin|Cinéjade/.test(x.cinema) ? 'Saint-Brevin-les-Pins' : /Bernerie|Jeanne/.test(x.cinema) ? 'La Bernerie-en-Retz' : /Michel/.test(x.cinema) ? 'Saint-Michel-Chef-Chef' : 'Préfailles';
+  var vF = /Bernerie|Jeanne/.test(x.cinema) ? 'La Bernerie-en-Retz' : /Pornic|Toiles/.test(x.cinema) ? 'Pornic' : /Brevin|Cinéjade/.test(x.cinema) ? 'Saint-Brevin-les-Pins' : /Bernerie|Jeanne/.test(x.cinema) ? 'La Bernerie-en-Retz' : /Michel/.test(x.cinema) ? 'Saint-Michel-Chef-Chef' : 'Préfailles';
   page({ chemin: 'cinema/' + sl, cle: 'film', ville: vF, ici: '', haut: x.date > plus(auj, 6) ? '<p class="alerte">Pas de séance ces 7 prochains jours : la prochaine est ' + esc(jourL(x.date)) + '. <a href="/cinema/">Les films à l\'affiche cette semaine →</a></p>\n' : '', parent: ['cinema', 'Cinéma'], titre: f + ' · au cinéma près de Préfailles', h1: f, image: img,
     tete: '<script>(function(){var m=/[?&]j=(\\d{4}-\\d\\d-\\d\\d)/.exec(location.search);if(m)location.replace("/"+(/[?&]via=partage/.test(location.search)?"?via=partage":"")+"#cine-"+m[1]);})();</script>\n',
     desc: desc, intro: 'Les séances de ' + esc(f) + ' dans les cinémas autour de Préfailles.', corps: corps, app: '#cine-' + x.date, bouton: 'Toutes les séances, avec les affiches' });
