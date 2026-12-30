@@ -1,5 +1,14 @@
 {
  "exact": {
+ "Bienvenue dans Le Petit Préf": "Welcome to Le Petit Préf",
+ "Glisse aujourd'hui →": "Surf & wind today →",
+ "Pêche à pied →": "Shore fishing →",
+ "Les sorties →": "What's on →",
+ "Restos ouverts →": "Open restaurants →",
+ "Marées du jour →": "Today's tides →",
+ "Ouvert aujourd'hui →": "Open today →",
+ "Ce week-end →": "This weekend →",
+ "Le ciné →": "Cinema →",
   "Une autre ville": "Another town",
   "Où": "Where",
   "Pas encore de note. Vous y êtes allé ?": "No rating yet. Have you been?",
@@ -1443,6 +1452,7 @@
   "Partager cette séance": "Share this screening"
  },
  "rules": [
+  ["^: tout ce qui se passe autour de (.+), mis à jour chaque matin\\. Gratuit, sans compte\\.$", ": everything happening around $1, updated every morning. Free, no account."],
   [
    "^Attention : force (\\d+) annoncée aujourd'hui dans le bulletin : surveillez les avis \\(BMS\\)\\.$",
    "Warning: force $1 forecast today in the bulletin: watch for warnings (BMS)."

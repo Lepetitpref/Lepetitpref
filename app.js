@@ -57,7 +57,7 @@ CINES.forEach(c=>{if(TOWN_KM[c.t]!=null)c.km=isBase(c.t)&&BASE.k!=="prefailles"?
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const LANG=(()=>{try{const v=localStorage.getItem("pp-lang");if(v)return v;}catch(e){}return /^fr/i.test(navigator.language||"fr")?"fr":"en";})();
+const LANG=(()=>{try{const v=localStorage.getItem("pp-lang");if(v)return v;}catch(e){}if(/[?&]via=g-/.test(location.search))return "fr";return /^fr/i.test(navigator.language||"fr")?"fr":"en";})();
 const F=(d,o)=>new Intl.DateTimeFormat(LANG==="en"?"en-GB":"fr-FR",{timeZone:TZ,...o}).format(d);
 const ymd=d=>new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const hm=d=>F(d,{hour:"2-digit",minute:"2-digit"}).replace(":","h");
@@ -2262,6 +2262,7 @@ function openMenu(){closeOverlays();const c=curView(),g=gActive();
 
 /* ---------- actions des vues (délégation) ---------- */
 const ACT={
+  gbye:()=>{S.gw=null;render();},
   athm:v=>{S.athm=v;render();},
   pjump:v=>{const el=document.getElementById(v);if(!el)return;const nav=document.querySelector(".subnav");const off=nav?(parseFloat(getComputedStyle(nav).top)||0)+nav.offsetHeight+6:160;
     scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});},
@@ -2409,9 +2410,14 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a)
 window.addEventListener("error",()=>ppOnce("erreur-js"));
 document.addEventListener("click",e=>{if(e.target.closest("[data-share],.sh.wa")){ppHit("partage-"+ppJour());ppHit("partage");}},true);
 /* arrivée par un lien partagé depuis le site (?via=partage) : un total par jour, puis le marqueur est retiré de l'adresse */
+/* arrivée depuis une page pour Google (?via=g-<type>) : compter, puis bandeau de bienvenue (une seule fois par téléphone) */
+try{const u=new URL(location.href),via=u.searchParams.get("via")||"",m=/^g-([a-z-]{2,24})$/.exec(via);if(m){ppHit2("arrivee-g");ppHit("arrivee-g-"+m[1]+"-"+ppJour());ppVu._via="google";if(!localStorage.getItem("pp-gvu")){S.gw=m[1];localStorage.setItem("pp-gvu","1");}u.searchParams.delete("via");history.replaceState(history.state,"",u.pathname+u.search+u.hash);}}catch(e){}
 try{const u=new URL(location.href),via=u.searchParams.get("via")||"";if(via==="partage"||/^(qr|affiche|fb|insta|flyer|mail)(-[a-z0-9]{1,20})?$/.test(via)){if(via==="partage"){ppHit("arrivee-partage-"+ppJour());ppVu._via="partage";}else{ppHit("arrivee-"+via+"-"+ppJour());ppHit("arrivee-"+via);ppVu._via="campagne";}u.searchParams.delete("via");history.replaceState(history.state,"",u.pathname+u.search+u.hash);}}catch(e){}
 document.addEventListener("click",e=>{if(e.target.closest("#instNow,#instNow2,.menu-install,a[href=\"#installer\"]"))ppHit("clic-installer-"+ppType()+"-"+ppJour());
   if(deferredPrompt&&e.target.closest(".menu-install")){e.preventDefault();closeOverlays();installGo();}},true);
+/* bandeau de bienvenue pour qui arrive d'une page trouvée sur Google : trois raccourcis selon la page d'origine */
+function gBan(){if(!S.gw)return"";const t=S.gw,L=/^mar/.test(t)?[["#spots","Glisse aujourd'hui"],["#peche","Pêche à pied"],["#agenda","Les sorties"]]:/^(cinema|film)/.test(t)?[["#agenda","Les sorties"],["#manger","Restos ouverts"],["#mer","Marées du jour"]]:/^(restaurants|marches)/.test(t)?[["#manger","Ouvert aujourd'hui"],["#agenda","Les sorties"],["#mer","Marées du jour"]]:[["#ce-week-end","Ce week-end"],["#mer","Marées du jour"],["#cine","Le ciné"]];
+  return `<div class="g-ban" role="note"><p><b>Bienvenue dans Le Petit Préf</b> : tout ce qui se passe autour de ${esc(BASE.n)}, mis à jour chaque matin. Gratuit, sans compte.</p><div class="g-q">${L.map(x=>`<a class="g-a" href="${x[0]}">${esc(x[1])} →</a>`).join("")}</div><button type="button" class="g-x" data-act="gbye" aria-label="Fermer">✕</button></div>`;}
 function render(){if(MAPFULL){S.renderLater=true;return;}rail();const v=curView();
   /* en arrivant sur l'Agenda depuis une autre page : « Tout » (sauf si un lien a choisi une période, ex. « aujourd'hui » depuis l'accueil) */
   if(FAIRE.includes(v)&&!FAIRE.includes(S.lastView)&&!S.whenKeep)setFaire("tout");
@@ -2420,7 +2426,7 @@ function render(){if(MAPFULL){S.renderLater=true;return;}rail();const v=curView(
   $$("#main form input,#main form select,#main form textarea,#q").forEach(el=>{if(el.id)keep[el.id]=el.type==="checkbox"?el.checked:el.value;});
   const open=[...$$("#main details[open] summary .row-title")].map(x=>x.textContent);
   const sy=window.scrollY;
-  $("#main").innerHTML=`<section class="view">${({sejour:vSejour,agenda:vAgenda,cine:vCine,activites:vActs,manger:vManger,mer:vMer,venir:vTransports,recherche:vSearch,apropos:vApropos,installer:vInstaller,pratique:vPratique,peche:vPeche,spots:vMer,naviguer:vMer,soirees:vSoirees,immobilier:vImmo})[v]()}</section>`;
+  $("#main").innerHTML=`<section class="view">${gBan()}${({sejour:vSejour,agenda:vAgenda,cine:vCine,activites:vActs,manger:vManger,mer:vMer,venir:vTransports,recherche:vSearch,apropos:vApropos,installer:vInstaller,pratique:vPratique,peche:vPeche,spots:vMer,naviguer:vMer,soirees:vSoirees,immobilier:vImmo})[v]()}</section>`;
   if(open.length)$$("#main details summary .row-title").forEach(x=>{if(open.includes(x.textContent))x.closest("details").open=true;});
   for(const[id,val]of Object.entries(keep)){const el=document.getElementById(id);if(!el)continue;if(el.type==="checkbox")el.checked=val;else el.value=val;}
   if(fo){const el=document.getElementById(fo);if(el&&(el.closest("form")||el.id==="q"))el.focus({preventScroll:true});}
