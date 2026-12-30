@@ -26,6 +26,7 @@ var empreinte = function (t) { return require('crypto').createHash('sha1').updat
 var CP = { 'Préfailles': '44770', 'La Plaine-sur-Mer': '44770', 'Pornic': '44210', 'Saint-Michel-Chef-Chef': '44730', 'Saint-Brevin-les-Pins': '44250', 'Chauvé': '44320', 'La Bernerie-en-Retz': '44760', 'Les Moutiers-en-Retz': '44760', 'Villeneuve-en-Retz': '44580', 'Chaumes-en-Retz': '44320', 'Saint-Père-en-Retz': '44320', 'Saint-Hilaire-de-Chaléons': '44680', 'Sainte-Pazanne': '44680', 'Corsept': '44560', 'Saint-Viaud': '44320', 'Vue': '44640', 'Paimbœuf': '44560' };
 
 function page(o) {
+  var ville = o.ville || 'Préfailles', rub = /^cinema/.test(o.chemin) ? 'cine' : /^(marees|plages)/.test(o.chemin) ? 'mer' : /^(restaurants|marches)/.test(o.chemin) ? 'food' : 'act';
   // o : chemin, titre, desc, h1, intro, corps, app (hash), ld (objets JSON-LD)
   var url = SITE + '/' + o.chemin + '/', emp = empreinte(o.titre + o.corps + JSON.stringify(o.ld || []).replace(/"startDate[^,]*,/g, ''));
   var et = ETAT[o.chemin] || {}; if (et.e !== emp) et = { e: emp, j: auj }; ETAT[o.chemin] = et;
@@ -37,12 +38,12 @@ function page(o) {
     '<meta property="article:modified_time" content="' + et.j + '">\n<meta property="og:title" content="' + esc(o.titre) + '">\n<meta property="og:description" content="' + esc(o.desc) + '">\n<meta property="og:url" content="' + url + '">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Le Petit Préf">\n<meta property="og:image" content="' + esc(o.image || SITE + '/images/partage.jpg?v=5') + '">\n' + (o.tete || '') +
     '<meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#121317" media="(prefers-color-scheme: dark)">\n<link rel="icon" href="/icons/icon-192.png" type="image/png">\n<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-title" content="Le Petit Préf">\n' +
     '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">\n' +
-    '<style>' + CSS + '</style>\n' + ld.map(function (x) { return '<script type="application/ld+json">' + JSON.stringify(x).replace(/</g, '\\u003c') + '</script>'; }).join('\n') + '\n</head>\n<body>\n' +
-    '<header class="top"><a class="marque" href="/">Le Petit Préf<small>Le carnet gratuit de Préfailles et alentours</small></a><a class="ouvrir" data-o="entete" href="/' + o.app + '">Ouvrir l\'app</a></header>\n<main>\n' +
-    '<nav class="fil"><a href="/">Accueil</a> › ' + (o.parent ? '<a href="/' + o.parent[0] + '/">' + esc(o.parent[1]) + '</a> › ' : '') + esc(o.h1) + '</nav>\n<h1>' + esc(o.h1) + '</h1>\n<p class="intro">' + o.intro + '</p>\n' + (o.haut || '') +
-    '<p class="cta"><a class="btn" data-o="haut" href="/' + o.app + '">' + esc(o.bouton || 'Voir dans Le Petit Préf') + ' →</a><small class="promesse">Gratuit · sans compte · sans pub · rien à télécharger</small></p>\n' + avecEncart(o.corps, o.app) + '\n' +
+    '<style>' + CSS + '</style>\n' + ld.map(function (x) { return '<script type="application/ld+json">' + JSON.stringify(x).replace(/</g, '\\u003c') + '</script>'; }).join('\n') + '\n</head>\n<body class="r-' + rub + '">\n' +
+    '<header class="top"><a class="marque" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 14.5c2.2-4.6 6.3-6.6 10.4-5.6-2.6.3-4.4 2-4.4 4.2 0 2.6 2.5 3.9 5.5 3.9 3.2 0 5.6-1.3 7.5-3.4"/></svg><span>Le <em>Petit Préf</em><small>Préfailles, Pornic et la côte de Jade</small></span></a><a class="ouvrir" data-o="entete" href="/' + o.app + '">Ouvrir l\'app</a></header>\n<main>\n' +
+    '<nav class="fil"><a href="/">Accueil</a> › ' + (o.parent ? '<a href="/' + o.parent[0] + '/">' + esc(o.parent[1]) + '</a> › ' : '') + esc(o.h1) + '</nav>\n' + hero(o, ville, rub) + (o.haut || '') +
+    '<p class="cta"><a class="btn" data-o="haut" href="/' + o.app + '">' + esc(o.bouton || 'Voir dans Le Petit Préf') + ' →</a><small class="promesse"><span>✓ Gratuit</span><span>✓ Sans compte</span><span>✓ Sans pub</span><span>✓ Rien à télécharger</span></small></p>\n' + avecEncart(o.corps, o.app, ville) + '\n' +
     '<p class="maj">Mis à jour le ' + esc(majP) + '. Le Petit Préf, carnet gratuit et sans publicité de Préfailles et des alentours : les informations viennent des communes, des offices de tourisme, des cinémas et des associations, qui restent la référence.</p>\n' +
-    '<nav class="autres"><b>Aussi sur Le Petit Préf :</b> ' + autres + '</nav>\n</main>\n' + "<script>(function(){if(!/(^|\\.)lepetitpref\\.fr$/.test(location.hostname))return;try{if(localStorage.getItem('pp-editeur')==='1'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent||''))return;}catch(e){return;}\nvar U='https://compteur.square-brook-9d65.workers.dev/hit?n=1&i=0&k=',j=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),P='" + (o.cle || o.chemin) + "',ok=0;\nfunction h(k){try{fetch(U+encodeURIComponent('quiz-pp-'+k),{method:'POST',cache:'no-store',keepalive:true}).catch(function(){});}catch(e){}}\nh('seo-brut-'+j);function go(){if(ok)return;ok=1;var r=document.referrer||'';h('seo-'+j);h('seo');h('seo-'+P+'-'+j);h('seo-source-'+(/google|bing|qwant|duckduckgo|ecosia|yahoo|yandex/i.test(r)?'moteur':r&&r.indexOf(location.hostname)<0?'site':'direct')+'-'+j);}\n['pointerdown','touchstart','keydown','wheel','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});setTimeout(go,10000);\ndocument.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,a.ouvrir,a.btn2');if(a&&a.getAttribute('href').charAt(0)==='/'){go();h('seo-vers-app-'+j);h('seo-vers-app-'+(a.getAttribute('data-o')||'autre')+'-'+j);}},true);\nwindow.ppH=function(k){go();h(k+'-'+j);};})();</script>" + INSTALL_JS + "" + '\n</body>\n</html>\n';
+    '<nav class="autres"><b>Aussi sur Le Petit Préf :</b> ' + autres + '</nav>\n</main>\n' + '<div class="barre" hidden><img src="/icons/icon-192.png" width="32" height="32" alt=""><span><b>Le Petit Préf</b><small>gratuit, sans compte</small></span><a class="btn" data-o="barre" href="/' + o.app + '">Ouvrir l\'app</a></div>\n' + "<script>(function(){if(!/(^|\\.)lepetitpref\\.fr$/.test(location.hostname))return;try{if(localStorage.getItem('pp-editeur')==='1'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent||''))return;}catch(e){return;}\nvar U='https://compteur.square-brook-9d65.workers.dev/hit?n=1&i=0&k=',j=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),P='" + (o.cle || o.chemin) + "',ok=0;\nfunction h(k){try{fetch(U+encodeURIComponent('quiz-pp-'+k),{method:'POST',cache:'no-store',keepalive:true}).catch(function(){});}catch(e){}}\nh('seo-brut-'+j);function go(){if(ok)return;ok=1;var r=document.referrer||'';h('seo-'+j);h('seo');h('seo-'+P+'-'+j);h('seo-source-'+(/google|bing|qwant|duckduckgo|ecosia|yahoo|yandex/i.test(r)?'moteur':r&&r.indexOf(location.hostname)<0?'site':'direct')+'-'+j);}\n['pointerdown','touchstart','keydown','wheel','scroll'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});setTimeout(go,10000);\ndocument.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,a.ouvrir,a.btn2');if(a&&a.getAttribute('href').charAt(0)==='/'){go();h('seo-vers-app-'+j);h('seo-vers-app-'+(a.getAttribute('data-o')||'autre')+'-'+j);}},true);\nwindow.ppH=function(k){go();h(k+'-'+j);};})();</script>" + INSTALL_JS + "" + '\n</body>\n</html>\n';
   fs.mkdirSync(path.join(R, o.chemin), { recursive: true });
   fs.writeFileSync(path.join(R, o.chemin, 'index.html'), html);
   PAGES.push(o.chemin);
@@ -62,21 +63,43 @@ var CSS = ':root{--bg:#f6f6f3;--card:#fff;--ink:#1c1d22;--muted:#5d6068;--line:#
   'th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}th{color:var(--muted);font-weight:500;font-size:14px}' +
   'h3{font-size:17px;font-weight:600;margin:16px 0 4px}.fiche{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 14px;margin:12px 0}.fiche p{margin:10px 0}.liste b a{color:var(--ink)}' +
   '.maj{color:var(--muted);font-size:14px;margin-top:28px}.autres{font-size:15px;margin:16px 0 32px;line-height:2}.autres a{color:var(--accent)}a{color:var(--accent)}' +
-  '.marque small{display:block;font:400 13px "Inter Tight",system-ui,sans-serif;color:var(--muted);margin-top:1px}.ouvrir{background:var(--accent);color:#fff;padding:0 16px;border-radius:22px;white-space:nowrap}' +
-  '.cta small.promesse{display:block;color:var(--muted);font-size:14px;margin-top:8px}' +
-  '.encart{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:4px 16px 14px;margin:24px 0}.encart h2{margin-top:14px}.encart p{margin:8px 0}' +
-  '.encart-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px!important}.btn2{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:12px;border:1.5px solid var(--accent);color:var(--accent);font-weight:600;text-decoration:none}' +
+  '.marque{display:flex;align-items:center;gap:9px;font:500 22px/1.05 "Newsreader",Georgia,serif;color:var(--ink);text-decoration:none}.marque em{font-style:normal;color:var(--accent)}.marque svg{width:30px;height:30px;flex:none;fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round}' +
+  '.marque small{display:block;font:400 13px/1.3 "Inter Tight",system-ui,sans-serif;color:var(--muted);margin-top:2px}.ouvrir{min-height:40px!important;padding:0 14px;border-radius:20px;border:1.5px solid var(--accent);font-size:15px;white-space:nowrap}' +
+  '.r-act{--rub:#4a4f9a}.r-cine{--rub:#8a3d6b}.r-mer{--rub:#1d5b86}.r-food{--rub:#a0522d}@media (prefers-color-scheme:dark){.r-act{--rub:#a6aad8}.r-cine{--rub:#cda5bb}.r-mer{--rub:#5c9bd0}.r-food{--rub:#d6ab8c}}' +
+  '.hero{border-radius:16px;padding:18px 18px 16px;margin:10px 0 4px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--rub)}.hero h1{font-size:30px;margin:4px 0 6px}.hero .intro{margin:0}' +
+  '.hero.ph{min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;border:0;background-size:cover;background-position:center;color:#fff}.hero.ph .intro{color:rgba(255,255,255,.92)}.hero.ph h1{color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}' +
+  '.sur{font:600 12px/1.2 "Inter Tight",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--rub);margin:0}.hero.ph .sur{color:#fff;opacity:.95}.credit{font-size:12px;color:var(--muted);text-align:right;margin:2px 4px 0}' +
+  '.liste,.fiche{border-left:4px solid var(--rub)!important}h2::before{content:"";display:inline-block;width:18px;height:3px;border-radius:2px;background:var(--rub);vertical-align:middle;margin:0 8px 4px 0}.encart h2::before{display:none}' +
+  '.cta{margin:14px 0}.cta small.promesse{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:13px;margin-top:8px}' +
+  '.barre{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.06);z-index:9}.barre[hidden]{display:none}.barre img{border-radius:8px}.barre span{flex:1;line-height:1.2}.barre small{display:block;color:var(--muted);font-size:13px}.barre .btn{min-height:44px;padding:0 14px}body.a-barre{padding-bottom:72px}' +
+  '.encart{background:linear-gradient(135deg,#e8f1f7,var(--card) 70%);border:1px solid var(--line);border-radius:16px;padding:16px;margin:24px 0;overflow:hidden}@media (prefers-color-scheme:dark){.encart{background:linear-gradient(135deg,#1a2a36,var(--card) 70%)}}' +
+  '.enc-t{display:flex;gap:12px;align-items:flex-start}.enc-t>div{flex:1}.encart h2{margin:4px 0 10px;font-size:23px}.encart .sur{color:var(--accent)}.enc-img{width:112px;height:auto;flex:none;border:5px solid #1c1d22;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.18);transform:rotate(3deg);margin:4px 2px 0 0}' +
+  '.enc-l{list-style:none;padding:0;margin:0}.enc-l li{display:flex;gap:9px;align-items:baseline;margin:6px 0;font-size:15px;line-height:1.35}.enc-l i{width:9px;height:9px;border-radius:50%;flex:none;transform:translateY(-1px)}.d-mer{background:#1d5b86}.d-act{background:#4a4f9a}.d-food{background:#a0522d}' +
+  '.enc-b{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:14px 0 4px}.enc-b .btn{width:100%;justify-content:center;box-sizing:border-box}.enc-o{min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:none}.enc-n{font-size:13px;color:var(--muted);margin:0}' +
   '.ics{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;text-decoration:none;margin:4px 0 8px}';
-// Encadré « Le Petit Préf, c'est quoi ? » : avant le 2e titre de la page (milieu des longues pages), sinon à la fin
-var ENCART = function (app) { return '<aside class="encart"><h2>Le Petit Préf, c\'est quoi ?</h2><p>Le carnet de Préfailles et des alentours dans votre téléphone : agenda des sorties, cinéma, marées, météo de la mer, restos ouverts, cars et trains, pharmacie de garde, poubelles. <b>Gratuit, sans pub, sans compte</b>, mis à jour chaque matin.</p>' +
-  '<p class="encart-b"><a class="btn" data-o="encart" href="/' + app + '">Ouvrir l\'app →</a><a class="btn2" data-o="installer" href="/?ouvrir=installer" data-inst>L\'ajouter à mon écran d\'accueil</a></p>' +
-  '</aside>\n'; };
-var avecEncart = function (corps, app) { var i1 = corps.indexOf('<h2'), i = corps.indexOf('<h2', i1 + 3); if (i < 0) i = i1; return i > 0 ? corps.slice(0, i) + ENCART(app) + corps.slice(i) : corps + '\n' + ENCART(app); };
+// Encadré « dans votre poche » : capture de l'app, trois promesses, bouton d'installation
+var POCHE = { 'Préfailles': 'Préfailles', 'La Plaine-sur-Mer': 'La Plaine', 'Pornic': 'Pornic', 'Saint-Brevin-les-Pins': 'Saint-Brevin', 'Saint-Michel-Chef-Chef': 'Saint-Michel', 'La Bernerie-en-Retz': 'La Bernerie', 'Les Moutiers-en-Retz': 'Les Moutiers' };
+var ENCART = function (app, ville) { return '<aside class="encart"><div class="enc-t"><div><p class="sur">L\'app gratuite</p><h2>' + (POCHE[ville] ? 'Tout ' + esc(POCHE[ville]) + ' dans votre poche' : 'Le Petit Préf dans votre poche') + '</h2>' +
+  '<ul class="enc-l"><li><i class="d-mer"></i>Marées et météo de la mer</li><li><i class="d-act"></i>Sorties et cinéma du jour</li><li><i class="d-food"></i>Restos ouverts, cars et trains, pharmacie de garde</li></ul></div>' +
+  '<img class="enc-img" src="/icons/capture-1.jpg" width="120" height="260" alt="L\'app Le Petit Préf sur un téléphone" loading="lazy"></div>' +
+  '<p class="enc-b"><a class="btn" data-o="installer" href="/?ouvrir=installer" data-inst>Ajouter à mon écran d\'accueil</a><a class="enc-o" data-o="encart" href="/' + app + '">ou ouvrir l\'app maintenant →</a></p>' +
+  '<p class="enc-n">Gratuit, sans pub, sans compte, mis à jour chaque matin. Rien à télécharger sur un store.</p></aside>\n'; };
+// Bandeau du haut : photo de la commune (ou de la mer), sinon un aplat de la couleur de la rubrique
+var PHOTO = { 'Préfailles': ['mer.jpg', ''], 'Pornic': ['pornic.jpg', 'Photo : Ibex73, Wikimedia Commons, CC BY-SA 4.0'], 'Saint-Brevin-les-Pins': ['brevin.jpg', 'Photo : DarkVador79-UA, Wikimedia Commons, CC BY-SA 4.0'],
+  'Saint-Michel-Chef-Chef': ['tharon.jpg', 'Photo : Romain D C, Wikimedia Commons, CC BY-SA 4.0'], 'La Bernerie-en-Retz': ['bernerie.jpg', 'Photo : Daniel Jolivet, Wikimedia Commons, CC BY 2.0'] };
+var RUBL = { act: 'Sorties', cine: 'Cinéma', mer: 'Marées et plages', food: 'Restos et marchés' };
+var hero = function (o, ville, rub) {
+  var ph = PHOTO[ville] || (rub === 'mer' ? PHOTO['Préfailles'] : null), sur = (o.cle === 'evenement' ? 'Sortie' : RUBL[rub]) + ' · ' + (POCHE[ville] || ville);
+  return '<header class="hero' + (ph ? ' ph' : '') + '"' + (ph ? ' style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(0,0,0,.62)),url(/images/' + ph[0] + ')"' : '') + '><p class="sur">' + esc(sur) + '</p><h1>' + esc(o.h1) + '</h1><p class="intro">' + o.intro + '</p></header>\n' +
+    (ph && ph[1] ? '<p class="credit">' + esc(ph[1]) + '</p>\n' : '');
+};
+var avecEncart = function (corps, app, ville) { var i1 = corps.indexOf('<h2'), i = corps.indexOf('<h2', i1 + 3); if (i < 0) i = i1; return i > 0 ? corps.slice(0, i) + ENCART(app, ville) + corps.slice(i) : corps + '\n' + ENCART(app, ville); };
 // Installation : vraie fenêtre sur Android (même manifeste que l'app) ; ailleurs (iPhone…) la page Installer de l'app, qui montre les gestes en images
 var INSTALL_JS = "<script>(function(){var P=null,ua=navigator.userAgent||'',inst=matchMedia('(display-mode: standalone)').matches||navigator.standalone;\n" +
   "if('serviceWorker' in navigator&&/(^|\\.)lepetitpref\\.fr$/.test(location.hostname))navigator.serviceWorker.register('/sw.js').catch(function(){});\n" +
   "addEventListener('beforeinstallprompt',function(e){e.preventDefault();P=e;});\n" +
-  "document.querySelectorAll('[data-inst]').forEach(function(b){if(inst){b.remove();return;}b.addEventListener('click',function(e){var w=window.ppH||function(){};if(P){e.preventDefault();e.stopPropagation();w('seo-install-fenetre');P.prompt();P.userChoice.then(function(c){w('seo-install-'+(c.outcome==='accepted'?'accepte':'annule'));P=null;});}},true);});})();</script>";
+  "document.querySelectorAll('[data-inst]').forEach(function(b){if(inst){b.remove();return;}b.addEventListener('click',function(e){var w=window.ppH||function(){};if(P){e.preventDefault();e.stopPropagation();w('seo-install-fenetre');P.prompt();P.userChoice.then(function(c){w('seo-install-'+(c.outcome==='accepted'?'accepte':'annule'));P=null;});}},true);});\n" +
+  "var bar=document.querySelector('.barre'),cta=document.querySelector('.cta'),enc=document.querySelector('.encart'),vu={};if(bar&&cta&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(L){L.forEach(function(x){vu[x.target===cta?'c':'e']=x.isIntersecting;});var montre=vu.c===false&&!vu.e;bar.hidden=!montre;document.body.classList.toggle('a-barre',montre);});io.observe(cta);if(enc)io.observe(enc);}})();</script>";
 var PAGES_LIENS = [['ce-week-end', 'Ce week-end à Préfailles'], ['pornic', 'Que faire à Pornic'], ['saint-brevin', 'Que faire à Saint-Brevin'], ['la-bernerie', 'Que faire à La Bernerie'], ['agenda', 'Agenda de Préfailles et Pornic'], ['cinema', 'Cinéma à Préfailles et Pornic'], ['marees', 'Marées à Préfailles'], ['marees/la-plaine-sur-mer', 'Marées à La Plaine-sur-Mer'], ['marees/pornic', 'Marées à Pornic'], ['restaurants', 'Restaurants à Préfailles'], ['marches', 'Marchés de Pornic et alentours'], ['plages', 'Plages de Préfailles'], ['que-faire', 'Que faire à Préfailles']];
 
 // ---------- Agenda ----------
@@ -139,7 +162,7 @@ var icsLien = function (e) {
 EVP.forEach(function (e) {
   var url = SITE + '/evenement/' + e.id + '/';
   var quand = cap(jourL(e.date)) + (e.end && e.end > e.date ? ' au ' + jourL(e.end) : '') + (e.time ? ', ' + e.time : '');
-  var ou = [e.place, e.town].filter(Boolean).join(', ');
+  var ou = [e.place, e.place === e.town ? '' : e.town].filter(Boolean).join(', ');
   var memeJour = EV.filter(function (x) { return x.id !== e.id && x.date === e.date && PROCHE.indexOf(x.town) >= 0; }).slice(0, 6);
   var corps = '<div class="fiche">' +
     '<p><b>Quand</b> : ' + esc(quand) + '</p>' +
@@ -153,8 +176,8 @@ EVP.forEach(function (e) {
     (memeJour.length ? '<h2>Le même jour autour de Préfailles</h2>\n<ul class="liste">' + memeJour.map(evLi).join('') + '</ul>\n' : '') +
     '<p><a href="/agenda/">Tout l\'agenda des 14 prochains jours</a> · <a href="/ce-week-end/">Ce week-end</a></p>';
   var desc = (e.title + ' · ' + quand + (ou ? ' · ' + ou : '') + '. ' + (e.desc || '')).slice(0, 300);
-  page({ chemin: 'evenement/' + e.id, cle: 'evenement', parent: ['agenda', 'Agenda'], titre: e.title + ' · ' + e.town + ', ' + jourL(e.date), h1: e.title,
-    desc: desc, intro: esc(quand) + (ou ? ' · ' + esc(ou) : ''), corps: corps, app: '#ev-' + e.id, bouton: 'Toutes les sorties du ' + jourL(e.date).replace(/^\S+ /, '') + ' dans l\'app', ld: [ldEvent(e, url)] });
+  page({ chemin: 'evenement/' + e.id, cle: 'evenement', ville: e.town, parent: ['agenda', 'Agenda'], titre: e.title + ' · ' + e.town + ', ' + jourL(e.date), h1: e.title,
+    desc: desc, intro: esc(quand) + (ou ? ' · ' + esc(ou) : ''), corps: corps, app: '#ev-' + e.id, bouton: e.date > auj ? 'Toutes les sorties du ' + jourL(e.date).replace(/^\S+ /, '') : 'Toutes les sorties d\'aujourd\'hui', ld: [ldEvent(e, url)] });
   EV_PAGES.push(e.id);
 });
 // pages d'événements passés : on les retire (dossier et état)
@@ -175,7 +198,7 @@ corpsCi += '<h2>Questions fréquentes</h2>\n<h3>Quels films aujourd\'hui au cin�
 page({ chemin: 'cinema', titre: 'Cinéma Préfailles, Pornic, Saint-Brevin : séances aujourd\'hui (' + jourL(auj) + ') et cette semaine', h1: 'Cinéma à Préfailles, Pornic et Saint-Brevin',
   desc: 'Les séances des cinémas L\'Atlantique de Préfailles, Ciné Toiles de Retz et Saint-Joseph à Pornic, et Cinéjade à Saint-Brevin : films, horaires, VF et VOST.',
   intro: 'Les horaires des quatre cinémas autour de Préfailles : L\'Atlantique (Préfailles), Ciné Toiles de Retz et Saint-Joseph (Pornic), Cinéjade (Saint-Brevin-les-Pins), repris chaque matin des programmes des salles.',
-  corps: corpsCi || '<p>Pas de séance publiée pour les prochains jours.</p>', app: '#cine', bouton: 'Séances par salle, affiches et bandes-annonces' });
+  corps: corpsCi || '<p>Pas de séance publiée pour les prochains jours.</p>', app: '#cine', bouton: 'Toutes les séances, avec les affiches' });
 
 // ---------- Une page par film à l'affiche (/cinema/<film>/) : c'est le lien du bouton « Partager » du ciné ----------
 // L'aperçu (WhatsApp, SMS…) montre l'affiche du film ; ?j=AAAA-MM-JJ renvoie la personne qui touche le lien vers le ciné de l'app ce jour-là.
@@ -197,7 +220,7 @@ Array.from(new Set(CI.map(function (c) { return c.film; }))).forEach(function (f
   var desc = (f + ' au cinéma près de Préfailles : ' + salles.join(', ') + '. Prochaine séance ' + jourL(x.date) + ' à ' + (x.times || [])[0] + '.').slice(0, 300);
   page({ chemin: 'cinema/' + sl, cle: 'film', parent: ['cinema', 'Cinéma'], titre: f + ' · au cinéma près de Préfailles', h1: f, image: img,
     tete: '<script>(function(){var m=/[?&]j=(\\d{4}-\\d\\d-\\d\\d)/.exec(location.search);if(m)location.replace("/"+(/[?&]via=partage/.test(location.search)?"?via=partage":"")+"#cine-"+m[1]);})();</script>\n',
-    desc: desc, intro: 'Les séances de ' + esc(f) + ' dans les cinémas autour de Préfailles.', corps: corps, app: '#cine-' + x.date, bouton: 'Séances par salle, affiches et bandes-annonces' });
+    desc: desc, intro: 'Les séances de ' + esc(f) + ' dans les cinémas autour de Préfailles.', corps: corps, app: '#cine-' + x.date, bouton: 'Toutes les séances, avec les affiches' });
   FILM_PAGES.push(sl);
 });
 // films qui ne passent plus : on retire leur page
@@ -228,11 +251,11 @@ function corpsMarees(nom, port) {
 var MAREES = [['marees', 'Préfailles'], ['marees/la-plaine-sur-mer', 'La Plaine-sur-Mer'], ['marees/pornic', 'Pornic'], ['marees/la-bernerie', 'La Bernerie-en-Retz'], ['marees/les-moutiers', 'Les Moutiers-en-Retz']];
 MAREES.forEach(function (m) {
   var nom = m[1], port = nom === 'Pornic', jc = new Date(auj + 'T12:00:00Z').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-  page({ chemin: m[0], cle: m[0] === 'marees' ? 'marees' : 'marees-commune', parent: m[0] === 'marees' ? null : ['marees', 'Marées'],
+  page({ chemin: m[0], ville: nom, cle: m[0] === 'marees' ? 'marees' : 'marees-commune', parent: m[0] === 'marees' ? null : ['marees', 'Marées'],
     titre: 'Horaires des marées à ' + nom + ' aujourd\'hui (' + jc + ') et cette semaine', h1: 'Marées à ' + nom,
     desc: 'Marée à ' + nom + ' aujourd\'hui : basse mer ' + hm(BMauj) + ', pleine mer ' + hm(PMauj) + (A.maxCoef(auj) ? ', coefficient ' + A.maxCoef(auj) : '') + '. Horaires, hauteurs et coefficients des 14 prochains jours, grandes marées et pêche à pied.',
     intro: 'Les horaires des marées à ' + esc(nom) + ' pour aujourd\'hui et les 14 prochains jours, avec hauteurs et coefficients, et les prochaines grandes marées. Dans l\'app : la courbe heure par heure, la météo de la mer, le vent et la houle.',
-    corps: corpsMarees(nom, port), app: '#mer', bouton: 'Courbe de marée, vent et houle heure par heure' });
+    corps: corpsMarees(nom, port), app: '#mer', bouton: 'Voir la courbe et le vent' });
 });
 
 // ---------- Lieux : restaurants, marchés, plages ----------
@@ -337,7 +360,7 @@ COMMUNES.forEach(function (c) {
   var ldE = ev.filter(function (e) { return e.date >= auj && e.place && e.place !== e.town; }).slice(0, 40).map(function (e) { var m = /^(\d{1,2})h(\d{2})?/.exec(e.time || ''), sd = e.date + (m ? 'T' + ('0' + m[1]).slice(-2) + ':' + (m[2] || '00') + ':00' + decal(e.date) : '');
     var o = { '@context': 'https://schema.org', '@type': 'Event', name: e.title, startDate: sd, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: e.place, address: { '@type': 'PostalAddress', streetAddress: e.place, postalCode: CP[e.town], addressLocality: e.town, addressRegion: 'Loire-Atlantique', addressCountry: 'FR' } }, image: SITE + '/images/partage.jpg', url: SITE + '/evenement/' + e.id + '/' };
     if (e.end) o.endDate = e.end; if (e.desc) o.description = e.desc; if (e.url) o.sameAs = e.url; if (e.org) o.organizer = { '@type': 'Organization', name: e.org }; return o; });
-  page({ chemin: c[0], titre: 'Que faire à ' + nom + ' : agenda, restaurants, marchés, plages', h1: 'Que faire à ' + nom + ' ?',
+  page({ chemin: c[0], ville: ville, titre: 'Que faire à ' + nom + ' : agenda, restaurants, marchés, plages', h1: 'Que faire à ' + nom + ' ?',
     desc: 'À ' + nom + ' : les sorties des 14 prochains jours' + (ci.length ? ', le cinéma' : '') + ', les marchés, ' + res.length + ' restaurants et crêperies avec leurs horaires, les plages et les activités. Mis à jour chaque matin.',
     intro: 'Tout ce qui se passe à ' + esc(nom) + ', repris chaque matin des sites de la commune, de l\'office de tourisme, des cinémas et des associations : ' + ev.length + ' rendez-vous ces 14 prochains jours, ' + res.length + ' restaurants et crêperies, ' + mar.length + ' marché' + (mar.length > 1 ? 's' : '') + '.',
     corps: corps, app: c[3] ? c[3] + '#sejour' : '#agenda', bouton: c[3] ? 'Ouvrir Le Petit Préf à ' + nom : 'Voir l\'agenda dans Le Petit Préf', ld: ldE });
