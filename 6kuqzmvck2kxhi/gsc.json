@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-31T06:12:56+00:00",
+ "maj": "2026-12-31T12:42:39+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 179,
-  "aff": 4761,
+  "clics": 180,
+  "aff": 4771,
   "ctr": 0.038,
   "pos": 10.9
  },
@@ -251,16 +251,16 @@
   },
   {
    "d": "2026-12-30",
-   "clics": 17,
-   "aff": 236,
-   "pos": 7.8
+   "clics": 18,
+   "aff": 246,
+   "pos": 8.0
   }
  ],
  "pages_28j": [
   {
    "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
-   "clics": 35,
-   "aff": 332,
+   "clics": 36,
+   "aff": 335,
    "pos": 5.3
   },
   {
@@ -272,7 +272,7 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 13,
-   "aff": 220,
+   "aff": 222,
    "pos": 5.2
   },
   {
@@ -326,8 +326,8 @@
   {
    "page": "/agenda/",
    "clics": 3,
-   "aff": 87,
-   "pos": 11.5
+   "aff": 88,
+   "pos": 11.4
   },
   {
    "page": "/cinema/asterix-le-royaume-de-nubie/",
@@ -356,8 +356,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 185,
-   "pos": 23.7
+   "aff": 187,
+   "pos": 23.9
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
@@ -386,8 +386,8 @@
   {
    "page": "/evenement/2026-12-24-baignade-noel-brevin/",
    "clics": 2,
-   "aff": 35,
-   "pos": 6.7
+   "aff": 37,
+   "pos": 6.9
   },
   {
    "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
