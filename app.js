@@ -2105,7 +2105,7 @@ const IS_SAMSUNG=/SamsungBrowser/.test(UA);
 const IN_APP_NOM=/Instagram/.test(UA)?"Instagram":/FBAN|FBAV|Messenger/.test(UA)?"Facebook":/WhatsApp/.test(UA)?"WhatsApp":/LinkedInApp/.test(UA)?"LinkedIn":/Snapchat/.test(UA)?"Snapchat":/GSA\//.test(UA)?"l'appli Google":"une autre appli";
 /* Android, depuis le navigateur intégré de Facebook, Instagram… : ce lien rouvre la page dans Chrome, sur la page Installer */
 const CHROME_INTENT="intent://lepetitpref.fr/?ouvrir=installer#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent("https://lepetitpref.fr/#installer")+";end";
-try{if(new URLSearchParams(location.search).get("ouvrir")==="installer"){history.replaceState(null,"",location.pathname+"#sejour");setTimeout(()=>instSheet("lien"),900);setTimeout(()=>ppHit("install-chrome-"+ppType()+"-"+ppJour()),0);}}catch(e){}
+try{if(new URLSearchParams(location.search).get("ouvrir")==="installer"){{const q=new URLSearchParams(location.search);q.delete("ouvrir");history.replaceState(null,"",location.pathname+(q+""?"?"+q:"")+(location.hash||"#sejour"));}setTimeout(()=>instSheet("lien"),900);setTimeout(()=>ppHit("install-chrome-"+ppType()+"-"+ppJour()),0);}}catch(e){}
 let deferredPrompt=null;
 /* un toucher = la fenêtre d'installation du téléphone ; sinon la page qui explique */
 async function installGo(){
@@ -2124,32 +2124,41 @@ const DOTS_IC='<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.4"/><circle 
 /* feuille d'installation sur place : le bon geste selon le téléphone, sans changer de page.
    iPhone + Safari : Partager → Sur l'écran d'accueil (flèche vers la barre de Safari) ; iPhone dans l'appli Google, Facebook… : d'abord « Ouvrir dans Safari » ;
    Android : la vraie fenêtre « Installer » si le navigateur la propose, sinon le menu ⋮ ; dans une appli : rouvrir dans Chrome. */
+const IOS26=/Version\/(2[6-9]|[3-9]\d)/.test(UA),IPAD=/iPad/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1);
 function instVariant(){return IS_IOS?(IN_APP||IOS_OTHER?(IOS_OTHER?"ios-autre":"ios-appli"):"ios-safari"):IS_ANDROID?(IN_APP?"and-appli":deferredPrompt?"and-fenetre":"and-menu"):deferredPrompt?"ordi-fenetre":"ordi";}
-function instSheet(why){if(STANDALONE()||$("#isheet"))return;const v=instVariant(),k=(i,t)=>`<span class="kbd">${i}${t?" "+t:""}</span>`;
+function instSheet(why){if(STANDALONE()||$("#isheet"))return;const v=instVariant(),k=(i,t)=>`<span class="kbd">${i}${t?" "+t:""}</span>`,auto=why==="usage"||why==="minute";
+  try{localStorage.setItem("pp-isj",ppJour());}catch(e){}
+  const iosPart=IPAD?`Touchez ${k(SHARE_IC)} <b>Partager</b>, en haut à droite`:IOS26?`Touchez ${k("","•••")} en bas à droite, puis ${k(SHARE_IC)} <b>Partager</b>`:`Touchez ${k(SHARE_IC)} <b>Partager</b>, en bas de l'écran<small>Vous ne le voyez pas ? Touchez d'abord ${k("","•••")} en bas à droite.</small>`;
+  const autre=/CriOS/.test(UA)?`Touchez ${k(SHARE_IC)} <b>Partager</b>, en haut à droite dans la barre d'adresse`:`Touchez ${k("","☰")} ou ${k("","•••")} en bas à droite, puis ${k(SHARE_IC)} <b>Partager</b>`;
+  const arrow=v==="ios-safari"&&!IPAD;
   ppHit2("isheet-vue");ppHit2("isheet-"+v);ppHit2("isheet-pourquoi-"+(why||"auto"));
   const pq=`<p class="is-why">Le programme du jour en un toucher, même sans réseau. Gratuit, sans compte, sans store.</p>`;
-  const body=v==="ios-safari"?`<ol class="is-steps"><li><b>1</b><span>Touchez ${k(SHARE_IC)} <b>Partager</b>, en bas de l'écran<small>Vous ne le voyez pas ? Touchez d'abord ${k("","•••")} en bas à droite.</small></span></li><li><b>2</b><span>Choisissez ${k(PLUS_IC)} <b>« Sur l'écran d'accueil »</b>, puis « Ajouter »<small>Faites glisser la liste vers le haut si besoin.</small></span></li></ol>`
-   :v==="ios-appli"?`<p class="is-warn">Vous lisez depuis ${esc(IN_APP_NOM)} : il faut d'abord ouvrir la page dans Safari.</p><ol class="is-steps"><li><b>1</b><span>Touchez ${k(DOTS_IC)} ou ${k(SHARE_IC)}, puis <b>« Ouvrir dans Safari »</b><small>Ou copiez le lien et collez-le dans Safari.</small></span></li><li><b>2</b><span>Dans Safari : ${k(SHARE_IC)} <b>Partager</b>, puis ${k(PLUS_IC)} <b>« Sur l'écran d'accueil »</b></span></li></ol><button type="button" class="is-copy" data-isact="copy">Copier le lien</button>`
-   :v==="ios-autre"?`<ol class="is-steps"><li><b>1</b><span>Touchez ${k(SHARE_IC)} <b>Partager</b>, en haut à droite dans la barre d'adresse</span></li><li><b>2</b><span>Choisissez ${k(PLUS_IC)} <b>« Sur l'écran d'accueil »</b>, puis « Ajouter »</span></li></ol>`
+  const body=v==="ios-safari"?`<ol class="is-steps"><li><b>1</b><span>${iosPart}</span></li><li><b>2</b><span>Choisissez ${k(PLUS_IC)} <b>« Sur l'écran d'accueil »</b>, puis « Ajouter »<small>Faites glisser la liste vers le haut si besoin.</small></span></li></ol>`
+   :v==="ios-appli"?`<p class="is-warn">Vous lisez depuis ${esc(IN_APP_NOM)} : il faut d'abord ouvrir la page dans Safari.</p><ol class="is-steps"><li><b>1</b><span>Touchez ${k(DOTS_IC)} ou ${k(SHARE_IC)}, puis <b>« Ouvrir dans Safari »</b><small>Ou copiez le lien ci-dessous et collez-le dans Safari.</small></span></li><li><b>2</b><span>Dans Safari : ${k(SHARE_IC)} <b>Partager</b>, puis ${k(PLUS_IC)} <b>« Sur l'écran d'accueil »</b></span></li></ol><button type="button" class="is-copy" data-isact="copy">Copier le lien</button>`
+   :v==="ios-autre"?`<ol class="is-steps"><li><b>1</b><span>${autre}</span></li><li><b>2</b><span>Choisissez ${k(PLUS_IC)} <b>« Sur l'écran d'accueil »</b>, puis « Ajouter »</span></li></ol>`
    :v==="and-appli"?`<p class="is-warn">Vous lisez depuis ${esc(IN_APP_NOM)}, qui ne permet pas d'installer.</p><a class="btn sea is-main" href="${CHROME_INTENT}" data-isact="chrome">Ouvrir dans Chrome</a><small class="is-small">Il ne restera qu'un toucher : « Installer ».</small>`
    :/fenetre/.test(v)?`<button type="button" class="btn sea is-main" data-isact="go">Installer (gratuit, 2 s)</button><small class="is-small">Une fenêtre s'ouvre : touchez « Installer ». L'icône rejoint vos applis.</small>`
    :`<ol class="is-steps"><li><b>1</b><span>Touchez ${k(DOTS_IC)} <b>le menu</b>, en haut à droite</span></li><li><b>2</b><span>Choisissez <b>« Installer l'application »</b> ou « Ajouter à l'écran d'accueil »</span></li></ol>`;
-  const d=document.createElement("div");d.id="isheet";d.className="isheet"+(v==="ios-safari"?" is-ios":"");d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","is-t");
-  d.innerHTML=`<div class="is-back" data-isact="close"></div><div class="is-card"><div class="is-head"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><h2 id="is-t">Gardez Le Petit Préf sur votre écran d'accueil</h2>${pq}</div></div>${body}<div class="is-foot"><a href="#installer" data-isact="more">Toutes les explications</a><button type="button" class="is-later" data-isact="close">Plus tard</button></div></div>${v==="ios-safari"?'<div class="is-arrow" aria-hidden="true">↓</div>':""}`;
-  document.body.appendChild(d);document.body.classList.add("locked");pageInert(true);
-  const close=x=>{d.remove();document.removeEventListener("keydown",esc1);if(!$("#menu")&&!$("#who")){pageInert(false);document.body.classList.remove("locked");}if(x)ppHit2("isheet-"+x);},esc1=e=>{if(e.key==="Escape")close("plus-tard");};
-  document.addEventListener("keydown",esc1);
+  const d=document.createElement("div");d.id="isheet";d.className="isheet"+(arrow?" is-ios":"")+(arrow&&IOS26?" is-ios26":"")+(auto?" is-auto":"");d.setAttribute("role","dialog");if(!auto)d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","is-t");
+  d.innerHTML=`${auto?"":'<div class="is-back" data-isact="back"></div>'}<div class="is-card"><div class="sheet-grab"></div><div class="is-head"><img src="icons/icon-192.png" alt="" width="48" height="48"><div><h2 id="is-t">Gardez Le Petit Préf sur votre écran d'accueil</h2>${pq}</div></div>${body}<div class="is-foot"><a href="#installer" data-isact="more">Toutes les explications</a><button type="button" class="is-later" data-isact="close">Plus tard</button></div></div>${arrow?'<div class="is-arrow" aria-hidden="true">↓</div>':""}`;
+  document.body.appendChild(d);if(!auto){document.body.classList.add("locked");pageInert(true);}
+  const later=()=>{try{localStorage.setItem("pp-instx",String(Date.now()));}catch(x){}};
+  let shut=false;const pop=()=>close("retour",true);
+  const close=(x,fromPop)=>{if(shut)return;shut=true;d.remove();document.removeEventListener("keydown",esc1);window.removeEventListener("popstate",pop);if(!auto&&!$("#menu")&&!$("#who")){pageInert(false);document.body.classList.remove("locked");}if(x)ppHit2("isheet-"+x);if(!fromPop&&history.state&&history.state.is)history.back();},esc1=e=>{if(e.key==="Escape"){later();close("plus-tard");}};
+  document.addEventListener("keydown",esc1);try{history.pushState({is:1},"");window.addEventListener("popstate",pop);}catch(e){}
   d.addEventListener("click",e=>{const a=e.target.closest("[data-isact]");if(!a)return;const t=a.dataset.isact;
-    if(t==="close"){try{localStorage.setItem("pp-instx",String(Date.now()));}catch(x){}close("plus-tard");}
+    if(t==="close"){later();close("plus-tard");}else if(t==="back")close("fond");
     else if(t==="more")close("explications");else if(t==="go"){close("installer");installGo();}else if(t==="chrome")ppHit2("isheet-chrome");
-    else if(t==="copy"){try{navigator.clipboard.writeText("https://lepetitpref.fr/");a.textContent="Lien copié : collez-le dans Safari";ppHit2("isheet-copie");}catch(x){}}});
+    else if(t==="copy"){const q=new URLSearchParams();q.set("ouvrir","installer");if(BASE.k&&BASE.k!=="prefailles")q.set("ici",BASE.k);const u="https://lepetitpref.fr/?"+q+(location.hash&&location.hash!=="#"?location.hash:"");
+      const ko=()=>{a.textContent="Copie impossible : tapez lepetitpref.fr dans Safari";};
+      try{navigator.clipboard.writeText(u).then(()=>{a.textContent="Lien copié : ouvrez Safari et collez-le dans la barre d'adresse";ppHit2("isheet-copie");},ko);}catch(x){ko();}}});
   const f=d.querySelector(".is-card");f.tabIndex=-1;f.focus({preventScroll:true});}
 /* 1re visite : on propose après un vrai usage (2 rubriques vues ou 60 s sur la page), une fois par jour, jamais dans l'app installée ni 30 jours après « Plus tard » */
-let IS_T=null;function instAuto(){try{if(STANDALONE()||sget("pp-install")==="ok"||$("#isheet")||S.isheetDone)return;if(Date.now()-(+localStorage.getItem("pp-instx")||0)<30*864e5)return;if(localStorage.getItem("pp-isj")===ppJour())return;}catch(e){return;}
-  (S.vus=S.vus||{})[curView()]=1;const n=Object.keys(S.vus).length;if(n>=2){S.isheetDone=1;try{localStorage.setItem("pp-isj",ppJour());}catch(e){}setTimeout(()=>{if(!$("#menu")&&!$("#who")&&!MAPFULL)instSheet("usage");},1200);return;}
-  if(!IS_T)IS_T=setTimeout(()=>{IS_T=null;if(document.visibilityState!=="visible")return;const m=Object.keys(S.vus||{}).length;if(m<2&&!S.isheetDone){S.isheetDone=1;try{localStorage.setItem("pp-isj",ppJour());}catch(e){}if(!$("#menu")&&!$("#who")&&!MAPFULL)instSheet("minute");}},60000);}
+let IS_T=null,IS_T2=null,IS_T2V="";function instAuto(){try{if(STANDALONE()||sget("pp-install")==="ok"||$("#isheet")||S.isheetDone)return;if(Date.now()-(+localStorage.getItem("pp-instx")||0)<30*864e5)return;if(localStorage.getItem("pp-isj")===ppJour())return;}catch(e){return;}
+  (S.vus=S.vus||{})[curView()]=1;const n=Object.keys(S.vus).length;if(n>=2){const cv=curView();if(IS_T2&&IS_T2V===cv)return;clearTimeout(IS_T2);IS_T2V=cv;IS_T2=setTimeout(()=>{IS_T2=null;if(S.isheetDone||curView()!==cv||document.visibilityState!=="visible")return;S.isheetDone=1;if(!$("#menu")&&!$("#who")&&!MAPFULL&&!$("#isheet"))instSheet("usage");},20000);}
+  if(!IS_T)IS_T=setTimeout(()=>{IS_T=null;if(document.visibilityState!=="visible")return;if(!S.isheetDone){S.isheetDone=1;if(!$("#menu")&&!$("#who")&&!MAPFULL)instSheet("minute");}},60000);}
 function installBanner(){
-  if(STANDALONE()||sget("pp-install"))return"";
+  if(STANDALONE()||sget("pp-install"))return"";try{if(localStorage.getItem("pp-isj")===ppJour())return"";}catch(e){}
   const t=IN_APP?"Vous lisez depuis "+IN_APP_NOM:"Installer Le Petit Préf";
   const d=IN_APP?(IS_ANDROID?"Ouvrez la page dans Chrome pour l'ajouter à votre écran d'accueil.":"Ouvrez la page dans Safari pour l'ajouter à votre écran d'accueil."):"Une icône sur l'écran d'accueil. Gratuit, sans store.";
   const b=deferredPrompt?`<button type="button" class="btn-line" id="instNow">Installer</button>`:IN_APP&&IS_ANDROID?`<a class="btn-line" href="${CHROME_INTENT}" style="display:inline-flex;align-items:center">Ouvrir dans Chrome</a>`:`<a class="btn-line" href="#installer" style="display:inline-flex;align-items:center">${IN_APP?"Comment":"Voir"}</a>`;
@@ -2447,7 +2456,7 @@ document.addEventListener("click",e=>{if(e.target.closest("#instNow,#instNow2,.m
   if(deferredPrompt&&e.target.closest(".menu-install")){e.preventDefault();closeOverlays();installGo();}},true);
 /* bandeau de bienvenue pour qui arrive d'une page trouvée sur Google : trois raccourcis selon la page d'origine */
 /* proposition d'installation au bon moment : 2e jour de visite d'un appareil venu de Google, ou juste après « Ajouter au calendrier » / « Partager » ; fermée = pas avant 30 jours */
-function instAsk(){try{if(STANDALONE()||curView()==="installer")return false;if(Date.now()-(+localStorage.getItem("pp-instx")||0)<30*864e5)return false;const g=localStorage.getItem("pp-gvu");return !!(S.instNow||(g&&g!==ppJour()));}catch(e){return false;}}
+function instAsk(){try{if(STANDALONE()||curView()==="installer")return false;if(localStorage.getItem("pp-isj")===ppJour()&&!S.instNow)return false;if(Date.now()-(+localStorage.getItem("pp-instx")||0)<30*864e5)return false;const g=localStorage.getItem("pp-gvu");return !!(S.instNow||(g&&g!==ppJour()));}catch(e){return false;}}
 function instCard(){if(!instAsk())return"";if(!S.instSeen){S.instSeen=1;ppHit2("instcarte-vue");}
   return `<div class="g-ban" role="note"><p><b>Vous revenez ?</b> Gardez Le Petit Préf à côté de vos apps : un toucher, et vous y êtes.</p><div class="g-q"><button type="button" class="g-a" data-act="instgo">Comment faire (10 s) →</button></div><button type="button" class="g-x" data-act="instx" aria-label="Fermer">✕</button></div>`;}
 function gBanEv(d){return `<div class="g-ban g-ev" role="note"><p><b>Bienvenue dans Le Petit Préf !</b> Le même jour : les autres sorties, la marée et le ciné. Gratuit, sans compte.</p><div class="g-q">${d?`<button type="button" class="g-a" data-act="gday" data-v="${esc(d)}">Ce jour-là →</button>`:""}<a class="g-a" href="#ce-week-end">Ce week-end →</a><a class="g-a" href="#cine">Le ciné →</a></div><button type="button" class="g-x" data-act="gbye" aria-label="Fermer">✕</button></div>`;}
