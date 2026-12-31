@@ -739,10 +739,6 @@
   "u": "https://admin-rando.loire-atlantique.fr/media/paperclip/tourism_touristiccontent/178674/les-tontons-nageurs-dsc1187-retaillee-12180_cZmTezg.jpg.400x0_q85.jpg",
   "a": "Patrick Gérard"
  },
- "Crêperie L'Antre Nous": {
-  "u": "https://admin-rando.loire-atlantique.fr/media/paperclip/tourism_touristiccontent/187256/img-0362-28539.jpeg.400x0_q85.jpg",
-  "a": "DR"
- },
  "Brasserie L'Océanic": {
   "u": "https://admin-rando.loire-atlantique.fr/media/paperclip/tourism_touristiccontent/178671/l-oceanic-la-bernerie-22241.jpg.400x0_q85.jpg",
   "a": "Emeline Boileau"
@@ -1439,5 +1435,9 @@
   "u": "images/logos/asbtt-tennis-de-table.png",
   "a": "ASBTT – Tennis de table",
   "logo": true
+ },
+ "Crêperie Savou'Retz Nous": {
+  "u": "https://admin-rando.loire-atlantique.fr/media/paperclip/tourism_touristiccontent/187256/img-0362-28539.jpeg.400x0_q85.jpg",
+  "a": "DR"
  }
 }

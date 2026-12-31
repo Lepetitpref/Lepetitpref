@@ -148,5 +148,10 @@
   "a": "ASBTT – Tennis de table",
   "logo": true,
   "source": "https://clubtennisdetablebernerie.sportsregions.fr/ (icône du site, 26/11/2026)"
+ },
+ "Crêperie Savou'Retz Nous": {
+  "u": "https://admin-rando.loire-atlantique.fr/media/paperclip/tourism_touristiccontent/187256/img-0362-28539.jpeg.400x0_q85.jpg",
+  "a": "DR",
+  "source": "fiche « L'Antre Nous » de l'office de tourisme (API Geotrek), même adresse, renommée le 31/12/2026"
  }
 }
