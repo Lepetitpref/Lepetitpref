@@ -1456,6 +1456,7 @@
   "Partager cette séance": "Share this screening"
  },
  "rules": [
+  ["^vent faible · (\\d+) nds travers après (\\d+)h$", "light wind · $1 kn cross-shore after $2h"],
   ["^vent faible et rafaleux · foil seulement après (\\d+)h$", "light, gusty wind · foil only after $1h"],
   ["^: tout ce qui se passe autour de (.+), mis à jour chaque matin\\. Gratuit, sans compte\\.$", ": everything happening around $1, updated every morning. Free, no account."],
   [
