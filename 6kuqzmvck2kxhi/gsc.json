@@ -1,10 +1,10 @@
 {
- "maj": "2027-01-01T06:33:26+00:00",
+ "maj": "2027-01-01T13:10:53+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 189,
-  "aff": 4971,
+  "clics": 190,
+  "aff": 4978,
   "ctr": 0.038,
   "pos": 10.9
  },
@@ -257,16 +257,16 @@
   },
   {
    "d": "2026-12-31",
-   "clics": 8,
-   "aff": 193,
-   "pos": 9.7
+   "clics": 9,
+   "aff": 200,
+   "pos": 10.3
   }
  ],
  "pages_28j": [
   {
    "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
-   "clics": 43,
-   "aff": 407,
+   "clics": 44,
+   "aff": 408,
    "pos": 5.2
   },
   {
@@ -278,7 +278,7 @@
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
    "clics": 14,
-   "aff": 284,
+   "aff": 286,
    "pos": 5.4
   },
   {
@@ -332,8 +332,8 @@
   {
    "page": "/agenda/",
    "clics": 3,
-   "aff": 85,
-   "pos": 12.2
+   "aff": 88,
+   "pos": 13.7
   },
   {
    "page": "/cinema/asterix-le-royaume-de-nubie/",
