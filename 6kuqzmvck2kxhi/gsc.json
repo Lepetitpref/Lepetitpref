@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-31T12:42:39+00:00",
+ "maj": "2027-01-01T06:33:26+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
-  "clics": 180,
-  "aff": 4771,
+  "clics": 189,
+  "aff": 4971,
   "ctr": 0.038,
   "pos": 10.9
  },
@@ -251,17 +251,23 @@
   },
   {
    "d": "2026-12-30",
-   "clics": 18,
-   "aff": 246,
-   "pos": 8.0
+   "clics": 19,
+   "aff": 253,
+   "pos": 7.9
+  },
+  {
+   "d": "2026-12-31",
+   "clics": 8,
+   "aff": 193,
+   "pos": 9.7
   }
  ],
  "pages_28j": [
   {
    "page": "/evenement/2026-12-31-soiree-dj-bowling-brevin/",
-   "clics": 36,
-   "aff": 335,
-   "pos": 5.3
+   "clics": 43,
+   "aff": 407,
+   "pos": 5.2
   },
   {
    "page": "/evenement/2026-12-23-feu-artifice-noel-pornic/",
@@ -271,9 +277,9 @@
   },
   {
    "page": "/evenement/2026-12-31-nouvel-an-collectif-tbk-pornic/",
-   "clics": 13,
-   "aff": 222,
-   "pos": 5.2
+   "clics": 14,
+   "aff": 284,
+   "pos": 5.4
   },
   {
    "page": "/evenement/2026-12-08-fete-lumieres-flambeaux-pornic/",
@@ -290,8 +296,8 @@
   {
    "page": "/evenement/2026-12-18-noel-bourg-sainte-marie-pornic/",
    "clics": 5,
-   "aff": 27,
-   "pos": 4.9
+   "aff": 28,
+   "pos": 5.1
   },
   {
    "page": "/evenement/2026-12-19-le-bal-ados-tharon/",
@@ -302,8 +308,8 @@
   {
    "page": "/cinema/dune-troisieme-partie/",
    "clics": 4,
-   "aff": 326,
-   "pos": 6.3
+   "aff": 327,
+   "pos": 6.4
   },
   {
    "page": "/evenement/2026-12-19-festi-noel-st-cyr-villeneuve/",
@@ -326,8 +332,8 @@
   {
    "page": "/agenda/",
    "clics": 3,
-   "aff": 88,
-   "pos": 11.4
+   "aff": 85,
+   "pos": 12.2
   },
   {
    "page": "/cinema/asterix-le-royaume-de-nubie/",
@@ -348,22 +354,28 @@
    "pos": 5.5
   },
   {
+   "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
+   "clics": 3,
+   "aff": 22,
+   "pos": 5.5
+  },
+  {
    "page": "/",
    "clics": 2,
    "aff": 17,
-   "pos": 7.6
+   "pos": 8.2
   },
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 187,
-   "pos": 23.9
+   "aff": 181,
+   "pos": 23.5
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
    "clics": 2,
-   "aff": 199,
-   "pos": 8.5
+   "aff": 200,
+   "pos": 8.6
   },
   {
    "page": "/cinema/il-faut-bruler-maman/",
@@ -374,8 +386,8 @@
   {
    "page": "/cinema/wildwood-la-prophetie-de-la-foret/",
    "clics": 2,
-   "aff": 25,
-   "pos": 5.9
+   "aff": 28,
+   "pos": 6.1
   },
   {
    "page": "/evenement/2026-12-06-creche-flottante-st-viaud/",
@@ -386,20 +398,14 @@
   {
    "page": "/evenement/2026-12-24-baignade-noel-brevin/",
    "clics": 2,
-   "aff": 37,
+   "aff": 38,
    "pos": 6.9
-  },
-  {
-   "page": "/evenement/2026-12-31-reveillon-flottille-prefailles/",
-   "clics": 2,
-   "aff": 19,
-   "pos": 5.5
   },
   {
    "page": "/evenement/2027-01-02-vide-resto-le-21-pornic/",
    "clics": 2,
-   "aff": 13,
-   "pos": 5.6
+   "aff": 14,
+   "pos": 5.4
   },
   {
    "page": "/evenement/2027-01-08-quiz-musical-brevin/",
@@ -410,14 +416,14 @@
   {
    "page": "/que-faire/",
    "clics": 2,
-   "aff": 103,
-   "pos": 22.9
+   "aff": 105,
+   "pos": 22.7
   },
   {
    "page": "/cinema/avengers-doomsday/",
    "clics": 1,
-   "aff": 76,
-   "pos": 8.4
+   "aff": 81,
+   "pos": 8.3
   },
   {
    "page": "/cinema/du-fioul-dans-les-arteres/",
@@ -434,8 +440,8 @@
   {
    "page": "/cinema/la-bola-negra/",
    "clics": 1,
-   "aff": 14,
-   "pos": 4.4
+   "aff": 15,
+   "pos": 4.3
   },
   {
    "page": "/cinema/leo-le-chant-des-oceans/",
@@ -446,14 +452,14 @@
   {
    "page": "/cinema/scrooge/",
    "clics": 1,
-   "aff": 18,
-   "pos": 7.8
+   "aff": 19,
+   "pos": 7.9
   },
   {
    "page": "/cinema/the-baltimorons-noel-a-baltimore/",
    "clics": 1,
-   "aff": 2,
-   "pos": 8
+   "aff": 3,
+   "pos": 8.7
   },
   {
    "page": "/cinema/wild-horse-nine/",
@@ -554,8 +560,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 72,
-   "pos": 29.6
+   "aff": 74,
+   "pos": 29.5
   },
   {
    "page": "/cinema/15-18/",
@@ -612,6 +618,12 @@
    "pos": 6.7
   },
   {
+   "page": "/cinema/coup-de-coeur-surprise-2-afcae-janvier-2027/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 7
+  },
+  {
    "page": "/cinema/demain-je-tombe-amoureux/",
    "clics": 0,
    "aff": 12,
@@ -662,8 +674,8 @@
   {
    "page": "/cinema/jumanji-bienvenue-dans-notre-monde/",
    "clics": 0,
-   "aff": 104,
-   "pos": 7.2
+   "aff": 111,
+   "pos": 7.3
   },
   {
    "page": "/cinema/jupiter/",
@@ -788,8 +800,8 @@
   {
    "page": "/cinema/moulin/",
    "clics": 0,
-   "aff": 14,
-   "pos": 9.9
+   "aff": 15,
+   "pos": 10.1
   },
   {
    "page": "/cinema/panique-a-noel/",
@@ -828,6 +840,12 @@
    "pos": 5.8
   },
   {
+   "page": "/evenement/2026-10-01-exposition-antho-photo-pornic/",
+   "clics": 0,
+   "aff": 1,
+   "pos": 7
+  },
+  {
    "page": "/evenement/2026-11-30-lumieres-du-monde-st-viaud/",
    "clics": 0,
    "aff": 3,
@@ -844,26 +862,14 @@
    "clics": 0,
    "aff": 1,
    "pos": 10
-  },
-  {
-   "page": "/evenement/2026-12-05-arretez-tout-ca-cle-dor-chaumes/",
-   "clics": 0,
-   "aff": 4,
-   "pos": 6
-  },
-  {
-   "page": "/evenement/2026-12-05-bricolage-naturel-afr-chemere/",
-   "clics": 0,
-   "aff": 1,
-   "pos": 10
   }
  ],
  "recherches_28j": [
   {
    "q": "bowling 31 decembre 2026",
    "clics": 1,
-   "aff": 7,
-   "pos": 5.9
+   "aff": 9,
+   "pos": 6.8
   },
   {
    "q": "programme cinéma saint-brevin-les-pins",
@@ -872,16 +878,22 @@
    "pos": 3
   },
   {
+   "q": "soiree bowling 31 decembre",
+   "clics": 1,
+   "aff": 15,
+   "pos": 7.5
+  },
+  {
    "q": "bowling 31 decembre",
    "clics": 0,
-   "aff": 4,
-   "pos": 7.8
+   "aff": 5,
+   "pos": 7.4
   },
   {
    "q": "bowling le 31 decembre",
    "clics": 0,
-   "aff": 4,
-   "pos": 7.5
+   "aff": 6,
+   "pos": 7.8
   },
   {
    "q": "changer l'eau des fleurs pornic",
@@ -910,26 +922,14 @@
   {
    "q": "cinema la plaine sur mer",
    "clics": 0,
-   "aff": 4,
-   "pos": 11.5
-  },
-  {
-   "q": "cinema pornic",
-   "clics": 0,
-   "aff": 2,
-   "pos": 55
+   "aff": 5,
+   "pos": 11.8
   },
   {
    "q": "cinema prefailles",
    "clics": 0,
    "aff": 3,
    "pos": 36.7
-  },
-  {
-   "q": "cinema toiles de retz programme",
-   "clics": 0,
-   "aff": 2,
-   "pos": 10.5
   },
   {
    "q": "cineretz",
@@ -960,12 +960,6 @@
    "clics": 0,
    "aff": 2,
    "pos": 55
-  },
-  {
-   "q": "cinéma sainte marie sur mer programme",
-   "clics": 0,
-   "aff": 2,
-   "pos": 49
   },
   {
    "q": "coefficient de marée pornic",
@@ -1012,8 +1006,8 @@
   {
    "q": "grande marée la plaine-sur-mer",
    "clics": 0,
-   "aff": 3,
-   "pos": 59.7
+   "aff": 2,
+   "pos": 57.5
   },
   {
    "q": "heure des marées pornic",
@@ -1044,6 +1038,12 @@
    "clics": 0,
    "aff": 5,
    "pos": 80
+  },
+  {
+   "q": "horaire marée le porge",
+   "clics": 0,
+   "aff": 5,
+   "pos": 75.4
   },
   {
    "q": "horaire marée plestin",
@@ -1162,7 +1162,7 @@
   {
    "q": "marée préfailles aujourd'hui",
    "clics": 0,
-   "aff": 9,
+   "aff": 10,
    "pos": 9
   },
   {
@@ -1180,8 +1180,8 @@
   {
    "q": "nouvel an bowling",
    "clics": 0,
-   "aff": 2,
-   "pos": 6
+   "aff": 3,
+   "pos": 7.3
   },
   {
    "q": "plage de ker bidet",
@@ -1194,6 +1194,12 @@
    "clics": 0,
    "aff": 4,
    "pos": 29.8
+  },
+  {
+   "q": "plage du pointeau",
+   "clics": 0,
+   "aff": 2,
+   "pos": 41
   },
   {
    "q": "plage prefailles",
@@ -1283,7 +1289,7 @@
    "q": "que faire à préfailles",
    "clics": 0,
    "aff": 28,
-   "pos": 31.4
+   "pos": 31.7
   },
   {
    "q": "seance cinema saint brevin",
@@ -1292,16 +1298,10 @@
    "pos": 4
   },
   {
-   "q": "soiree bowling 31 decembre",
-   "clics": 0,
-   "aff": 12,
-   "pos": 7.7
-  },
-  {
    "q": "soiree bowling nouvel an",
    "clics": 0,
-   "aff": 8,
-   "pos": 7.1
+   "aff": 10,
+   "pos": 7.7
   },
   {
    "q": "soiree nouvel an bowling",
