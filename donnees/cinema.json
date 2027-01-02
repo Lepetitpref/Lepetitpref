@@ -1,261 +1,5 @@
 [
  {
-  "id": "2027-01-01-toiles-de-retz-asterix-le-royaume-de-nubie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Astérix - Le Royaume de Nubie",
-  "date": "2027-01-01",
-  "times": [
-   "16h05"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Aventure · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2027-01-01-toiles-de-retz-avengers-doomsday",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Avengers: Doomsday",
-  "date": "2027-01-01",
-  "times": [
-   "13h30"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2027-01-01-toiles-de-retz-billie-a-la-croisee-des-mondes",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2027-01-01",
-  "times": [
-   "18h45"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2027-01-01-toiles-de-retz-carmen-loiseau-rebelle",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Carmen, l’oiseau rebelle",
-  "date": "2027-01-01",
-  "times": [
-   "16h35"
-  ],
-  "version": "VF",
-  "genre": "Animation · dès 8 ans",
-  "kids": true
- },
- {
-  "id": "2027-01-01-toiles-de-retz-changer-l-eau-des-fleurs",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2027-01-01",
-  "times": [
-   "17h15"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2027-01-01-toiles-de-retz-dune-troisieme-partie",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2027-01-01",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2027-01-01-toiles-de-retz-dune-troisieme-partie-vost",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Dune : Troisième partie",
-  "date": "2027-01-01",
-  "times": [
-   "20h45"
-  ],
-  "version": "VOST",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2027-01-01-toiles-de-retz-jumanji-bienvenue-dans-notre-monde",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Jumanji : Bienvenue dans notre monde",
-  "date": "2027-01-01",
-  "times": [
-   "13h25",
-   "18h05"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Comédie, Action",
-  "kids": false
- },
- {
-  "id": "2027-01-01-toiles-de-retz-la-bola-negra",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "La Bola Negra",
-  "date": "2027-01-01",
-  "times": [
-   "20h10"
-  ],
-  "version": "VOST",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2027-01-01-toiles-de-retz-les-coeurs-affames",
-  "cinema": "Ciné Toiles de Retz (Pornic)",
-  "film": "Les Cœurs affamés",
-  "date": "2027-01-01",
-  "times": [
-   "21h05"
-  ],
-  "version": "VOST",
-  "genre": "Comédie, Romance",
-  "kids": false
- },
- {
-  "id": "2027-01-01-cinejade-avengers-doomsday",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avengers: Doomsday",
-  "date": "2027-01-01",
-  "times": [
-   "14h",
-   "19h55"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Action, Science-fiction",
-  "kids": false
- },
- {
-  "id": "2027-01-01-cinejade-avis-de-tempete",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Avis de tempête",
-  "date": "2027-01-01",
-  "times": [
-   "16h10",
-   "20h40"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
-  "id": "2027-01-01-cinejade-billie-a-la-croisee-des-mondes",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Billie, à la croisée des mondes",
-  "date": "2027-01-01",
-  "times": [
-   "14h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Famille, Fantastique · dès 6 ans",
-  "kids": true
- },
- {
-  "id": "2027-01-01-cinejade-changer-l-eau-des-fleurs",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Changer l'eau des fleurs",
-  "date": "2027-01-01",
-  "times": [
-   "20h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2027-01-01-cinejade-dune-troisieme-partie",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Dune : Troisième partie",
-  "date": "2027-01-01",
-  "times": [
-   "16h45"
-  ],
-  "version": "VF",
-  "genre": "Science-fiction, Aventure, Action",
-  "kids": false
- },
- {
-  "id": "2027-01-01-cinejade-jumanji-bienvenue-dans-notre-monde",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Jumanji : Bienvenue dans notre monde",
-  "date": "2027-01-01",
-  "times": [
-   "14h",
-   "18h10"
-  ],
-  "version": "VF",
-  "genre": "Aventure, Comédie, Action",
-  "kids": false
- },
- {
-  "id": "2027-01-01-cinejade-wildwood-la-prophetie-de-la-foret",
-  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
-  "film": "Wildwood : La Prophétie de la forêt",
-  "date": "2027-01-01",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Animation, Aventure, Fantastique",
-  "kids": true
- },
- {
-  "id": "2027-01-01-saint-joseph-behemoth",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Behemoth!",
-  "date": "2027-01-01",
-  "times": [
-   "18h"
-  ],
-  "version": "VF",
-  "genre": "Drame",
-  "kids": false
- },
- {
-  "id": "2027-01-01-saint-joseph-mariage-au-gout-d-orange",
-  "cinema": "Cinéma Saint-Joseph (Pornic)",
-  "film": "Mariage au goût d'orange",
-  "date": "2027-01-01",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Comédie dramatique",
-  "kids": false
- },
- {
-  "id": "2027-01-01-saint-michel-les-braves-coward",
-  "cinema": "Cinéma Saint-Michel (Saint-Michel-Chef-Chef)",
-  "film": "Les Braves (Coward)",
-  "date": "2027-01-01",
-  "times": [
-   "20h30"
-  ],
-  "version": "VF",
-  "genre": "Drame, Historique, Romance",
-  "kids": false
- },
- {
-  "id": "2027-01-01-atlantique-claude",
-  "cinema": "L'Atlantique (Préfailles)",
-  "film": "Claude",
-  "date": "2027-01-01",
-  "times": [
-   "17h"
-  ],
-  "version": "VF",
-  "genre": "Comédie",
-  "kids": false
- },
- {
   "id": "2027-01-02-toiles-de-retz-avengers-doomsday",
   "cinema": "Ciné Toiles de Retz (Pornic)",
   "film": "Avengers: Doomsday",
@@ -1811,7 +1555,7 @@
    "15h"
   ],
   "version": "VF",
-  "genre": "Comédie",
+  "genre": "Comédie · ciné-goûter",
   "kids": false
  },
  {
@@ -2236,6 +1980,126 @@
   "kids": false
  },
  {
+  "id": "2027-01-11-cinejade-avengers-doomsday",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avengers: Doomsday",
+  "date": "2027-01-11",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Action, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-avis-de-tempete",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Avis de tempête",
+  "date": "2027-01-11",
+  "times": [
+   "18h45"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-changer-l-eau-des-fleurs",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-11",
+  "times": [
+   "20h10"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-du-fioul-dans-les-arteres",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Du fioul dans les artères",
+  "date": "2027-01-11",
+  "times": [
+   "20h45"
+  ],
+  "version": "VF",
+  "genre": "Drame, Romance",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-dune-troisieme-partie",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-11",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Science-fiction, Aventure, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-i-play-rocky",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "I Play Rocky",
+  "date": "2027-01-11",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Biopic",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-i-play-rocky-vost",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "I Play Rocky",
+  "date": "2027-01-11",
+  "times": [
+   "20h15"
+  ],
+  "version": "VOST",
+  "genre": "Biopic",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-jumanji-bienvenue-dans-notre-monde",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Jumanji : Bienvenue dans notre monde",
+  "date": "2027-01-11",
+  "times": [
+   "14h"
+  ],
+  "version": "VF",
+  "genre": "Aventure, Comédie, Action",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-la-bola-negra",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "La Bola Negra",
+  "date": "2027-01-11",
+  "times": [
+   "16h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-11-cinejade-quelques-jours-a-nagi",
+  "cinema": "Cinéjade (Saint-Brevin-les-Pins)",
+  "film": "Quelques jours à Nagi",
+  "date": "2027-01-11",
+  "times": [
+   "16h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame · avant-première",
+  "kids": false
+ },
+ {
   "id": "2027-01-11-saint-joseph-la-bola-negra",
   "cinema": "Cinéma Saint-Joseph (Pornic)",
   "film": "La Bola Negra",
@@ -2377,6 +2241,150 @@
   ],
   "version": "VF",
   "genre": "Documentaire",
+  "kids": false
+ },
+ {
+  "id": "2027-01-15-atlantique-paper-tiger",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Paper Tiger",
+  "date": "2027-01-15",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame, Policier, Thriller",
+  "kids": false
+ },
+ {
+  "id": "2027-01-16-atlantique-dune-troisieme-partie",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Dune : Troisième partie",
+  "date": "2027-01-16",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Action, Aventure, Science-fiction",
+  "kids": false
+ },
+ {
+  "id": "2027-01-17-atlantique-mariage-au-gout-d-orange",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Mariage au goût d'orange",
+  "date": "2027-01-17",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-20-atlantique-un-peu-avant-minuit",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Un peu avant minuit",
+  "date": "2027-01-20",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-22-atlantique-changer-l-eau-des-fleurs",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Changer l'eau des fleurs",
+  "date": "2027-01-22",
+  "times": [
+   "15h"
+  ],
+  "version": "VF",
+  "genre": "Drame · ciné-goûter",
+  "kids": false
+ },
+ {
+  "id": "2027-01-22-atlantique-le-proces",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Le Procès",
+  "date": "2027-01-22",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-23-atlantique-i-play-rocky",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "I Play Rocky",
+  "date": "2027-01-23",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Biopic",
+  "kids": false
+ },
+ {
+  "id": "2027-01-24-atlantique-carmen-l-oiseau-rebelle",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Carmen, l’oiseau rebelle",
+  "date": "2027-01-24",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Animation",
+  "kids": true
+ },
+ {
+  "id": "2027-01-27-atlantique-club-kid",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Club Kid",
+  "date": "2027-01-27",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-29-atlantique-je-vois-des-immeubles-tomber-comme-la-foudre",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Je vois des immeubles tomber comme la foudre",
+  "date": "2027-01-29",
+  "times": [
+   "20h30"
+  ],
+  "version": "VOST",
+  "genre": "Comédie dramatique",
+  "kids": false
+ },
+ {
+  "id": "2027-01-30-atlantique-la-bola-negra",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "La Bola Negra",
+  "date": "2027-01-30",
+  "times": [
+   "20h30"
+  ],
+  "version": "VF",
+  "genre": "Drame",
+  "kids": false
+ },
+ {
+  "id": "2027-01-31-atlantique-avis-de-tempete",
+  "cinema": "L'Atlantique (Préfailles)",
+  "film": "Avis de tempête",
+  "date": "2027-01-31",
+  "times": [
+   "17h"
+  ],
+  "version": "VF",
+  "genre": "Comédie",
   "kids": false
  }
 ]

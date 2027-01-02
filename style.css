@@ -1713,4 +1713,4 @@ button.cal-lnk{background:none;border:0;padding:0;font:inherit;font-size:14px;fo
 
 /* bienvenue (arrivée depuis une page pour Google) */
 .g-ban{position:relative;margin:14px var(--gutter) 0;padding:12px 44px 12px 14px;background:var(--sky);border:1px solid var(--line);border-radius:var(--r-l);font-size:15px}.g-ban p{margin:0 0 8px}.g-q{display:flex;flex-wrap:wrap;gap:8px}.g-a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;background:var(--surface);border:1px solid var(--line);color:var(--accent);font-weight:600;text-decoration:none}.g-x{position:absolute;top:2px;right:2px;width:44px;height:44px;background:none;border:0;color:var(--muted);font:18px/1 inherit;cursor:pointer}
-/* version du site */:root{--pp-v:"20270101-0710"}
+/* version du site */:root{--pp-v:"20270102-0718"}
