@@ -1,56 +1,66 @@
 {
- "maj": "2027-01-02T05:41:39.899Z",
+ "maj": "2027-01-02T16:26:29.098Z",
  "bulletin": {
-  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" matin",
-  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 2 janvier 2027 à 06H15 légales.",
+  "titre": "Bulletin côte \"Penmarc'h – Aiguillon\" midi",
+  "emis": "Bulletin côtier pour la bande des 20 milles, de la pointe de Penmarc'h à l'anse de l'Aiguillon, du samedi 2 janvier 2027 à 12H30 légales.",
   "avis": "Pas d'avis de vent fort en cours ni prévu.",
   "sections": [
    {
-    "t": "Situation générale le samedi 2 janvier 2027 à 00H00 UTC, et évolution",
+    "t": "Situation générale le samedi 2 janvier 2027 à 06H00 UTC, et évolution",
     "l": [
-     "Tempête \"ERIC\" 976 hPa sur l'Allemagne, s'évacuant vers le nord-est. Thalweg associé sur le sud du golfe de Gascogne, se décalant vers la Méditerranée en journée. Nouvelle dépression prévue 1005 hPa au sud-ouest de l'Irlande demain matin, se décalant dans le golfe de Gascogne demain soir."
+     "Tempête \"ERIC\" 978 hPa sur l'Allemagne, s'évacuant vers le nord-est. Thalweg associé vers les Pyrénées, se décalant vers la Méditerranée en journée. Nouvelle dépression prévue 1005 hPa au sud-ouest de l'Irlande demain matin, se décalant dans le golfe de Gascogne demain soir."
     ]
    },
    {
-    "t": "Observations le samedi 2 janvier 2027 à 03H00 UTC",
+    "t": "Observations le samedi 2 janvier 2027 à 09H00 UTC",
     "l": [
-     "Pointe de Penmarc'h : vent Nord-Nord-Ouest 12 nœuds. Belle Ile : vent Nord 8 nœuds, clair ou peu nuageux, visibilité 6 milles. Ile d'Yeu : vent Nord-Nord-Ouest 6 nœuds, mer peu agitée, très nuageux à couvert, visibilité 10 milles. Groix : vent Nord-Nord-Ouest 12 nœuds, mer agitée, très nuageux à couvert, visibilité 8 milles. Pointe de Chemoulin : vent Nord-Nord-Ouest 4 nœuds, mer peu agitée, très nuageux à couvert, visibilité 10 milles."
+     "Pointe de Penmarc'h : vent Nord 6 nœuds, rafales 29 nœuds, nuageux avec éclaircies, visibilité 8 milles. Belle Ile : vent Nord-Nord-Ouest 10 nœuds, nuageux avec éclaircies, visibilité 9 milles. Ile d'Yeu : vent Nord-Nord-Ouest 8 nœuds, mer peu agitée, nuageux avec éclaircies, visibilité 10 milles. Groix : vent Nord-Ouest 16 nœuds. Pointe de Chemoulin : vent Nord-Nord-Ouest 4 nœuds, mer peu agitée, clair ou peu nuageux, visibilité 10 milles."
     ]
    },
    {
-    "t": "Prévisions pour la journée du samedi 2 janvier",
+    "t": "Prévisions pour l'après-midi du samedi 2 janvier",
     "l": [
-     "VENT : Nord-Ouest 4 à 5, fraîchissant 5 à 6 l'après-midi. Fortes rafales sous grains.",
-     "MER : s'atténuant progressivement agitée à forte, mais localement très forte au large de Penmarc'h.",
-     "HOULE : du rivage vers le large, Ouest à Sud-Ouest 2.5 à 4 m, s'atténuant 1.5 à 3.5 m l'après-midi.",
-     "TEMPS : averses et grains parfois orageux.",
-     "VISIBILITE : moyenne à mauvaise sous averses."
+     "VENT : Nord-Ouest fraîchissant 5 à 6. Fortes rafales sous grains.",
+     "MER : agitée à forte, parfois très forte vers le large de Penmarc'h.",
+     "HOULE : Ouest à Sud-Ouest 1.5 à 3 m du rivage vers le large, jusqu'à 3.5 m vers le large de Penmarc'h.",
+     "TEMPS : averses ou grains, parfois orageux.",
+     "VISIBILITE : bonne, parfis mauvaise sous averses."
     ]
    },
    {
     "t": "Prévisions pour la nuit du samedi 2 janvier au dimanche 3 janvier",
     "l": [
-     "VENT : Nord-Ouest 5 à 6, mollissant 4 à 5 en milieu de nuit, puis 3 à 4 en fin de nuit. Rafales sous averses.",
-     "MER : agitée à forte, temporairement très forte en début de nuit au large de Penmarc'h.",
-     "HOULE : du rivage vers le large, Ouest 1.5 à 3 m, localement 3.5 m au large de Penmarc'h.",
-     "TEMPS : averses et grains, s'atténuant en seconde partie de nuit.",
-     "VISIBILITE : moyenne à mauvaise sous averses."
+     "VENT : Nord-Ouest 5 à 6, mollissant 4 à 5 en milieu de nuit, puis 3 à 4 en fin de nuit. Rafales sous averses, parfois fortes sous grains.",
+     "MER : agitée à forte, parfois très forte en soirée vers large de Penmarc'h.",
+     "HOULE : Ouest 1.5 à 3 m du rivage vers le large, localement 3.5 m vers le large de Penmarc'h en soirée.",
+     "TEMPS : averses ou grains, s'atténuant en seconde partie de nuit.",
+     "VISIBILITE : bonne, parfois mauvaise sous averses."
     ]
    },
    {
-    "t": "Tendance pour la journée du dimanche 3 janvier",
+    "t": "Prévisions pour la journée du dimanche 3 janvier",
     "l": [
-     "VENT : temporairement Variable 2 à 4 le matin, puis devenant Sud à Sud-Ouest 3 à 4 l'après-midi, parfois 5. Rafales sous averses.",
+     "VENT : mollissant temporairement Variable 2 à 4 le matin, puis fraîchissant Sud à Sud-Ouest 3 à 4 l'après-midi, parfois 5. Rafales sous averses.",
      "MER : agitée à forte, s'atténuant peu agitée à agitée à la mi-journée.",
-     "HOULE : du rivage vers le large, Ouest 1.5 à 3 m, s'atténuant 1 à 2 m l'après-midi.",
-     "TEMPS : averses, puis devenant pluvieux en fin de journée.",
-     "VISIBILITE : moyenne à mauvaise sous pluies ou averses."
+     "HOULE : du rivage vers le large, Ouest 1.5 à 3 m, s'atténuant progressivement 1 à 2 m.",
+     "TEMPS : averses, devenant couvert et pluvieux l'après-midi.",
+     "VISIBILITE : bonne, parfois mauvaise sous précipitations."
+    ]
+   },
+   {
+    "t": "Tendance pour la nuit du 3 au 4, et la journée du lundi 4 janvier",
+    "l": [
+     "VENT : fraîchissant secteur Nord 4 à 5 par l'ouest, parfois 6 avec rafales la nuit, puis mollissant Nord à Nord-Ouest 2 à 4 le matin, et revenant Sud-Ouest de Penmarc'h à Belle-Île l'après-midi.",
+     "MER : peu agitée à agitée.",
+     "HOULE : Ouest 1 à 2 m.",
+     "TEMPS : couvert avec pluies ou averses, puis éclaircies en seconde partie de nuit.",
+     "VISIBILITE : bonne, parfois mauvaise sous précipitations."
     ]
    }
   ],
-  "prochain": "Prochain bulletin le samedi 2 janvier 2027, vers 12H30 légales",
+  "prochain": "Prochain bulletin le samedi 2 janvier 2027, vers 18H15 légales",
   "source": "https://meteofrance.com/meteo-marine/penmarc-h-anse-de-l-aiguillon/BMSCOTE-01-04",
-  "lu": "2027-01-02T05:42:01.771Z"
+  "lu": "2027-01-02T16:26:46.375Z"
  },
  "bouee": {
   "nom": "Bouée du Plateau du Four (Candhis, Cerema)",
