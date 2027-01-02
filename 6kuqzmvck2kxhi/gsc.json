@@ -1,10 +1,10 @@
 {
- "maj": "2027-01-02T06:12:37+00:00",
+ "maj": "2027-01-02T11:44:54+00:00",
  "site": "https://lepetitpref.fr/",
  "depuis": "2026-11-01",
  "total": {
   "clics": 192,
-  "aff": 5054,
+  "aff": 5057,
   "ctr": 0.038,
   "pos": 10.9
  },
@@ -264,8 +264,8 @@
   {
    "d": "2027-01-01",
    "clics": 2,
-   "aff": 76,
-   "pos": 10.5
+   "aff": 79,
+   "pos": 12.4
   }
  ],
  "pages_28j": [
@@ -380,8 +380,8 @@
   {
    "page": "/cinema/",
    "clics": 2,
-   "aff": 184,
-   "pos": 23.7
+   "aff": 186,
+   "pos": 24.1
   },
   {
    "page": "/cinema/changer-l-eau-des-fleurs/",
@@ -572,8 +572,8 @@
   {
    "page": "/plages/",
    "clics": 1,
-   "aff": 74,
-   "pos": 29.5
+   "aff": 75,
+   "pos": 30.0
   },
   {
    "page": "/cinema/15-18/",
@@ -1256,6 +1256,12 @@
    "pos": 46.5
   },
   {
+   "q": "programme cinéma saint brevin",
+   "clics": 0,
+   "aff": 2,
+   "pos": 57
+  },
+  {
    "q": "programme cinéma saint brevin les pins",
    "clics": 0,
    "aff": 2,
@@ -1264,8 +1270,8 @@
   {
    "q": "programme cinéma saint-brevin",
    "clics": 0,
-   "aff": 2,
-   "pos": 1
+   "aff": 3,
+   "pos": 20.7
   },
   {
    "q": "programme cinéma sainte foy la grande",
